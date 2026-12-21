@@ -1,0 +1,193 @@
+{
+  "files": {
+    "files/p4/ministry/karasa/p4-ministry-karasa-t1.pdf": {
+      "title": "كراسة الحصة — الصف الرابع الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "الكتاب الرسمي لإدارة طلخا التعليمية: الوحدتان والدروس والمشروعات والمراجعة العامة. إنجليزي.",
+      "grade": "p4",
+      "source": "ministry",
+      "kind": "karasa",
+      "term": "t1",
+      "pages": 30
+    },
+    "files/p5/ministry/karasa/p5-ministry-karasa-t1.pdf": {
+      "title": "كراسة الحصة — الصف الخامس الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "الكتاب الرسمي لإدارة طلخا التعليمية: الوحدتان والدروس والمشروعات والمراجعة العامة. إنجليزي.",
+      "grade": "p5",
+      "source": "ministry",
+      "kind": "karasa",
+      "term": "t1",
+      "pages": 34
+    },
+    "files/p6/ministry/karasa/p6-ministry-karasa-t1.pdf": {
+      "title": "كراسة الحصة — الصف السادس الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "الكتاب الرسمي لإدارة طلخا التعليمية: الوحدتان والدروس والمشروعات والمراجعة العامة. إنجليزي.",
+      "grade": "p6",
+      "source": "ministry",
+      "kind": "karasa",
+      "term": "t1",
+      "pages": 31
+    },
+    "files/prep1/ministry/karasa/prep1-ministry-karasa-t1.pdf": {
+      "title": "كراسة الحصة — الصف الأول الإعدادي لغات — ترم أول 2026/2027",
+      "desc": "كراسة الحصة الرسمية لإدارة طلخا التعليمية: الوحدتان والدروس والمشروعات والمراجعة العامة. إنجليزي.",
+      "grade": "prep1",
+      "source": "ministry",
+      "kind": "karasa",
+      "term": "t1",
+      "pages": 58
+    },
+    "files/p4/external/sharh/p4-pony-ict-2027-t1.pdf": {
+      "title": "PONY — ICT — الصف الرابع الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف الرابع الابتدائي لغات، الترم الأول.",
+      "grade": "p4",
+      "source": "external",
+      "kind": "sharh",
+      "term": "t1",
+      "pages": 176
+    },
+    "files/p5/external/sharh/p5-pony-ict-2027-t1.pdf": {
+      "title": "PONY — ICT — الصف الخامس الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف الخامس الابتدائي لغات، الترم الأول.",
+      "grade": "p5",
+      "source": "external",
+      "kind": "sharh",
+      "term": "t1",
+      "pages": 168
+    },
+    "files/p6/external/sharh/p6-pony-ict-2027-t1.pdf": {
+      "title": "PONY — ICT — الصف السادس الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف السادس الابتدائي لغات، الترم الأول.",
+      "grade": "p6",
+      "source": "external",
+      "kind": "sharh",
+      "term": "t1",
+      "pages": 158
+    },
+    "files/prep1/external/sharh/prep1-pony-ict-2027-t1.pdf": {
+      "title": "PONY — ICT — الصف الأول الإعدادي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف الأول الإعدادي لغات، الترم الأول.",
+      "grade": "prep1",
+      "source": "external",
+      "kind": "sharh",
+      "term": "t1",
+      "pages": 168
+    },
+    "files/prep1/mine/morag3a/prep1-gazette-bilingual-t1.pdf": {
+      "title": "جريدة مستر كريم — أولى إعدادي — ترم أول (نسخة ثنائية اللغة)",
+      "desc": "مراجعة على شكل جريدة، إنجليزي وعربي مع بعض. 42 صفحة.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "morag3a",
+      "term": "t1",
+      "pages": 42
+    },
+    "files/prep1/mine/morag3a/prep1-gazette-t1.pdf": {
+      "title": "جريدة مستر كريم — أولى إعدادي — ترم أول (نسخة إنجليزي)",
+      "desc": "مراجعة على شكل جريدة، إنجليزي. 36 صفحة.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "morag3a",
+      "term": "t1",
+      "pages": 36
+    },
+    "files/prep1/mine/morag3a/prep1-final-revision-booklet-t1.pdf": {
+      "title": "مذكرة المراجعة النهائية — أولى إعدادي — ترم أول (الدروس 1–10)",
+      "desc": "Final Revision Booklet: مراجعة الدروس من 1 لـ10، إنجليزي. 29 صفحة.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "morag3a",
+      "term": "t1",
+      "pages": 29
+    },
+    "files/prep1/mine/holool/prep1-revision-student-copy.pdf": {
+      "title": "مراجعة أولى إعدادي — نسخة الطالب (بدون إجابات)",
+      "desc": "نسخة الطالب من مراجعة الترم الأول، من غير إجابات. 33 صفحة.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "holool",
+      "term": "t1",
+      "pages": 33
+    },
+    "files/prep1/mine/holool/prep1-revision-teacher-solved.pdf": {
+      "title": "مراجعة أولى إعدادي — نسخة المدرس المحلولة (آخر تحديث)",
+      "desc": "نسخة المدرس بالحل الكامل، وفيها 3 إجابات متأشرة للمراجعة. 45 صفحة.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "holool",
+      "term": "t1",
+      "pages": 45
+    },
+    "files/prep1/mine/holool/prep1-access-queries-p56-answers.pdf": {
+      "title": "حل استعلامات Access — كراسة الحصة صفحة 56",
+      "desc": "إجابات صفحة الاستعلامات من كراسة الحصة.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "holool",
+      "term": "t1",
+      "pages": 1
+    },
+    "files/prep1/mine/holool/prep1-first-two-lessons-solved.pdf": {
+      "title": "حل أول درسين — أولى إعدادي — ترم أول",
+      "desc": "إجابات الدرسين الأول والتاني: صح/خطأ واختيار من متعدد وأكمل.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "holool",
+      "term": "t1",
+      "pages": 2
+    },
+    "files/prep1/mine/holool/prep1-lesson1-solved.pdf": {
+      "title": "حل الدرس الأول: التكنولوجيا الخضراء — 14 سؤال",
+      "desc": "نسخة محلولة من أسئلة الدرس الأول.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "holool",
+      "term": "t1",
+      "pages": 2
+    },
+    "files/prep1/mine/sharh/prep1-lesson10-digital-project.pdf": {
+      "title": "شرح الدرس 10: مشروعك الرقمي — Google Docs وSheets وSlides",
+      "desc": "شرح عربي للدرس العاشر مبني على كراسة الحصة. 18 صفحة.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "sharh",
+      "term": "t1",
+      "pages": 18
+    },
+    "files/prep1/mine/sharh/prep1-lesson10-session1.pdf": {
+      "title": "شرح الدرس 10 — الحصة الأولى: مراحل تنفيذ المشروع",
+      "desc": "الحصة الأولى من الدرس العاشر: مراحل تنفيذ المشروع. 5 صفحات.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "sharh",
+      "term": "t1",
+      "pages": 5
+    },
+    "files/prep1/mine/sharh/prep1-access-practical.pdf": {
+      "title": "شرح عملي: Microsoft Access — جداول ونماذج واستعلامات",
+      "desc": "شرح عربي عملي لبرنامج Access على درسي قواعد البيانات والنماذج والاستعلامات. 16 صفحة.",
+      "grade": "prep1",
+      "source": "mine",
+      "kind": "sharh",
+      "term": "t1",
+      "pages": 16
+    },
+    "files/bac1/mine/morag3a/bac1-revision-solved-t1.pdf": {
+      "title": "جريدة مستر كريم — أولى بكالوريا — ترم أول (نسخة محلولة بالكامل)",
+      "desc": "مراجعة البرمجة والذكاء الاصطناعي على شكل جريدة، محلولة بالكامل وبعلامة مائية. 43 صفحة.",
+      "grade": "bac1",
+      "source": "mine",
+      "kind": "morag3a",
+      "term": "t1",
+      "pages": 43
+    },
+    "files/bac2/mine/morag3a/bac2-revision-solved-t1.pdf": {
+      "title": "جريدة مستر كريم — تانية بكالوريا — ترم أول (نسخة محلولة بالكامل)",
+      "desc": "مراجعة البرمجة والذكاء الاصطناعي على شكل جريدة، محلولة بالكامل وبعلامة مائية. 40 صفحة.",
+      "grade": "bac2",
+      "source": "mine",
+      "kind": "morag3a",
+      "term": "t1",
+      "pages": 40
+    }
+  }
+}
