@@ -9,7 +9,7 @@ const ROOT = process.cwd();
 const SKIP_DIRS = new Set(['.git', 'node_modules', '.github', 'scripts', '.vscode']);
 
 const SITE = {
-  title: 'مكتبة مستر كريم',
+  title: 'ملفاتي',
   subtitle: 'كل الكتب والمذكرات في مكان واحد',
   repo: process.env.GITHUB_REPOSITORY || ''
 };
