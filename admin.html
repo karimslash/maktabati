@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src https://api.github.com 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <title>إضافة ملفات — ملفاتي</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237a1f35'/%3E%3Cpath d='M16 22V10M11 15l5-5 5 5M9 24h14' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#f1f4f9;--card:#fff;--ink:#161a20;--ink-2:#3c4653;--muted:#68737f;
@@ -55,15 +56,25 @@ button.small{padding:6px 12px;min-height:34px;font-size:12.5px}
     <h2>مفتاح GitHub <span class="pill">مرة واحدة</span></h2>
     <p class="hint">الصفحة دي بتضيف الملفات عن طريق GitHub مباشرة. محتاجة مفتاح (token) من حسابك، صلاحيته على مستودع maktabati بس، وتقدر تلغيه في أي وقت من GitHub.</p>
     <label for="token">المفتاح</label>
-    <input type="password" id="token" placeholder="github_pat_..." autocomplete="off" dir="ltr">
+    <input type="password" id="token" placeholder="github_pat_..." autocomplete="off" autocapitalize="off" spellcheck="false" dir="ltr" name="mk-token">
     <div class="row" style="margin-top:10px">
       <div><button class="primary" id="saveToken">احفظ المفتاح على الجهاز</button></div>
       <div><button class="small" id="clearToken">امسح المفتاح</button></div>
     </div>
     <div class="warnbox">
-      المفتاح بيتخزن في المتصفح على جهازك بس (localStorage) — مش بيتبعت لأي حد، ومش بيتحفظ في الصفحة ولا في المستودع.
+      المفتاح بيتخزن في المتصفح على جهازك بس (localStorage) — الصفحة مش بتبعت المفتاح لأي مكان غير api.github.com، ومفيش فيها أي سكربت أو خط من موقع تاني، ومش بيتحفظ في المستودع.
       لو حبيت تلغيه: GitHub ← Settings ← Developer settings ← Fine-grained tokens ← Revoke.
     </div>
+    <details style="margin-top:10px">
+      <summary style="cursor:pointer;font-size:13px;color:var(--accent);font-weight:600">إعدادات المفتاح بالظبط (٣ دقايق)</summary>
+      <ol class="hint" style="margin:8px 18px 0;padding:0;font-size:13px;line-height:1.9">
+        <li>افتح github.com/settings/personal-access-tokens/new</li>
+        <li>Token name: maktabati admin — Expiration: 90 days</li>
+        <li>Repository access: Only select repositories ← karimslash/maktabati وبس</li>
+        <li>Permissions ← Repository permissions ← Contents: Read and write. متغيّرش أي حاجة تانية.</li>
+        <li>Generate token ← انسخ المفتاح ← الصقه فوق ← احفظه على الجهاز.</li>
+      </ol>
+    </details>
     <p class="hint" style="margin-top:12px">مش عايز تعمل مفتاح؟ ابعت الملفات لمستر كريم على التليجرام وهو بيضيفها.</p>
   </div>
 
@@ -167,7 +178,10 @@ function slug(name){
 }
 function gh(path, opts){
   opts=opts||{};
-  return fetch(api+path, {
+  if(typeof path!=='string' || path.charAt(0)!=='/'){ return Promise.reject(new Error('مسار غير مسموح')); }
+  var url=api+path;
+  if(url.indexOf('https://api.github.com/')!==0){ return Promise.reject(new Error('العنوان غير مسموح')); }
+  return fetch(url, {
     method: opts.method||'GET',
     headers: {'Authorization':'Bearer '+state.token,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
     body: opts.body?JSON.stringify(opts.body):undefined
