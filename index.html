@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>مكتبة مستر كريم — كل الكتب والمذكرات</title>
-<meta name="description" content="مكتبة مستر كريم: كتب المنهج والمذكرات والمراجعات لكل سنة، تقرأها جوه الموقع أو تحمّلها أو تشاركها بلينك واحد.">
+<title>ملفاتي — كل الكتب والمذكرات</title>
+<meta name="description" content="ملفاتي: كتب المنهج والمذكرات والمراجعات لكل سنة، تقرأها جوه الموقع أو تحمّلها أو تشاركها بلينك واحد.">
 <meta name="theme-color" content="#f6f2ea">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e6b57'/%3E%3Cpath d='M9 10.5h6.5a2.5 2.5 0 0 1 2.5 2.5v9a2 2 0 0 0-2-2H9z' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M23 10.5h-2.5A2.5 2.5 0 0 0 18 13v9a2 2 0 0 1 2-2h3z' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,7 +59,7 @@ img{max-width:100%}
 .hero p{margin:10px 0 0;color:var(--ink-2);font-size:15.5px;max-width:56ch}
 .hero__stats{margin-top:18px;display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
 .hero__stats[hidden]{display:none}
-bdi{unicode-bidi:isolate}
+bdi{unicode-bidi:isolate;white-space:nowrap}
 .hero__stats b{color:var(--ink);font-weight:700;font-size:15px;margin-inline-end:3px}
 
 /* ---------- filters ---------- */
@@ -119,11 +119,20 @@ bdi{unicode-bidi:isolate}
 .empty p{color:var(--ink-2);font-size:14.5px;margin:0 0 18px}
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:s}
 .steps li{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--ink-2)}
+.steps li > span{flex:1;min-width:0}
 .steps li::before{
   counter-increment:s;content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;
   background:var(--accent-soft);color:var(--accent-ink);font-weight:700;font-size:12.5px;display:grid;place-items:center;margin-top:2px
 }
 .steps code{background:var(--paper-2);border:1px solid var(--line);border-radius:5px;padding:1px 7px;font-size:12.5px;direction:ltr;display:block;width:fit-content;margin-top:5px;text-align:left}
+.empty--loud{padding:36px 26px 30px;text-align:center;background:linear-gradient(180deg,#fffdf9,#fdf8ef);border-style:dashed}
+.empty__icon{width:58px;height:58px;border-radius:17px;background:var(--accent-soft);display:grid;place-items:center;margin:0 auto 16px}
+.empty__icon svg{width:27px;height:27px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.empty--loud h2{font-size:22px;margin-bottom:8px}
+.empty--loud > p{max-width:52ch;margin:0 auto 20px;font-size:14.5px}
+.btn--lg{padding:13px 28px;font-size:15.5px;min-height:50px;border-radius:11px}
+.empty__hint{font-size:12.5px !important;color:var(--muted);margin:10px 0 0 !important}
+.empty--loud .steps{max-width:540px;margin:24px auto 0;text-align:start;border-top:1px solid var(--line);padding-top:20px}
 .foot{margin:40px 0 30px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
 
 /* ---------- reader ---------- */
@@ -188,7 +197,7 @@ bdi{unicode-bidi:isolate}
         <svg viewBox="0 0 24 24"><path d="M4 5.5h6a2 2 0 0 1 2 2v11a2 2 0 0 0-2-2H4z"/><path d="M20 5.5h-6a2 2 0 0 0-2 2v11a2 2 0 0 1 2-2h6z"/></svg>
       </span>
       <span class="brand__txt">
-        <span class="brand__name" id="brand-name">مكتبة مستر كريم</span>
+        <span class="brand__name" id="brand-name">ملفاتي</span>
         <span class="brand__sub">كل الكتب والمذكرات في مكان واحد</span>
       </span>
     </a>
@@ -202,8 +211,8 @@ bdi{unicode-bidi:isolate}
 <main class="wrap" id="main">
   <section class="hero">
     <div class="hero__eyebrow">مستر كريم · ICT وبرمجة</div>
-    <h1>كل كتبي ومذكراتي<br>في مكان واحد</h1>
-    <p>اقرأ الكتاب جوه الموقع من غير ما تحمّله، أو نزّله، أو ابعت لينكه لحد. مرتبة بالسنة وبالقسم: شرح، حل، مراجعة، امتحانات.</p>
+    <h1>ملفاتي</h1>
+    <p>كل كتبي ومذكراتي في مكان واحد. اقرأ جوه الموقع من غير ما تحمّل، أو نزّل، أو ابعت اللينك لحد — مرتبة بالسنة وبالقسم: شرح، حل، مراجعة، امتحانات.</p>
     <div class="hero__stats" id="stats" hidden>
       <span><b id="stat-books">0</b> ملف</span>
       <span><b id="stat-grades">0</b> سنة دراسية</span>
@@ -223,7 +232,7 @@ bdi{unicode-bidi:isolate}
   <div id="list"></div>
 
   <footer class="foot">
-    <span>مكتبة مستر كريم — كتب المنهج والمذكرات والمراجعات.</span>
+    <span>ملفاتي — كتب المنهج والمذكرات والمراجعات.</span>
     <span>بتتحدّث لوحدها أول ما ترفع ملف جديد.</span>
   </footer>
 </main>
@@ -390,25 +399,32 @@ function renderList(){
 }
 
 function emptyState(){
-  var box = el('div','empty');
-  box.appendChild(el('h2',null,'المكتبة لسه فاضية — ارفع أول كتاب'));
-  box.appendChild(el('p',null,'أي PDF ترفعه على المستودع بيظهر هنا أوتوماتيك في مكانه حسب الفولدر اللي حطيته فيه. مش محتاج تظبط أي قايمة.'));
+  var box = el('div','empty empty--loud');
+  var icon = el('div','empty__icon');
+  icon.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>';
+  box.appendChild(icon);
+  box.appendChild(el('h2',null,'مفيش ملفات لسه — ابدأ بأول ملف'));
+  box.appendChild(el('p',null,'المكتبة بتتبني لوحدها: أي ملف ترفعه بيظهر هنا في مكانه على طول، من غير أي قايمة تظبطها.'));
+
+  var repo = state.data && state.data.site && state.data.site.repo;
+  if(repo){
+    var cta = el('a','btn btn--primary btn--lg','ارفع أول ملف دلوقتي');
+    cta.href = 'https://github.com/' + repo + '/upload/main';
+    cta.target = '_blank'; cta.rel = 'noopener';
+    box.appendChild(cta);
+    var hint = el('p','empty__hint');
+    hint.innerHTML = 'هيفتح صفحة الرفع على GitHub — اسحب الملف، واضغط <bdi dir="ltr">Commit changes</bdi>، واستنى دقيقة.';
+    box.appendChild(hint);
+  }
+
   var ol = el('ol','steps');
   var items = [
     'سمّي الملف بالشكل ده: <code>bac2-morag3a-المراجعة.pdf</code> — السنة، وبعدها القسم، وبعدها اسم الكتاب',
     'دوس <bdi dir="ltr">Add file</bdi> وبعدها <bdi dir="ltr">Upload files</bdi> واسحب الملف (أي مكان في المستودع)',
-    'اضغط <bdi dir="ltr">Commit changes</bdi> واستنى دقيقة'
+    'اضغط <bdi dir="ltr">Commit changes</bdi> واستنى دقيقة، وبعدها اعمل ريفريش — الملف هيظهر ولينكه جاهز للمشاركة'
   ];
-  items.forEach(function(html){ var li = el('li'); li.innerHTML = html; ol.appendChild(li); });
-  var last = el('li');
-  ol.appendChild(last);
+  items.forEach(function(html){ var li = el('li'); li.innerHTML = '<span>' + html + '</span>'; ol.appendChild(li); });
   box.appendChild(ol);
-  if(state.data && state.data.site && state.data.site.repo){
-    var a = el('a','btn','افتح المستودع على GitHub');
-    a.href = 'https://github.com/' + state.data.site.repo; a.target='_blank'; a.rel='noopener';
-    a.style.marginTop = '18px';
-    box.appendChild(a);
-  }
   return box;
 }
 
