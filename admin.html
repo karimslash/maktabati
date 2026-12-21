@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إضافة ملفات — ملفاتي</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237a1f35'/%3E%3Cpath d='M16 22V10M11 15l5-5 5 5M9 24h14' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f1f4f9;--card:#fff;--ink:#161a20;--ink-2:#3c4653;--muted:#68737f;
+  --line:#dce3ec;--line-2:#c4cfdb;--accent:#7a1f35;--accent-ink:#5c1627;--accent-soft:#f8e9ee;
+  --ok:#2c6a68;--warn:#a8324a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Cairo,system-ui,Tahoma,Arial,sans-serif;line-height:1.7;font-size:15px}
+a{color:var(--accent)}
+.top{background:var(--accent);color:#fff;padding:12px 20px;display:flex;align-items:center;gap:12px}
+.top a{color:#fff;text-decoration:none;font-size:13px;opacity:.9}
+.top h1{margin:0;font-size:17px;font-weight:700;margin-inline-start:auto}
+.wrap{max-width:760px;margin:0 auto;padding:22px 18px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+h2{font-size:16px;margin:0 0 4px;color:var(--accent)}
+.hint{font-size:12.5px;color:var(--muted);margin:0 0 14px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px;color:var(--ink-2)}
+input[type=text],input[type=password],select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line-2);border-radius:10px;font:inherit;font-size:14px;background:#fff;color:var(--ink);outline:none}
+input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(122,31,53,.12)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>div{flex:1 1 200px;min-width:0}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line-2);background:#fff;padding:9px 16px;min-height:42px;font-weight:600;color:var(--ink)}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button.primary:disabled{opacity:.5;cursor:not-allowed}
+button.small{padding:6px 12px;min-height:34px;font-size:12.5px}
+.drop{border:2px dashed var(--line-2);border-radius:12px;padding:22px;text-align:center;color:var(--muted);font-size:13.5px;background:#fbfcfe;cursor:pointer}
+.drop.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink)}
+.files{list-style:none;padding:0;margin:10px 0 0;font-size:13px}
+.files li{padding:5px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px}
+.log{font-size:12.5px;white-space:pre-wrap;background:#0f141b;color:#d7e0ea;border-radius:10px;padding:12px;margin-top:14px;display:none;max-height:280px;overflow:auto;direction:ltr;text-align:left}
+.log.on{display:block}
+.pill{display:inline-block;font-size:11.5px;background:var(--accent-soft);color:var(--accent-ink);border-radius:999px;padding:2px 10px;margin-inline-start:6px}
+.warnbox{background:var(--accent-soft);border:1px solid #eccdd6;border-radius:12px;padding:12px 14px;font-size:13px;color:var(--accent-ink);margin-top:10px}
+.ok{color:var(--ok);font-weight:700}
+.err{color:var(--warn);font-weight:700}
+</style>
+</head>
+<body>
+<div class="top">
+  <a href="./">← رجوع للمكتبة</a>
+  <h1>إضافة ملفات</h1>
+</div>
+<div class="wrap">
+
+  <div class="card" id="tokenCard">
+    <h2>مفتاح GitHub <span class="pill">مرة واحدة</span></h2>
+    <p class="hint">الصفحة دي بتضيف الملفات عن طريق GitHub مباشرة. محتاجة مفتاح (token) من حسابك، صلاحيته على مستودع maktabati بس، وتقدر تلغيه في أي وقت من GitHub.</p>
+    <label for="token">المفتاح</label>
+    <input type="password" id="token" placeholder="github_pat_..." autocomplete="off" dir="ltr">
+    <div class="row" style="margin-top:10px">
+      <div><button class="primary" id="saveToken">احفظ المفتاح على الجهاز</button></div>
+      <div><button class="small" id="clearToken">امسح المفتاح</button></div>
+    </div>
+    <div class="warnbox">
+      المفتاح بيتخزن في المتصفح على جهازك بس (localStorage) — مش بيتبعت لأي حد، ومش بيتحفظ في الصفحة ولا في المستودع.
+      لو حبيت تلغيه: GitHub ← Settings ← Developer settings ← Fine-grained tokens ← Revoke.
+    </div>
+    <p class="hint" style="margin-top:12px">مش عايز تعمل مفتاح؟ ابعت الملفات لمستر كريم على التليجرام وهو بيضيفها.</p>
+  </div>
+
+  <div class="card">
+    <h2>ملف جديد</h2>
+    <p class="hint">اختار السنة والمادة والمصدر والنوع، وبعدها ارفع الملفات. كل حاجة بتترفع مرة واحدة وبتظهر في المكتبة أوتوماتيك.</p>
+
+    <div class="row">
+      <div>
+        <label for="grade">السنة</label>
+        <select id="grade"></select>
+        <input type="text" id="newGrade" placeholder="اسم سنة جديدة، مثال: تالتة إعدادي" style="margin-top:6px;display:none">
+      </div>
+      <div>
+        <label for="subject">المادة</label>
+        <select id="subject"></select>
+        <input type="text" id="newSubject" placeholder="اسم مادة جديدة، مثال: برمجة" style="margin-top:6px;display:none">
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label for="source">المصدر</label>
+        <select id="source">
+          <option value="ministry">كتاب الوزارة</option>
+          <option value="external">كتاب خارجي</option>
+          <option value="mine" selected>مذكرات مستر كريم</option>
+          <option value="other">مصادر تانية</option>
+        </select>
+      </div>
+      <div>
+        <label for="kind">النوع</label>
+        <select id="kind">
+          <option value="sharh">شرح</option>
+          <option value="karasa">كراسة حصة</option>
+          <option value="morag3a">مراجعة</option>
+          <option value="taqyimat">تقييمات</option>
+          <option value="holool">حلول</option>
+          <option value="molakhas">ملخصات</option>
+          <option value="tamarin">تمارين</option>
+          <option value="other">ملفات تانية</option>
+        </select>
+      </div>
+      <div>
+        <label for="term">الترم</label>
+        <select id="term">
+          <option value="t1">ترم أول</option>
+          <option value="t2">ترم ثاني</option>
+        </select>
+      </div>
+    </div>
+
+    <label for="title">العنوان (اختياري)</label>
+    <input type="text" id="title" placeholder="لو سِبته فاضي، العنوان هيبقى من اسم الملف">
+
+    <label style="display:flex;align-items:center;gap:8px;margin-top:14px">
+      <input type="checkbox" id="misc" style="width:auto">
+      <span>ملف مش تابع لمنهج — يروح قسم «ملفات تانية» في آخر الصفحة</span>
+    </label>
+
+    <label>الملفات</label>
+    <div class="drop" id="drop">اسحب الملفات هنا أو اضغط للاختيار — PDF أو صور أو أي حاجة</div>
+    <input type="file" id="files" multiple style="display:none">
+    <ul class="files" id="fileList"></ul>
+
+    <div style="margin-top:16px">
+      <button class="primary" id="upload" disabled>ارفع على المكتبة</button>
+      <button class="small" id="reset">تفريغ</button>
+    </div>
+    <pre class="log" id="log"></pre>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+var OWNER='karimslash', REPO='maktabati', BRANCH='main';
+var $=function(s){return document.querySelector(s);};
+var api='https://api.github.com/repos/'+OWNER+'/'+REPO;
+var state={token:localStorage.getItem('mk_token')||'', files:[], data:null};
+
+function log(msg, cls){
+  var el=$('#log'); el.classList.add('on');
+  var line=document.createElement('div');
+  if(cls) line.className=cls;
+  line.textContent=msg;
+  el.appendChild(line); el.scrollTop=el.scrollHeight;
+}
+function b64(buf){
+  var bytes=new Uint8Array(buf), bin='', chunk=0x8000;
+  for(var i=0;i<bytes.length;i+=chunk){ bin+=String.fromCharCode.apply(null, bytes.subarray(i,i+chunk)); }
+  return btoa(bin);
+}
+function slug(name){
+  var dot=name.lastIndexOf('.');
+  var ext=dot>-1?name.slice(dot+1).toLowerCase():'bin';
+  var base=dot>-1?name.slice(0,dot):name;
+  base=base.replace(/[\s_]+/g,'-').replace(/[^\u0621-\u064Aa-zA-Z0-9\-]/g,'').replace(/-+/g,'-').replace(/^-|-$/g,'');
+  if(!base) base='file';
+  return base+'.'+ext;
+}
+function gh(path, opts){
+  opts=opts||{};
+  return fetch(api+path, {
+    method: opts.method||'GET',
+    headers: {'Authorization':'Bearer '+state.token,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+    body: opts.body?JSON.stringify(opts.body):undefined
+  }).then(function(r){
+    if(!r.ok) return r.text().then(function(t){ throw new Error(r.status+' '+t.slice(0,160)); });
+    return r.json();
+  });
+}
+
+function loadLibrary(){
+  return fetch('library.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
+    state.data=d;
+    var g=$('#grade'); g.innerHTML='';
+    (d.grades||[]).forEach(function(x){ var o=document.createElement('option'); o.value=x.id; o.textContent=x.name; g.appendChild(o); });
+    var ng=document.createElement('option'); ng.value='__new'; ng.textContent='＋ سنة جديدة…'; g.appendChild(ng);
+    var s=$('#subject'); s.innerHTML='';
+    (d.subjects&&d.subjects.length?d.subjects:[{id:'ict',name:'ICT'},{id:'prog',name:'برمجة'}]).forEach(function(x){
+      var o=document.createElement('option'); o.value=x.id; o.textContent=x.name; s.appendChild(o);
+    });
+    var ns=document.createElement('option'); ns.value='__new'; ns.textContent='＋ مادة جديدة…'; s.appendChild(ns);
+  });
+}
+
+function syncNew(){
+  $('#newGrade').style.display = $('#grade').value==='__new' ? 'block':'none';
+  $('#newSubject').style.display = $('#subject').value==='__new' ? 'block':'none';
+}
+
+function renderFiles(){
+  var ul=$('#fileList'); ul.innerHTML='';
+  state.files.forEach(function(f,i){
+    var li=document.createElement('li');
+    var n=document.createElement('span'); n.textContent=f.name+' · '+(f.size/1048576).toFixed(1)+' م.ب';
+    var x=document.createElement('button'); x.className='small'; x.textContent='شيل';
+    x.onclick=function(){ state.files.splice(i,1); renderFiles(); };
+    li.appendChild(n); li.appendChild(x); ul.appendChild(li);
+  });
+  $('#upload').disabled = !(state.files.length && state.token);
+}
+
+function addFiles(list){
+  Array.prototype.forEach.call(list, function(f){ state.files.push(f); });
+  renderFiles();
+}
+
+function updateMeta(entries){
+  return gh('/contents/meta.json?ref='+BRANCH).then(function(res){
+    var cur={files:{}};
+    try{ cur=JSON.parse(decodeURIComponent(escape(atob(res.content.replace(/\n/g,''))))); }catch(e){}
+    cur.files=cur.files||{};
+    Object.keys(entries).forEach(function(k){ cur.files[k]=entries[k]; });
+    var body={message:'إضافة ملفات من صفحة الإدارة', branch:BRANCH,
+      content:b64(new TextEncoder().encode(JSON.stringify(cur,null,2)).buffer), sha:res.sha};
+    return gh('/contents/meta.json',{method:'PUT',body:body});
+  });
+}
+
+function upload(){
+  var btn=$('#upload'); btn.disabled=true;
+  var grade=$('#grade').value, subject=$('#subject').value;
+  var gradeName = grade==='__new' ? $('#newGrade').value.trim() : ($('#grade').selectedOptions[0].textContent||grade);
+  var subjectName = subject==='__new' ? $('#newSubject').value.trim() : ($('#subject').selectedOptions[0].textContent||subject);
+  if(grade==='__new' && !gradeName){ log('اكتب اسم السنة الجديدة','err'); btn.disabled=false; return; }
+  if(subject==='__new' && !subjectName){ log('اكتب اسم المادة الجديدة','err'); btn.disabled=false; return; }
+
+  var gid = grade==='__new' ? ('g-'+slug(gradeName).replace(/\.[^.]+$/,'')) : grade;
+  var sid = subject==='__new' ? ('s-'+slug(subjectName).replace(/\.[^.]+$/,'')) : subject;
+  var isMisc=$('#misc').checked;
+  var source=$('#source').value, kind=$('#kind').value, term=$('#term').value;
+  var customTitle=$('#title').value.trim();
+  var entries={}, seq=0;
+
+  log('بدء الرفع…');
+
+  function next(){
+    if(seq>=state.files.length){ return finish(); }
+    var f=state.files[seq++];
+    var name=slug(f.name);
+    var dir = isMisc ? 'files/_misc' : ('files/'+gid+'/'+source+'/'+kind);
+    var path=dir+'/'+name;
+    log('→ '+path);
+    return f.arrayBuffer().then(function(buf){
+      return gh('/contents/'+path.split('/').map(encodeURIComponent).join('/'), {
+        method:'PUT',
+        body:{message:'إضافة '+f.name, branch:BRANCH, content:b64(buf)}
+      });
+    }).then(function(){
+      entries[path]={title: customTitle || (state.files.length===1 ? customTitle : '') || f.name.replace(/\.[^.]+$/,'').replace(/[-_]+/g,' '),
+        grade:gid, gradeName:gradeName, subject:sid, subjectName:subjectName,
+        source:source, kind:kind, term:term, area:isMisc?'misc':'curriculum'};
+      log('✓ '+name);
+      return next();
+    }).catch(function(e){
+      log('✗ '+name+' — '+e.message,'err');
+      return next();
+    });
+  }
+
+  function finish(){
+    if(!Object.keys(entries).length){ log('مفيش ملفات اترفعت','err'); btn.disabled=false; return; }
+    log('تحديث الفهرس…');
+    return updateMeta(entries).then(function(){
+      log('✓ تم. المكتبة هتتحدّث خلال دقيقة.','ok');
+      state.files=[]; renderFiles(); $('#title').value='';
+      setTimeout(function(){ location.href='./'; }, 2500);
+    }).catch(function(e){ log('✗ فشل تحديث الفهرس — '+e.message,'err'); btn.disabled=false; });
+  }
+
+  next();
+}
+
+function boot(){
+  if(state.token){ $('#token').value=state.token; }
+  $('#saveToken').onclick=function(){
+    state.token=$('#token').value.trim();
+    if(!state.token){ log('اكتب المفتاح الأول','err'); return; }
+    localStorage.setItem('mk_token', state.token);
+    log('تم حفظ المفتاح على الجهاز','ok');
+    renderFiles();
+    gh('/').then(function(r){ log('✓ المفتاح شغال على '+r.full_name,'ok'); })
+      .catch(function(e){ log('✗ المفتاح مش مقبول — '+e.message,'err'); });
+  };
+  $('#clearToken').onclick=function(){ localStorage.removeItem('mk_token'); state.token=''; $('#token').value=''; log('اتمسح من الجهاز'); renderFiles(); };
+  $('#grade').onchange=syncNew; $('#subject').onchange=syncNew;
+  $('#drop').onclick=function(){ $('#files').click(); };
+  $('#files').onchange=function(e){ addFiles(e.target.files); };
+  $('#drop').ondragover=function(e){ e.preventDefault(); this.classList.add('on'); };
+  $('#drop').ondragleave=function(){ this.classList.remove('on'); };
+  $('#drop').ondrop=function(e){ e.preventDefault(); this.classList.remove('on'); addFiles(e.dataTransfer.files); };
+  $('#upload').onclick=upload;
+  $('#reset').onclick=function(){ state.files=[]; renderFiles(); $('#title').value=''; };
+  loadLibrary().catch(function(e){ log('مش لاقي library.json — '+e.message,'err'); });
+  renderFiles();
+}
+document.addEventListener('DOMContentLoaded', boot);
+})();
+</script>
+</body>
+</html>

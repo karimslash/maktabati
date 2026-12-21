@@ -224,6 +224,7 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
   <div class="filters">
     <div class="chips" id="chips-grade" role="group" aria-label="فلترة بالسنة"></div>
     <div class="chips chips--sub" id="chips-source" role="group" aria-label="فلترة بالمصدر"></div>
+    <div class="chips chips--sub" id="chips-subject" role="group" aria-label="فلترة بالمادة"></div>
     <div class="chips chips--sub" id="chips-kind" role="group" aria-label="فلترة بالنوع"></div>
   </div>
 
@@ -236,7 +237,7 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
 
   <footer class="foot">
     <span>ملفاتي — كتب المنهج والمذكرات والمراجعات.</span>
-    <span>بتتحدّث لوحدها أول ما ترفع ملف جديد.</span>
+    <span>بتتحدّث لوحدها أول ما ترفع ملف جديد. · <a href="admin.html" style="color:var(--accent);text-decoration:none;font-weight:600">إضافة ملفات</a></span>
   </footer>
 </main>
 
@@ -267,7 +268,7 @@ var PDFJS_CDNS = [
   'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.6.82/',
   'https://unpkg.com/pdfjs-dist@4.6.82/'
 ];
-var state = { data:null, q:'', grade:'all', source:'all', kind:'all', books:[], error:null };
+var state = { data:null, q:'', grade:'all', source:'all', kind:'all', subject:'all', books:[], error:null };
 var $ = function(s,r){ return (r||document).querySelector(s); };
 var el = function(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.className=cls; if(txt!=null) n.textContent=txt; return n; };
 var AR_NUM = new Intl.NumberFormat('ar-EG');
@@ -286,8 +287,9 @@ function filtered(){
     if(state.grade!=='all' && b.grade!==state.grade) return false;
     if(state.source!=='all' && b.source!==state.source) return false;
     if(state.kind!=='all' && b.kind!==state.kind) return false;
+    if(state.subject!=='all' && b.subject!==state.subject) return false;
     if(!q) return true;
-    var hay = [b.title,b.desc,(b.tags||[]).join(' '),b.gradeName,b.sourceName,b.kindName,b.termName].join(' ').toLowerCase();
+    var hay = [b.title,b.desc,(b.tags||[]).join(' '),b.gradeName,b.sourceName,b.kindName,b.termName,b.subjectName].join(' ').toLowerCase();
     return hay.indexOf(q)>-1;
   });
 }
@@ -371,6 +373,9 @@ function renderList(){
     return;
   }
 
+  var misc = list.filter(function(b){ return b.area==='misc'; });
+  list = list.filter(function(b){ return b.area!=='misc'; });
+
   var grades = (state.data.grades||[]).slice();
   var seen = {};
   list.forEach(function(b){
@@ -416,10 +421,26 @@ function renderList(){
     });
     root.appendChild(sec);
   });
+
+  if(misc.length){
+    var msec = el('section','grade');
+    var mhead = el('div','grade__head');
+    mhead.appendChild(el('h2',null,'ملفات تانية'));
+    mhead.appendChild(el('span',null, AR_NUM.format(misc.length)+' ملف'));
+    mhead.appendChild(el('div','grade__rule'));
+    msec.appendChild(mhead);
+    var mnote = el('p',null,'ملفات مش تابعة لمنهج معيّن — أوراق، نماذج، صور، أي حاجة.');
+    mnote.style.cssText = 'font-size:13px;color:var(--muted);margin:0 0 12px';
+    msec.appendChild(mnote);
+    var mgrid = el('div','grid');
+    misc.sort(function(a,b){ return COLL.compare(a.title,b.title); }).forEach(function(b){ mgrid.appendChild(bookCard(b)); });
+    msec.appendChild(mgrid);
+    root.appendChild(msec);
+  }
 }
 
 function resetFilters(){
-  state.q=''; state.grade='all'; state.source='all'; state.kind='all';
+  state.q=''; state.grade='all'; state.source='all'; state.kind='all'; state.subject='all';
   var q = $('#q'); if(q) q.value='';
   syncChips(); renderList();
 }
@@ -459,11 +480,14 @@ function buildChips(){
   var rows = [
     {sel:'#chips-grade',  key:'grade',  all:'كل السنوات',  items:(state.data.grades||[]),  idKey:'grade'},
     {sel:'#chips-source', key:'source', all:'كل المصادر',  items:(state.data.sources||[]), idKey:'source'},
+    {sel:'#chips-subject',key:'subject',all:'كل المواد',   items:(state.data.subjects||[]),idKey:'subject'},
     {sel:'#chips-kind',   key:'kind',   all:'كل الأنواع',  items:(state.data.kinds||[]),   idKey:'kind'}
   ];
   rows.forEach(function(r){
     var box = $(r.sel);
     if(!box) return;
+    if(r.key === 'subject' && (state.data.subjects||[]).length < 2){ box.style.display='none'; return; }
+    box.style.display = '';
     box.innerHTML = '';
     var all = el('button','chip',r.all); all.type='button'; all.dataset.v='all';
     box.appendChild(all);
@@ -482,7 +506,7 @@ function buildChips(){
 }
 
 function syncChips(){
-  [['#chips-grade','grade'],['#chips-source','source'],['#chips-kind','kind']].forEach(function(pair){
+  [['#chips-grade','grade'],['#chips-source','source'],['#chips-subject','subject'],['#chips-kind','kind']].forEach(function(pair){
     Array.prototype.forEach.call(document.querySelectorAll(pair[0]+' .chip'), function(c){
       c.setAttribute('aria-pressed', String(c.dataset.v===state[pair[1]]));
     });
