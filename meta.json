@@ -188,6 +188,24 @@
       "kind": "morag3a",
       "term": "t1",
       "pages": 40
+    },
+    "files/prep2/external/sharh/prep2-pony-ict-2027-t1.pdf": {
+      "title": "PONY — ICT — الصف الثاني الإعدادي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف الثاني الإعدادي لغات، الترم الأول.",
+      "grade": "prep2",
+      "source": "external",
+      "kind": "sharh",
+      "term": "t1",
+      "pages": 158
+    },
+    "files/prep2/ministry/karasa/prep2-ministry-karasa-t1.pdf": {
+      "title": "كراسة الحصة — الصف الثاني الإعدادي لغات — ترم أول 2026/2027",
+      "desc": "كراسة الحصة الرسمية لإدارة طلخا التعليمية: الوحدات والدروس والمراجعة العامة. إنجليزي — 75 صفحة.",
+      "grade": "prep2",
+      "source": "ministry",
+      "kind": "karasa",
+      "term": "t1",
+      "pages": 75
     }
   }
 }

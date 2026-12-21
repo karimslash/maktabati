@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:09:23.842Z",
+  "generatedAt": "2026-12-21T03:11:50.554Z",
   "site": {
     "title": "ملفاتي",
     "subtitle": "كل الكتب والمذكرات في مكان واحد",
@@ -25,6 +25,11 @@
       "id": "prep1",
       "name": "أولى إعدادي",
       "order": 3
+    },
+    {
+      "id": "prep2",
+      "name": "تانية إعدادي",
+      "order": 4
     },
     {
       "id": "bac1",
@@ -470,6 +475,42 @@
       "termName": "ترم أول",
       "file": "files/prep1/mine/holool/prep1-revision-teacher-solved.pdf",
       "bytes": 2082366,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep2-sharh-6m71fp",
+      "title": "PONY — ICT — الصف الثاني الإعدادي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف الثاني الإعدادي لغات، الترم الأول.",
+      "tags": [],
+      "pages": 158,
+      "grade": "prep2",
+      "gradeName": "تانية إعدادي",
+      "source": "external",
+      "sourceName": "كتاب خارجي",
+      "kind": "sharh",
+      "kindName": "شرح",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep2/external/sharh/prep2-pony-ict-2027-t1.pdf",
+      "bytes": 58256806,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep2-karasa-ysgt5w",
+      "title": "كراسة الحصة — الصف الثاني الإعدادي لغات — ترم أول 2026/2027",
+      "desc": "كراسة الحصة الرسمية لإدارة طلخا التعليمية: الوحدات والدروس والمراجعة العامة. إنجليزي — 75 صفحة.",
+      "tags": [],
+      "pages": 75,
+      "grade": "prep2",
+      "gradeName": "تانية إعدادي",
+      "source": "ministry",
+      "sourceName": "كتاب الوزارة",
+      "kind": "karasa",
+      "kindName": "كراسة حصة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep2/ministry/karasa/prep2-ministry-karasa-t1.pdf",
+      "bytes": 4672505,
       "date": "2026-12-21"
     },
     {
