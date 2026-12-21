@@ -1,8 +1,512 @@
 {
-  "generatedAt": null,
-  "site": { "title": "مكتبة مستر كريم", "subtitle": "كل الكتب والمذكرات في مكان واحد", "repo": "" },
-  "grades": [],
-  "sections": [],
-  "allGrades": [],
-  "books": []
+  "generatedAt": "2026-12-21T03:09:23.842Z",
+  "site": {
+    "title": "ملفاتي",
+    "subtitle": "كل الكتب والمذكرات في مكان واحد",
+    "repo": ""
+  },
+  "grades": [
+    {
+      "id": "p4",
+      "name": "رابعة ابتدائي",
+      "order": 0
+    },
+    {
+      "id": "p5",
+      "name": "خامسة ابتدائي",
+      "order": 1
+    },
+    {
+      "id": "p6",
+      "name": "سادسة ابتدائي",
+      "order": 2
+    },
+    {
+      "id": "prep1",
+      "name": "أولى إعدادي",
+      "order": 3
+    },
+    {
+      "id": "bac1",
+      "name": "أولى بكالوريا",
+      "order": 8
+    },
+    {
+      "id": "bac2",
+      "name": "تانية بكالوريا",
+      "order": 9
+    }
+  ],
+  "sources": [
+    {
+      "id": "ministry",
+      "name": "كتاب الوزارة",
+      "order": 0
+    },
+    {
+      "id": "external",
+      "name": "كتاب خارجي",
+      "order": 1
+    },
+    {
+      "id": "mine",
+      "name": "مذكرات مستر كريم",
+      "order": 2
+    }
+  ],
+  "kinds": [
+    {
+      "id": "sharh",
+      "name": "شرح",
+      "order": 0
+    },
+    {
+      "id": "karasa",
+      "name": "كراسة حصة",
+      "order": 1
+    },
+    {
+      "id": "morag3a",
+      "name": "مراجعة",
+      "order": 2
+    },
+    {
+      "id": "holool",
+      "name": "حلول",
+      "order": 4
+    }
+  ],
+  "terms": [
+    {
+      "id": "t1",
+      "name": "ترم أول",
+      "order": 0
+    }
+  ],
+  "allGrades": [
+    {
+      "id": "p4",
+      "name": "رابعة ابتدائي"
+    },
+    {
+      "id": "p5",
+      "name": "خامسة ابتدائي"
+    },
+    {
+      "id": "p6",
+      "name": "سادسة ابتدائي"
+    },
+    {
+      "id": "prep1",
+      "name": "أولى إعدادي"
+    },
+    {
+      "id": "prep2",
+      "name": "تانية إعدادي"
+    },
+    {
+      "id": "prep3",
+      "name": "تالتة إعدادي"
+    },
+    {
+      "id": "sec1",
+      "name": "أولى ثانوي"
+    },
+    {
+      "id": "sec2",
+      "name": "تانية ثانوي"
+    },
+    {
+      "id": "bac1",
+      "name": "أولى بكالوريا"
+    },
+    {
+      "id": "bac2",
+      "name": "تانية بكالوريا"
+    },
+    {
+      "id": "other",
+      "name": "ملفات عامة"
+    }
+  ],
+  "books": [
+    {
+      "id": "p4-sharh-0yi7ol",
+      "title": "PONY — ICT — الصف الرابع الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف الرابع الابتدائي لغات، الترم الأول.",
+      "tags": [],
+      "pages": 176,
+      "grade": "p4",
+      "gradeName": "رابعة ابتدائي",
+      "source": "external",
+      "sourceName": "كتاب خارجي",
+      "kind": "sharh",
+      "kindName": "شرح",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/p4/external/sharh/p4-pony-ict-2027-t1.pdf",
+      "bytes": 18629849,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "p4-karasa-jhigjo",
+      "title": "كراسة الحصة — الصف الرابع الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "الكتاب الرسمي لإدارة طلخا التعليمية: الوحدتان والدروس والمشروعات والمراجعة العامة. إنجليزي.",
+      "tags": [],
+      "pages": 30,
+      "grade": "p4",
+      "gradeName": "رابعة ابتدائي",
+      "source": "ministry",
+      "sourceName": "كتاب الوزارة",
+      "kind": "karasa",
+      "kindName": "كراسة حصة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/p4/ministry/karasa/p4-ministry-karasa-t1.pdf",
+      "bytes": 1988660,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "p5-sharh-p4zmn9",
+      "title": "PONY — ICT — الصف الخامس الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف الخامس الابتدائي لغات، الترم الأول.",
+      "tags": [],
+      "pages": 168,
+      "grade": "p5",
+      "gradeName": "خامسة ابتدائي",
+      "source": "external",
+      "sourceName": "كتاب خارجي",
+      "kind": "sharh",
+      "kindName": "شرح",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/p5/external/sharh/p5-pony-ict-2027-t1.pdf",
+      "bytes": 18192693,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "p5-karasa-17ght0",
+      "title": "كراسة الحصة — الصف الخامس الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "الكتاب الرسمي لإدارة طلخا التعليمية: الوحدتان والدروس والمشروعات والمراجعة العامة. إنجليزي.",
+      "tags": [],
+      "pages": 34,
+      "grade": "p5",
+      "gradeName": "خامسة ابتدائي",
+      "source": "ministry",
+      "sourceName": "كتاب الوزارة",
+      "kind": "karasa",
+      "kindName": "كراسة حصة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/p5/ministry/karasa/p5-ministry-karasa-t1.pdf",
+      "bytes": 1860931,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "p6-sharh-kxvfxh",
+      "title": "PONY — ICT — الصف السادس الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف السادس الابتدائي لغات، الترم الأول.",
+      "tags": [],
+      "pages": 158,
+      "grade": "p6",
+      "gradeName": "سادسة ابتدائي",
+      "source": "external",
+      "sourceName": "كتاب خارجي",
+      "kind": "sharh",
+      "kindName": "شرح",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/p6/external/sharh/p6-pony-ict-2027-t1.pdf",
+      "bytes": 17181961,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "p6-karasa-oeb9qc",
+      "title": "كراسة الحصة — الصف السادس الابتدائي لغات — ترم أول 2026/2027",
+      "desc": "الكتاب الرسمي لإدارة طلخا التعليمية: الوحدتان والدروس والمشروعات والمراجعة العامة. إنجليزي.",
+      "tags": [],
+      "pages": 31,
+      "grade": "p6",
+      "gradeName": "سادسة ابتدائي",
+      "source": "ministry",
+      "sourceName": "كتاب الوزارة",
+      "kind": "karasa",
+      "kindName": "كراسة حصة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/p6/ministry/karasa/p6-ministry-karasa-t1.pdf",
+      "bytes": 1969541,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-sharh-w51qlh",
+      "title": "PONY — ICT — الصف الأول الإعدادي لغات — ترم أول 2026/2027",
+      "desc": "كتاب PONY الخارجي للصف الأول الإعدادي لغات، الترم الأول.",
+      "tags": [],
+      "pages": 168,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "external",
+      "sourceName": "كتاب خارجي",
+      "kind": "sharh",
+      "kindName": "شرح",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/external/sharh/prep1-pony-ict-2027-t1.pdf",
+      "bytes": 16941167,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-sharh-fnz5c5",
+      "title": "شرح الدرس 10 — الحصة الأولى: مراحل تنفيذ المشروع",
+      "desc": "الحصة الأولى من الدرس العاشر: مراحل تنفيذ المشروع. 5 صفحات.",
+      "tags": [],
+      "pages": 5,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "sharh",
+      "kindName": "شرح",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/sharh/prep1-lesson10-session1.pdf",
+      "bytes": 138940,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-sharh-uwjwbs",
+      "title": "شرح الدرس 10: مشروعك الرقمي — Google Docs وSheets وSlides",
+      "desc": "شرح عربي للدرس العاشر مبني على كراسة الحصة. 18 صفحة.",
+      "tags": [],
+      "pages": 18,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "sharh",
+      "kindName": "شرح",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/sharh/prep1-lesson10-digital-project.pdf",
+      "bytes": 389572,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-sharh-bntr04",
+      "title": "شرح عملي: Microsoft Access — جداول ونماذج واستعلامات",
+      "desc": "شرح عربي عملي لبرنامج Access على درسي قواعد البيانات والنماذج والاستعلامات. 16 صفحة.",
+      "tags": [],
+      "pages": 16,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "sharh",
+      "kindName": "شرح",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/sharh/prep1-access-practical.pdf",
+      "bytes": 319810,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-karasa-evw76s",
+      "title": "كراسة الحصة — الصف الأول الإعدادي لغات — ترم أول 2026/2027",
+      "desc": "كراسة الحصة الرسمية لإدارة طلخا التعليمية: الوحدتان والدروس والمشروعات والمراجعة العامة. إنجليزي.",
+      "tags": [],
+      "pages": 58,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "ministry",
+      "sourceName": "كتاب الوزارة",
+      "kind": "karasa",
+      "kindName": "كراسة حصة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/ministry/karasa/prep1-ministry-karasa-t1.pdf",
+      "bytes": 4170660,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-morag3a-mkdjy6",
+      "title": "جريدة مستر كريم — أولى إعدادي — ترم أول (نسخة إنجليزي)",
+      "desc": "مراجعة على شكل جريدة، إنجليزي. 36 صفحة.",
+      "tags": [],
+      "pages": 36,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "morag3a",
+      "kindName": "مراجعة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/morag3a/prep1-gazette-t1.pdf",
+      "bytes": 1511573,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-morag3a-s0b64s",
+      "title": "جريدة مستر كريم — أولى إعدادي — ترم أول (نسخة ثنائية اللغة)",
+      "desc": "مراجعة على شكل جريدة، إنجليزي وعربي مع بعض. 42 صفحة.",
+      "tags": [],
+      "pages": 42,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "morag3a",
+      "kindName": "مراجعة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/morag3a/prep1-gazette-bilingual-t1.pdf",
+      "bytes": 2022023,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-morag3a-dldxbd",
+      "title": "مذكرة المراجعة النهائية — أولى إعدادي — ترم أول (الدروس 1–10)",
+      "desc": "Final Revision Booklet: مراجعة الدروس من 1 لـ10، إنجليزي. 29 صفحة.",
+      "tags": [],
+      "pages": 29,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "morag3a",
+      "kindName": "مراجعة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/morag3a/prep1-final-revision-booklet-t1.pdf",
+      "bytes": 1138106,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-holool-o8oks0",
+      "title": "حل استعلامات Access — كراسة الحصة صفحة 56",
+      "desc": "إجابات صفحة الاستعلامات من كراسة الحصة.",
+      "tags": [],
+      "pages": 1,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "holool",
+      "kindName": "حلول",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/holool/prep1-access-queries-p56-answers.pdf",
+      "bytes": 119321,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-holool-5s4uhm",
+      "title": "حل الدرس الأول: التكنولوجيا الخضراء — 14 سؤال",
+      "desc": "نسخة محلولة من أسئلة الدرس الأول.",
+      "tags": [],
+      "pages": 2,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "holool",
+      "kindName": "حلول",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/holool/prep1-lesson1-solved.pdf",
+      "bytes": 52495,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-holool-h4szvy",
+      "title": "حل أول درسين — أولى إعدادي — ترم أول",
+      "desc": "إجابات الدرسين الأول والتاني: صح/خطأ واختيار من متعدد وأكمل.",
+      "tags": [],
+      "pages": 2,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "holool",
+      "kindName": "حلول",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/holool/prep1-first-two-lessons-solved.pdf",
+      "bytes": 436589,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-holool-pw07di",
+      "title": "مراجعة أولى إعدادي — نسخة الطالب (بدون إجابات)",
+      "desc": "نسخة الطالب من مراجعة الترم الأول، من غير إجابات. 33 صفحة.",
+      "tags": [],
+      "pages": 33,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "holool",
+      "kindName": "حلول",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/holool/prep1-revision-student-copy.pdf",
+      "bytes": 1632018,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "prep1-holool-y735wx",
+      "title": "مراجعة أولى إعدادي — نسخة المدرس المحلولة (آخر تحديث)",
+      "desc": "نسخة المدرس بالحل الكامل، وفيها 3 إجابات متأشرة للمراجعة. 45 صفحة.",
+      "tags": [],
+      "pages": 45,
+      "grade": "prep1",
+      "gradeName": "أولى إعدادي",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "holool",
+      "kindName": "حلول",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/prep1/mine/holool/prep1-revision-teacher-solved.pdf",
+      "bytes": 2082366,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "bac1-morag3a-tmmf5n",
+      "title": "جريدة مستر كريم — أولى بكالوريا — ترم أول (نسخة محلولة بالكامل)",
+      "desc": "مراجعة البرمجة والذكاء الاصطناعي على شكل جريدة، محلولة بالكامل وبعلامة مائية. 43 صفحة.",
+      "tags": [],
+      "pages": 43,
+      "grade": "bac1",
+      "gradeName": "أولى بكالوريا",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "morag3a",
+      "kindName": "مراجعة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/bac1/mine/morag3a/bac1-revision-solved-t1.pdf",
+      "bytes": 860990,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "bac2-morag3a-73a0hn",
+      "title": "جريدة مستر كريم — تانية بكالوريا — ترم أول (نسخة محلولة بالكامل)",
+      "desc": "مراجعة البرمجة والذكاء الاصطناعي على شكل جريدة، محلولة بالكامل وبعلامة مائية. 40 صفحة.",
+      "tags": [],
+      "pages": 40,
+      "grade": "bac2",
+      "gradeName": "تانية بكالوريا",
+      "source": "mine",
+      "sourceName": "مذكرات مستر كريم",
+      "kind": "morag3a",
+      "kindName": "مراجعة",
+      "term": "t1",
+      "termName": "ترم أول",
+      "file": "files/bac2/mine/morag3a/bac2-revision-solved-t1.pdf",
+      "bytes": 831231,
+      "date": "2026-12-21"
+    }
+  ]
 }
