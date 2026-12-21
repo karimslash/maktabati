@@ -1,0 +1,55 @@
+{
+  "groups": [
+    { "id": "teaching", "name": "شرح وتدريس" },
+    { "id": "video", "name": "فيديو ومحتوى" },
+    { "id": "marketing", "name": "تسويق وبيرسونا" },
+    { "id": "agents", "name": "بناء إيجنتات" }
+  ],
+  "skills": [
+    {
+      "id": "explaining-well",
+      "group": "teaching",
+      "name": "الشرح اللي الطالب يستوعبه",
+      "slug": "explaining-well",
+      "desc": "بتشرح الدرس بطريقة تخلي الطالب يستوعبه فعلاً: ترتيب الشرح، أمثلة محلولة، وتقليل الحمل على دماغه.",
+      "rules": 35,
+      "file": "skills/explaining-well.zip"
+    },
+    {
+      "id": "educational-video",
+      "group": "video",
+      "name": "فيديو الشرح اللي بيتفرج عليه لآخره",
+      "slug": "educational-video",
+      "desc": "تبني حلقة شرح الناس تكمّلها: الطول، السكريبت، الإيقاع، وإمتى تطلع صورة.",
+      "rules": 48,
+      "file": "skills/educational-video.zip"
+    },
+    {
+      "id": "children-video",
+      "group": "video",
+      "name": "فيديو الأطفال",
+      "slug": "children-video",
+      "desc": "فيديو للأطفال من ٣ لـ١٠ سنين: المدة، اللغة، التكرار، والقصة اللي ترجّع الطفل للحلقة الجاية.",
+      "rules": 46,
+      "file": "skills/children-video.zip"
+    },
+    {
+      "id": "marketing-personal-brand",
+      "group": "marketing",
+      "name": "التسويق والبراند الشخصي",
+      "slug": "marketing-personal-brand",
+      "desc": "براند شخصي وجمهور من غير ميزانية: الجمهور الأصغر اللي يدفع، التموضع، التغليف، والإطلاق.",
+      "rules": 55,
+      "file": "skills/marketing-personal-brand.zip"
+    },
+    {
+      "id": "building-ai-agents",
+      "group": "agents",
+      "name": "بناء إيجنتات بتعيش",
+      "slug": "building-ai-agents",
+      "desc": "هندسة إيجنتات تشتغل وتدوم: المعمارية، الأدوات، الذاكرة، التقييم، والتكلفة.",
+      "rules": 69,
+      "file": "skills/building-ai-agents.zip"
+    }
+  ]
+}

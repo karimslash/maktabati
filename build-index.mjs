@@ -118,15 +118,6 @@ function loadMeta() {
 
 const dates = lastCommitDates();
 const meta = loadMeta();
-// صفوف ومواد جديدة جاية من صفحة الإدارة
-const customGrades = new Map(), customSubjects = new Map();
-for (const k of Object.keys(meta)) {
-  const mm = meta[k] || {};
-  if (mm.grade && mm.gradeName && !GRADES.some(g => g.id === mm.grade) && !customGrades.has(mm.grade))
-    customGrades.set(mm.grade, { id: mm.grade, name: mm.gradeName, order: 100 + customGrades.size });
-  if (mm.subject && !customSubjects.has(mm.subject))
-    customSubjects.set(mm.subject, { id: mm.subject, name: mm.subjectName || mm.subject });
-}
 const files = walk(ROOT).sort();
 const books = [];
 
@@ -152,8 +143,7 @@ for (const file of files) {
     if (!kind && kindIndex.has(key)) kind = kindIndex.get(key);
     if (!term && termIndex.has(key)) term = termIndex.get(key);
   }
-  if (m.grade && customGrades.has(m.grade)) grade = customGrades.get(m.grade);
-  else if (m.grade) grade = gradeIndex.get(norm(m.grade)) || grade;
+  if (m.grade) grade = gradeIndex.get(norm(m.grade)) || grade;
   if (m.source) source = sourceIndex.get(norm(m.source)) || source;
   if (m.kind) kind = kindIndex.get(norm(m.kind)) || kind;
   if (m.term) term = termIndex.get(norm(m.term)) || term;
@@ -172,8 +162,6 @@ for (const file of files) {
     desc: m.desc || '',
     tags: Array.isArray(m.tags) ? m.tags : [],
     pages: m.pages || null,
-    subject: m.subject || 'ict', subjectName: m.subjectName || (customSubjects.get(m.subject||'ict')||{}).name || 'ICT',
-    area: m.area || 'curriculum',
     grade: grade.id, gradeName: grade.name,
     source: source.id, sourceName: source.name,
     kind: kind.id, kindName: kind.name,
@@ -200,14 +188,26 @@ const usedGrades = used('grade'), usedSources = used('source'), usedKinds = used
 const payload = {
   generatedAt: new Date().toISOString(),
   site: SITE,
-  grades: GRADES.concat([...customGrades.values()]).filter(g => usedGrades.has(g.id)).map(g => ({ id: g.id, name: g.name, order: gradeOrder.get(g.id) || g.order || 99 })),
+  grades: GRADES.filter(g => usedGrades.has(g.id)).map(g => ({ id: g.id, name: g.name, order: gradeOrder.get(g.id) })),
   sources: SOURCES.filter(s => usedSources.has(s.id)).map(s => ({ id: s.id, name: s.name, order: sourceOrder.get(s.id) })),
   kinds: KINDS.filter(k => usedKinds.has(k.id)).map(k => ({ id: k.id, name: k.name, order: kindOrder.get(k.id) })),
   terms: TERMS.filter(t => usedTerms.has(t.id)).map((t, i) => ({ id: t.id, name: t.name, order: i })),
-  subjects: [...new Set(books.map(b => b.subject))].map((id, i) => ({ id, name: (books.find(b => b.subject === id).subjectName) || id, order: i })),
-  allGrades: GRADES.concat([...customGrades.values()]).map(g => ({ id: g.id, name: g.name })),
+  allGrades: GRADES.map(g => ({ id: g.id, name: g.name })),
   books
 };
+
+// المهارات: skills/meta.json + zip لكل مهارة
+try {
+  const sp = join(ROOT, 'skills', 'meta.json');
+  if (existsSync(sp)) {
+    const sm = JSON.parse(readFileSync(sp, 'utf8'));
+    payload.skillGroups = sm.groups || [];
+    payload.skills = (sm.skills || []).map(x => {
+      const abs = join(ROOT, x.file);
+      return { ...x, bytes: existsSync(abs) ? statSync(abs).size : 0 };
+    }).filter(x => x.bytes > 0);
+  }
+} catch (e) { console.error('skills:', e.message); }
 
 writeFileSync(join(ROOT, 'library.json'), JSON.stringify(payload, null, 2) + '\n');
 console.log(`library.json: ${books.length} ملف`);
