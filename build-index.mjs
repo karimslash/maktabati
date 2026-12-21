@@ -30,6 +30,7 @@ const GRADES = [
 
 const SECTIONS = [
   { id: 'sharh',     name: 'شرح',              aliases: ['sharh', 'شرح', 'explain', 'book'] },
+  { id: 'karasa',    name: 'كراسة الحصة',      aliases: ['karasa', 'كراسه', 'كراسة', 'كراسة الحصة', 'كراسه الحصه', 'workbook', 'classwork'] },
   { id: 'hal',       name: 'حل وإجابات',       aliases: ['hal', 'حل', 'اجابات', 'إجابات', 'solutions', 'answers'] },
   { id: 'morag3a',   name: 'مراجعة',           aliases: ['morag3a', 'moragaa', 'مراجعة', 'revision', 'review'] },
   { id: 'emtehanat', name: 'امتحانات وتقييمات', aliases: ['emtehanat', 'امتحانات', 'تقييمات', 'exams', 'tests'] },
