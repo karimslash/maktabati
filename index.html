@@ -467,7 +467,11 @@ function bookCard(b){
 
   var acts = el('div','book__actions');
   var open = el('a','btn btn--primary','افتح الكتاب');
-  open.href = '#/read/' + b.id;
+  // Alternate the index path to force a fresh document load before reader init.
+  var readerPath = location.pathname.endsWith('/index.html')
+    ? location.pathname.replace(/index\.html$/, '')
+    : location.pathname.replace(/\/?$/, '/index.html');
+  open.href = readerPath + '#/read/' + encodeURIComponent(b.id);
   acts.appendChild(open);
 
   var dl = el('a','btn btn--ghost');
