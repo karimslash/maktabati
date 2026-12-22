@@ -63,6 +63,10 @@ img{max-width:100%}
 bdi{unicode-bidi:isolate;white-space:nowrap}
 .hero__stats b{color:var(--ink);font-weight:700;font-size:15px;margin-inline-end:3px}
 
+/* ---------- skills jump ---------- */
+.skill-jump{display:inline-flex;align-items:center;gap:7px;margin-top:16px;padding:8px 14px;border:1px solid var(--accent);border-radius:999px;background:#fff;color:var(--accent);font-size:13px;font-weight:700;text-decoration:none}
+.skill-jump:hover{background:var(--accent);color:#fff}
+
 /* ---------- filters ---------- */
 .filters{position:sticky;top:58px;z-index:20;background:rgba(241,244,249,.95);backdrop-filter:blur(10px);padding:14px 0 10px;border-bottom:1px solid var(--line);margin-bottom:22px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 14px);mask-image:linear-gradient(to left,transparent 0,#000 14px)}
@@ -156,6 +160,7 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
 .page{max-width:900px;margin:0 auto 14px;background:#fff;border-radius:4px;box-shadow:0 4px 22px rgba(0,0,0,.35);overflow:hidden;min-height:120px;display:grid;place-items:center}
 .page canvas{display:block;max-width:100%;height:auto}
 .page__ph{color:#b9b0a3;font-size:13px;padding:40px 0}
+.skill-reader{max-width:1000px;margin:0 auto;padding:22px 24px;border:1px solid #343d49;border-radius:12px;background:#1a2028;color:#edf2f7;font:14px/1.95 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;unicode-bidi:plaintext}
 .reader__state{max-width:520px;margin:14vh auto;text-align:center;color:#e8eef6;padding:0 24px}
 .reader__state h3{font-size:17px;margin-bottom:8px}
 .reader__state p{color:#a9b4c2;font-size:14px;margin:0 0 18px}
@@ -209,6 +214,8 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
 .skill__slug{font-size:11px;color:var(--muted);direction:ltr;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.85}
 .skill__dl{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;white-space:nowrap}
 .skill__dl:hover{background:var(--accent-ink)}
+.skill__read{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent-ink);text-decoration:none;font-size:13.5px;font-weight:700;white-space:nowrap}
+.skill__read:hover{background:var(--accent-soft)}
 .skill__dl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .skill__empty{margin:0;font-size:13px;color:var(--muted);padding:8px 0 2px}
 @media (max-width:560px){
@@ -249,6 +256,7 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
       <span><b id="stat-books">0</b> ملف</span>
       <span><b id="stat-grades">0</b> سنة دراسية</span>
     </div>
+    <a class="skill-jump" href="#skills">مهارات الذكاء الاصطناعي والملفات النصية</a>
   </section>
 
   <div class="filters">
@@ -267,15 +275,15 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
 
   <section class="skills" id="skills" hidden>
     <div class="skills__head">
-      <h2>مهاراتي</h2>
-      <span class="skills__badge">مش كتب — تعليمات</span>
+      <h2>مهارات الذكاء الاصطناعي</h2>
+      <span class="skills__badge">منفصلة عن كتب التدريس</span>
     </div>
-    <p class="skills__sub">كل مهارة في ملف واحد تنزّله وتستخدمه مع أي إيجنت. المهارة طريقة شغل مكتوبة، مش مذكرة تقراها.</p>
+    <p class="skills__sub">افتح المهارة واقرأها هنا، أو انسخ نصها كاملًا والصقه في نموذج الذكاء الاصطناعي الذي تستخدمه. يمكن تنزيل الملفات النصية أيضًا.</p>
     <div id="skills-body"></div>
   </section>
 
   <footer class="foot">
-    <span>ملفاتي — كتب المنهج والمذكرات والمراجعات.</span>
+    <span>ملفاتي — كتب المنهج والمذكرات ومهارات الذكاء الاصطناعي.</span>
     <span>بتتحدّث لوحدها أول ما ترفع ملف جديد. · <a href="admin.html" style="color:var(--accent);text-decoration:none;font-weight:600">إضافة ملفات</a></span>
   </footer>
 </main>
@@ -292,7 +300,8 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
       <button class="tool tool--zoom" id="zoom-out" type="button" title="تصغير" aria-label="تصغير"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
       <button class="tool tool--zoom" id="zoom-in" type="button" title="تكبير" aria-label="تكبير"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
       <button class="tool" id="reader-share" type="button" title="مشاركة" aria-label="مشاركة"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
-      <a class="tool" id="reader-dl" href="#" title="تحميل" aria-label="تحميل" download><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg></a>
+      <button class="tool tool--wide" id="reader-copy" type="button" title="نسخ النص كاملًا" aria-label="نسخ النص كاملًا" hidden>نسخ النص</button>
+      <a class="tool" id="reader-dl" href="#" title="تحميل النص" aria-label="تحميل النص" download><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg></a>
       <button class="tool tool--full" id="reader-full" type="button" title="شاشة كاملة" aria-label="شاشة كاملة"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     </div>
   </div>
@@ -388,21 +397,24 @@ function bookCard(b){
 }
 
 
-/* ---------------- مهاراتي ---------------- */
+/* ---------------- مهارات الذكاء الاصطناعي ---------------- */
 function skillCard(s){
   var a = el('article','skill');
   var top = el('div','skill__top');
   top.appendChild(el('h4',null,s.name));
-  if(s.rules) top.appendChild(el('span','skill__lines', AR_NUM.format(s.rules)+' قاعدة'));
   a.appendChild(top);
   a.appendChild(el('p',null,s.desc||''));
   var foot = el('div','skill__foot');
   if(s.slug) foot.appendChild(el('span','skill__slug', s.slug));
+  var read = el('a','skill__read','اقرأ وانسخ');
+  read.href = '#/skill/' + encodeURIComponent(s.id);
+  read.setAttribute('aria-label','اقرأ وانسخ نص '+s.name);
+  foot.appendChild(read);
   var dl = el('a','skill__dl');
   dl.href = fileUrl(s.file);
   dl.setAttribute('download','');
   dl.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>';
-  dl.appendChild(document.createTextNode(' تنزيل (.zip)'));
+  dl.appendChild(document.createTextNode(' تنزيل النص'));
   foot.appendChild(dl);
   a.appendChild(foot);
   return a;
@@ -628,13 +640,21 @@ function shareBook(b){
 }
 
 /* ---------------- reader ---------------- */
-var R = { pdf:null, book:null, scale:1, dpr:1, observer:null, queue:[], busy:0, rendered:{} };
+var R = { pdf:null, book:null, skill:null, text:'', scale:1, dpr:1, observer:null, queue:[], busy:0, rendered:{} };
 function readerRoot(){ return $('#reader'); }
+function skillViewControls(on){
+  $('#reader-copy').hidden = !on;
+  $('#reader-share').hidden = on;
+  $('#zoom-in').hidden = on; $('#zoom-out').hidden = on;
+  $('#reader-count').hidden = on;
+}
 
 function openReader(id, push){
   var b = state.books.filter(function(x){return x.id===id;})[0];
   if(!b){ toast('الملف مش موجود — يمكن اتنقل أو اتغير اسمه'); location.hash=''; return; }
-  R.book = b;
+  if(R.observer){ R.observer.disconnect(); R.observer = null; }
+  R.book = b; R.skill = null; R.text = ''; R.pdf = null;
+  skillViewControls(false);
   var r = readerRoot();
   r.hidden = false;
   document.body.style.overflow = 'hidden';
@@ -668,6 +688,37 @@ function openReader(id, push){
   }).catch(function(err){
     stage.innerHTML = '';
     stage.appendChild(errorState(b, err));
+  });
+}
+
+
+function openSkill(id, push){
+  var skill = ((state.data && state.data.skills) || []).filter(function(x){return x.id===id;})[0];
+  if(!skill){ toast('المهارة مش موجودة'); location.hash=''; return; }
+  if(R.observer){ R.observer.disconnect(); R.observer = null; }
+  R.book = null; R.skill = skill; R.text = ''; R.pdf = null;
+  skillViewControls(true);
+  var r = readerRoot(); r.hidden = false; document.body.style.overflow = 'hidden';
+  $('#reader-title').textContent = skill.name;
+  $('#reader-count').textContent = '';
+  var stage = $('#reader-stage'); stage.innerHTML = ''; stage.scrollTop = 0;
+  stage.removeEventListener('scroll', onScroll);
+  var dl = $('#reader-dl'); dl.href = fileUrl(skill.file); dl.setAttribute('download','');
+  if(push && location.hash !== '#/skill/'+id) history.pushState(null,'','#/skill/'+id);
+  stage.appendChild(loadingState());
+  fetch(fileUrl(skill.file), {cache:'no-store'}).then(function(res){
+    if(!res.ok) throw new Error('HTTP '+res.status);
+    return res.text();
+  }).then(function(text){
+    if(R.skill !== skill) return;
+    R.text = text; stage.innerHTML = '';
+    var pre = el('pre','skill-reader'); pre.setAttribute('dir','auto'); pre.textContent = text;
+    stage.appendChild(pre);
+  }).catch(function(){
+    if(R.skill !== skill) return;
+    stage.innerHTML = '';
+    var d = el('div','reader__state'); d.appendChild(el('h3',null,'تعذّر فتح النص'));
+    d.appendChild(el('p',null,'جرّب تنزيل الملف النصي من زر التحميل.')); stage.appendChild(d);
   });
 }
 
@@ -792,6 +843,8 @@ function zoom(delta){
 /* ---------------- boot ---------------- */
 function route(){
   var h = location.hash || '';
+  var sm = h.match(/^#\/skill\/(.+)$/);
+  if(sm){ if(!state.data) return; openSkill(decodeURIComponent(sm[1]), false); return; }
   var m = h.match(/^#\/read\/(.+)$/);
   if(m){ if(!state.data) return; openReader(decodeURIComponent(m[1]), false); return; }
   if(!readerRoot().hidden) closeReader(false);
@@ -811,6 +864,10 @@ function boot(){
   $('#zoom-in').addEventListener('click', function(){ zoom(0.2); });
   $('#zoom-out').addEventListener('click', function(){ zoom(-0.2); });
   $('#reader-share').addEventListener('click', function(){ if(R.book) shareBook(R.book); });
+  $('#reader-copy').addEventListener('click', function(){
+    if(!R.text) return;
+    copyText(R.text).then(function(){ toast('اتنسخ نص المهارة كاملًا'); });
+  });
   $('#reader-full').addEventListener('click', function(){
     var d = document.documentElement;
     if(!document.fullscreenElement){ (d.requestFullscreen||d.webkitRequestFullscreen||function(){}).call(d); }
