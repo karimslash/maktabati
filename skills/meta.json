@@ -1,55 +1,142 @@
 {
   "groups": [
-    { "id": "teaching", "name": "شرح وتدريس" },
-    { "id": "video", "name": "فيديو ومحتوى" },
-    { "id": "marketing", "name": "تسويق وبيرسونا" },
-    { "id": "agents", "name": "بناء إيجنتات" }
+    {
+      "id": "ai",
+      "name": "للذكاء الاصطناعي والكتابة"
+    },
+    {
+      "id": "learning",
+      "name": "التعليم وصناعة المحتوى"
+    }
   ],
   "skills": [
     {
-      "id": "explaining-well",
-      "group": "teaching",
-      "name": "الشرح اللي الطالب يستوعبه",
-      "slug": "explaining-well",
-      "desc": "بتشرح الدرس بطريقة تخلي الطالب يستوعبه فعلاً: ترتيب الشرح، أمثلة محلولة، وتقليل الحمل على دماغه.",
-      "rules": 35,
-      "file": "skills/explaining-well.zip"
-    },
-    {
-      "id": "educational-video",
-      "group": "video",
-      "name": "فيديو الشرح اللي بيتفرج عليه لآخره",
-      "slug": "educational-video",
-      "desc": "تبني حلقة شرح الناس تكمّلها: الطول، السكريبت، الإيقاع، وإمتى تطلع صورة.",
-      "rules": 48,
-      "file": "skills/educational-video.zip"
-    },
-    {
-      "id": "children-video",
-      "group": "video",
-      "name": "فيديو الأطفال",
-      "slug": "children-video",
-      "desc": "فيديو للأطفال من ٣ لـ١٠ سنين: المدة، اللغة، التكرار، والقصة اللي ترجّع الطفل للحلقة الجاية.",
-      "rules": 46,
-      "file": "skills/children-video.zip"
-    },
-    {
-      "id": "marketing-personal-brand",
-      "group": "marketing",
-      "name": "التسويق والبراند الشخصي",
-      "slug": "marketing-personal-brand",
-      "desc": "براند شخصي وجمهور من غير ميزانية: الجمهور الأصغر اللي يدفع، التموضع، التغليف، والإطلاق.",
-      "rules": 55,
-      "file": "skills/marketing-personal-brand.zip"
+      "id": "product-building-rules",
+      "group": "ai",
+      "name": "قواعد بناء منتج",
+      "slug": "product-building-rules",
+      "desc": "قواعد لاتخاذ قرار بناء منتج، واختبار الطلب والتكلفة قبل البرمجة.",
+      "file": "skills/product-building-rules.txt"
     },
     {
       "id": "building-ai-agents",
-      "group": "agents",
-      "name": "بناء إيجنتات بتعيش",
+      "group": "ai",
+      "name": "هندسة إيجنتات الذكاء الاصطناعي",
       "slug": "building-ai-agents",
-      "desc": "هندسة إيجنتات تشتغل وتدوم: المعمارية، الأدوات، الذاكرة، التقييم، والتكلفة.",
-      "rules": 69,
-      "file": "skills/building-ai-agents.zip"
+      "desc": "دليل عملي لبناء إيجنتات واختبارها وضبط الأدوات والذاكرة والتكلفة والأمان.",
+      "file": "skills/building-ai-agents.md"
+    },
+    {
+      "id": "linkedin-01",
+      "group": "ai",
+      "name": "LinkedIn: بناء ملف الصوت من منشوراتك",
+      "slug": "linkedin-01",
+      "desc": "يستخرج نبرة الكتابة من منشورات حقيقية ويرجع ملف صوت مضبوط.",
+      "file": "skills/linkedin-01.txt"
+    },
+    {
+      "id": "linkedin-02",
+      "group": "ai",
+      "name": "LinkedIn: كتابة منشور LinkedIn",
+      "slug": "linkedin-02",
+      "desc": "يجهز افتتاحيات ثم منشورًا كاملًا بصوت كريم.",
+      "file": "skills/linkedin-02.txt"
+    },
+    {
+      "id": "linkedin-03",
+      "group": "ai",
+      "name": "LinkedIn: تنقيح النص وإزالة النبرة الآلية",
+      "slug": "linkedin-03",
+      "desc": "يراجع النص ويعيد صياغة ما يبدو عامًا أو آليًا.",
+      "file": "skills/linkedin-03.txt"
+    },
+    {
+      "id": "linkedin-04",
+      "group": "ai",
+      "name": "LinkedIn: كتابة تعليق على منشور",
+      "slug": "linkedin-04",
+      "desc": "يكتب تعليقًا قصيرًا يضيف ملاحظة فعلية.",
+      "file": "skills/linkedin-04.txt"
+    },
+    {
+      "id": "linkedin-05",
+      "group": "ai",
+      "name": "LinkedIn: الرد على تعليقات LinkedIn",
+      "slug": "linkedin-05",
+      "desc": "يرد على التعليقات بلغتها وبحسب نوع السؤال.",
+      "file": "skills/linkedin-05.txt"
+    },
+    {
+      "id": "linkedin-06",
+      "group": "ai",
+      "name": "LinkedIn: افتتاح رسالة LinkedIn خاصة",
+      "slug": "linkedin-06",
+      "desc": "يكتب افتتاحيات مناسبة لمسؤول توظيف أو ولي أمر.",
+      "file": "skills/linkedin-06.txt"
+    },
+    {
+      "id": "linkedin-07",
+      "group": "ai",
+      "name": "LinkedIn: تقييم ملف LinkedIn",
+      "slug": "linkedin-07",
+      "desc": "يقيم الملف ويقترح تغييرات ونصوصًا جاهزة.",
+      "file": "skills/linkedin-07.txt"
+    },
+    {
+      "id": "linkedin-08",
+      "group": "ai",
+      "name": "LinkedIn: خطة محتوى أسبوعية",
+      "slug": "linkedin-08",
+      "desc": "يرتب أربعة منشورات أسبوعيًا مع الجمهور والافتتاحية.",
+      "file": "skills/linkedin-08.txt"
+    },
+    {
+      "id": "linkedin-09",
+      "group": "ai",
+      "name": "LinkedIn: تحويل موقف حقيقي إلى منشور",
+      "slug": "linkedin-09",
+      "desc": "يطلع زوايا مختلفة من درس أو باج أو سؤال حقيقي.",
+      "file": "skills/linkedin-09.txt"
+    },
+    {
+      "id": "linkedin-10",
+      "group": "ai",
+      "name": "LinkedIn: تحويل درس أو مشروع إلى كاروسيل",
+      "slug": "linkedin-10",
+      "desc": "يبني مخطط شرائح واضحًا بالعربي والكود.",
+      "file": "skills/linkedin-10.txt"
+    },
+    {
+      "id": "linkedin-11",
+      "group": "ai",
+      "name": "LinkedIn: ترجمة منشور عربي إلى إنجليزي",
+      "slug": "linkedin-11",
+      "desc": "يترجم مع الحفاظ على الافتتاحية والترتيب والنبرة.",
+      "file": "skills/linkedin-11.txt"
+    },
+    {
+      "id": "explaining-well",
+      "group": "learning",
+      "name": "شرح يخلي الطالب يستوعب",
+      "slug": "explaining-well",
+      "desc": "ترتيب الشرح والأمثلة والتأكد من الفهم بطريقة عملية.",
+      "file": "skills/explaining-well.md"
+    },
+    {
+      "id": "educational-video",
+      "group": "learning",
+      "name": "إعداد فيديو شرح تعليمي",
+      "slug": "educational-video",
+      "desc": "إرشادات للسكريبت والصورة والصوت والإيقاع وبنية الحلقة التعليمية.",
+      "file": "skills/educational-video.md"
+    },
+    {
+      "id": "children-video",
+      "group": "learning",
+      "name": "إعداد فيديو للأطفال",
+      "slug": "children-video",
+      "desc": "إرشادات لعمر المشاهد واللغة والمشاركة وبنية محتوى الأطفال.",
+      "file": "skills/children-video.md"
     }
   ]
 }
