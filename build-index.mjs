@@ -16,6 +16,7 @@ const SITE = {
 };
 
 const GRADES = [
+  { id: 'projects', name: 'مشاريع', aliases: ['projects', 'project', 'مشاريع', 'مشروع'] },
   { id: 'p4',    name: 'رابعة ابتدائي',  aliases: ['p4', 'grade4', 'رابعة', 'رابعة ابتدائي', 'رابعة إبتدائي'] },
   { id: 'p5',    name: 'خامسة ابتدائي',  aliases: ['p5', 'grade5', 'خامسة', 'خامسة ابتدائي'] },
   { id: 'p6',    name: 'سادسة ابتدائي',  aliases: ['p6', 'grade6', 'سادسة', 'سادسة ابتدائي'] },
@@ -45,6 +46,7 @@ const KINDS = [
   { id: 'holool',    name: 'حلول',         aliases: ['holool', 'حل', 'حلول', 'اجابات', 'إجابات', 'solutions', 'answers', 'solved'] },
   { id: 'molakhas',  name: 'ملخصات',       aliases: ['molakhas', 'ملخص', 'ملخصات', 'summary'] },
   { id: 'tamarin',   name: 'تمارين',       aliases: ['tamarin', 'تمارين', 'exercises'] },
+  { id: 'tracker',   name: 'مشروع التراكر', aliases: ['tracker', 'traccar', 'التراكر', 'مشروع التراكر', 'tracking'] },
   { id: 'bahth',     name: 'ملفات بحث',    aliases: ['bahth', 'ملفات بحث'] },
   { id: 'other',     name: 'ملفات تانية',  aliases: ['other', 'متنوع'] }
 ];
