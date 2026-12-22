@@ -762,13 +762,14 @@ function openReader(id, push){
       stage.appendChild(p);
     }
     $('#reader-count').textContent = '1 / ' + pdf.numPages;
+    // Start the visible first page before the observer queues any nearby pages.
+    queueRender(1);
     if(R.observer) R.observer.disconnect();
     R.observer = new IntersectionObserver(function(entries){
       entries.forEach(function(en){ if(en.isIntersecting) queueRender(+en.target.dataset.p); });
     }, { root: stage, rootMargin: '900px 0px' });
     Array.prototype.forEach.call(stage.querySelectorAll('.page'), function(p){ R.observer.observe(p); });
     stage.addEventListener('scroll', onScroll, {passive:true});
-    requestAnimationFrame(function(){ queueRender(1); });
   }).catch(function(err){
     stage.innerHTML = '';
     stage.appendChild(errorState(b, err));
@@ -849,6 +850,9 @@ function loadPdf(file){
   return pdfPromise.then(function(mod){
     return mod.getDocument({
       url: url,
+      // Keep range loading focused on the pages the reader actually displays.
+      disableStream: true,
+      disableAutoFetch: true,
       cMapUrl: PDFJS_CDNS[0] + 'cmaps/',
       cMapPacked: true,
       standardFontDataUrl: PDFJS_CDNS[0] + 'standard_fonts/'
