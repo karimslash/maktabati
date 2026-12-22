@@ -17,7 +17,7 @@
   --sharh:#7a1f35; --karasa:#1f4e79; --hal:#2c6a68; --morag3a:#6b2f5e;
   --emtehanat:#a8324a; --molakhas:#4a5b7a; --tamarin:#3f3f6b; --other:#68737f;
   --r:14px; --shadow:0 1px 2px rgba(35,28,16,.05),0 8px 24px -12px rgba(35,28,16,.18);
-  --maxw:1120px;
+  --maxw:1120px; --topbar-h:58px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -38,6 +38,11 @@ img{max-width:100%}
 /* ---------- top bar ---------- */
 .topbar{position:sticky;top:0;z-index:30;background:var(--accent);border-bottom:1px solid rgba(0,0,0,.14);box-shadow:0 1px 12px rgba(22,26,32,.1)}
 .topbar__in{max-width:var(--maxw);margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px}
+.topbar__back{display:inline-flex;align-items:center;gap:5px;flex:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);color:#fff;border-radius:10px;padding:7px 11px;font-size:13px;font-weight:600;cursor:pointer;min-height:38px;transition:.14s}
+.topbar__back:hover{background:rgba(255,255,255,.26)}
+.topbar__back:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.topbar__back svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.topbar__back[hidden]{display:none}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
 .brand__mark{width:34px;height:34px;border-radius:10px;background:rgba(255,255,255,.16);display:grid;place-items:center;flex:none}
 .brand__mark svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
@@ -68,7 +73,7 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
 .skill-jump:hover{background:var(--accent);color:#fff}
 
 /* ---------- filters ---------- */
-.filters{position:sticky;top:58px;z-index:20;background:rgba(241,244,249,.95);backdrop-filter:blur(10px);padding:14px 0 10px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.filters{position:sticky;top:var(--topbar-h,58px);z-index:20;background:rgba(241,244,249,.95);backdrop-filter:blur(10px);padding:14px 0 10px;border-bottom:1px solid var(--line);margin-bottom:22px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 14px);mask-image:linear-gradient(to left,transparent 0,#000 14px)}
 .chips::-webkit-scrollbar{display:none}
 .chip{
@@ -81,7 +86,7 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
 .chips--sub .chip{font-size:12.5px;padding:5px 12px}
 
 /* ---------- groups ---------- */
-.grade{margin:0 0 34px;scroll-margin-top:140px}
+.grade{margin:0 0 34px;scroll-margin-top:calc(var(--topbar-h,58px) + 90px)}
 .grade__head{display:flex;align-items:baseline;gap:12px;margin:0 0 4px}
 .grade__head h2{font-size:20px;letter-spacing:-.2px;color:var(--accent)}
 .grade__head span{font-size:12.5px;color:var(--muted)}
@@ -177,7 +182,13 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
   .topbar__in{padding:10px 14px;gap:10px;flex-wrap:wrap}
   .search{max-width:none;order:3;flex-basis:100%;margin-inline-start:0}
   .brand__sub{display:none}
-  .filters{top:0;position:static;padding:10px 0 8px}
+  .filters{position:sticky;top:var(--topbar-h,100px);padding:8px 0 6px;margin-bottom:16px;background:var(--paper);backdrop-filter:none}
+  .chip{padding:6px 12px;font-size:12.5px}
+  .chips--sub{margin-top:6px}
+  .chips--sub .chip{padding:4px 10px;font-size:11.5px}
+  .topbar__back{padding:7px 9px}
+  .topbar__back span{display:none}
+  .skills{scroll-margin-top:calc(var(--topbar-h,100px) + 10px)}
   .hero{padding:24px 0 4px}
   .wrap{padding:0 14px}
   .grid{grid-template-columns:1fr;gap:11px}
@@ -231,7 +242,11 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
 
 <header class="topbar">
   <div class="topbar__in">
-    <a class="brand" href="#" onclick="if(location.hash){history.pushState(null,'',location.pathname);location.reload();}return false;">
+    <button class="topbar__back" id="site-back" type="button" aria-label="رجوع" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      <span>رجوع</span>
+    </button>
+    <a class="brand" href="#" id="brand-home">
       <span class="brand__mark" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M4 5.5h6a2 2 0 0 1 2 2v11a2 2 0 0 0-2-2H4z"/><path d="M20 5.5h-6a2 2 0 0 0-2 2v11a2 2 0 0 1 2-2h6z"/></svg>
       </span>
@@ -322,6 +337,20 @@ var el = function(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.c
 var AR_NUM = new Intl.NumberFormat('ar-EG');
 var COLL = new Intl.Collator('ar');
 var MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+var navStack = [];   // الشاشات اللي رحناها جوه الموقع، عشان سهم الرجوع يرجع خطوة خطوة
+
+function syncChromeH(){
+  var tb = document.querySelector('.topbar');
+  if(tb) document.documentElement.style.setProperty('--topbar-h', tb.offsetHeight + 'px');
+}
+/* المكتبة الكاملة من غير فلتر ولا بحث = الشاشة الرئيسية، مفيش رجوع منها */
+function inRootView(){
+  return (state.view||'books')==='books' && !state.q && state.grade==='all' && state.source==='all' && state.kind==='all' && state.subject==='all';
+}
+function setBack(){
+  var b = $('#site-back');
+  if(b) b.hidden = inRootView() && readerRoot().hidden;
+}
 
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
 function fmtSize(b){ if(!b) return ''; var mb=b/1048576; if(mb>=1) return (mb<10? mb.toFixed(1): Math.round(mb))+' م.ب'; return Math.max(1,Math.round(b/1024))+' ك.ب'; }
@@ -336,7 +365,7 @@ function saveFilterHistory(snapshot){
   entry.maktabatiFilter = snapshot;
   history.replaceState(entry, '', location.href);
 }
-function restoreFilterState(snapshot){
+function restoreFilterState(snapshot, skipScroll){
   if(!snapshot) return;
   state.view = snapshot.view==='skills' ? 'skills' : 'books';
   state.q = snapshot.q||'';
@@ -348,7 +377,7 @@ function restoreFilterState(snapshot){
   syncChips();
   renderList();
   renderView();
-  if(Number.isFinite(snapshot.scrollY)) requestAnimationFrame(function(){ window.scrollTo(0,snapshot.scrollY); });
+  if(!skipScroll && Number.isFinite(snapshot.scrollY)) requestAnimationFrame(function(){ window.scrollTo(0,snapshot.scrollY); });
 }
 function renderView(){
   var skillsView = state.view==='skills';
@@ -358,6 +387,7 @@ function renderView(){
   if(skills) skills.hidden=!skillsView;
   if(stats) stats.hidden=skillsView || !state.books.length;
   if(count) count.hidden=skillsView;
+  setBack();
 }
 function selectFilter(key, value){
   var next = {view:key==='view' && value==='skills' ? 'skills' : 'books', q:'', grade:'all', source:'all', kind:'all', subject:'all', scrollY:0};
@@ -366,8 +396,21 @@ function selectFilter(key, value){
   if(current.view===next.view && current.q===next.q && current.grade===next.grade && current.source===next.source && current.kind===next.kind && current.subject===next.subject) return;
   saveFilterHistory(current);
   history.pushState({maktabatiFilter:next}, '', location.href);
-  restoreFilterState(next);
+  navStack.push(current);
+  if(navStack.length > 30) navStack.shift();
+  setBack();
+  restoreFilterState(next, true);
+  alignToList();
   if(next.view==='skills') requestAnimationFrame(function(){ var root=$('#skills'); if(root) root.scrollIntoView({behavior:'smooth',block:'start'}); });
+}
+/* خلي بداية النتايج تحت الشرائط الثابتة، من غير ما الصفحة ترجع لفوق */
+function alignToList(){
+  if(state.view==='skills') return;
+  var list = $('#list'); if(!list) return;
+  var tb = document.querySelector('.topbar'), fl = document.querySelector('.filters');
+  var chrome = (tb?tb.offsetHeight:0) + (fl?fl.offsetHeight:0);
+  var top = list.getBoundingClientRect().top + (window.scrollY||0) - chrome - 10;
+  if((window.scrollY||0) > top) window.scrollTo(0, Math.max(0, top));
 }
 function seedFilterHistory(){
   var entry = history.state && history.state.maktabatiFilter;
@@ -861,7 +904,35 @@ function closeReader(push){
   if(R.observer){ R.observer.disconnect(); R.observer = null; }
   R.pdf = null; R.rendered = {}; R.queue = [];
   var stage = $('#reader-stage'); stage.removeEventListener('scroll', onScroll); stage.innerHTML='';
-  if(push && location.hash) history.pushState(null,'',location.pathname+location.search);
+  if(push && location.hash){ history.pushState(null,'',location.pathname+location.search); }
+  setBack();
+}
+/* سهم الرجوع بتاع الموقع: خطوة واحدة لجوه، من غير زرار رجوع المتصفح */
+function backStep(){
+  if(!readerRoot().hidden){
+    closeReader(false);
+    if(location.hash) history.replaceState({maktabatiFilter:filterSnapshot()}, '', location.pathname+location.search);
+    setBack();
+    return;
+  }
+  var prev = navStack.pop();
+  if(prev){
+    history.replaceState({maktabatiFilter:prev}, '', location.href);
+    restoreFilterState(prev);
+  } else {
+    goHome();
+  }
+  setBack();
+}
+/* الملفاتي = الرئيسية: يرجّع المكتبة كاملة ويمسح الفلاتر */
+function goHome(){
+  var root = {view:'books', q:'', grade:'all', source:'all', kind:'all', subject:'all', scrollY:0};
+  if(!readerRoot().hidden) closeReader(false);
+  if(location.hash) history.replaceState({maktabatiFilter:root}, '', location.pathname+location.search);
+  navStack.length = 0;
+  restoreFilterState(root, true);
+  setBack();
+  window.scrollTo({top:0, behavior:'smooth'});
 }
 function zoom(delta){
   var next = Math.round((R.scale + delta)*10)/10;
@@ -898,10 +969,19 @@ function route(){
 function boot(){
   R.dpr = Math.min(window.devicePixelRatio||1, 2);
   seedFilterHistory();
+  syncChromeH();
+  setBack();
+  window.addEventListener('load', syncChromeH);
+  window.addEventListener('resize', syncChromeH);
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(syncChromeH).catch(function(){});
+  var back = $('#site-back');
+  if(back) back.addEventListener('click', function(){ backStep(); });
+  var brand = $('#brand-home');
+  if(brand) brand.addEventListener('click', function(e){ e.preventDefault(); goHome(); });
   $('#q').addEventListener('input', function(e){
-    state.q = e.target.value; renderList();
+    state.q = e.target.value; renderList(); setBack();
   });
-  $('#reader-back').addEventListener('click', function(){ history.back(); });
+  $('#reader-back').addEventListener('click', function(){ backStep(); });
   $('#reader-close-x') && $('#reader-close-x').addEventListener('click', function(){ closeReader(true); });
   $('#zoom-in').addEventListener('click', function(){ zoom(0.2); });
   $('#zoom-out').addEventListener('click', function(){ zoom(-0.2); });
@@ -923,6 +1003,7 @@ function boot(){
   window.addEventListener('popstate', function(e){
     if(e.state && e.state.maktabatiFilter) restoreFilterState(e.state.maktabatiFilter);
     route();
+    setBack();
   });
   var skillJump = document.querySelector('.skill-jump');
   if(skillJump) skillJump.addEventListener('click', function(e){ e.preventDefault(); selectFilter('view','skills'); });
