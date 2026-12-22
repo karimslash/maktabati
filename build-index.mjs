@@ -26,6 +26,7 @@ const GRADES = [
   { id: 'sec2',  name: 'تانية ثانوي',    aliases: ['sec2', 'sec-2', 'grade11', 'تانية ثانوي', 'ثانية ثانوي'] },
   { id: 'bac1',  name: 'أولى بكالوريا',  aliases: ['bac1', 'bac-1', 'اولى بكالوريا', 'أولى بكالوريا'] },
   { id: 'bac2',  name: 'تانية بكالوريا', aliases: ['bac2', 'bac-2', 'تانية بكالوريا', 'ثانية بكالوريا'] },
+  { id: 'tracker', name: 'مشروع منصة التتبع', aliases: ['tracker', 'traccar', 'تتبع', 'منصة التتبع', 'مشروع منصة التتبع', 'tracking', 'tracker-project'] },
   { id: 'other', name: 'ملفات عامة',     aliases: ['other', 'misc', 'عام', 'عامة'] }
 ];
 
@@ -44,6 +45,7 @@ const KINDS = [
   { id: 'holool',    name: 'حلول',         aliases: ['holool', 'حل', 'حلول', 'اجابات', 'إجابات', 'solutions', 'answers', 'solved'] },
   { id: 'molakhas',  name: 'ملخصات',       aliases: ['molakhas', 'ملخص', 'ملخصات', 'summary'] },
   { id: 'tamarin',   name: 'تمارين',       aliases: ['tamarin', 'تمارين', 'exercises'] },
+  { id: 'bahth',     name: 'ملفات بحث',    aliases: ['bahth', 'ملفات بحث'] },
   { id: 'other',     name: 'ملفات تانية',  aliases: ['other', 'متنوع'] }
 ];
 
