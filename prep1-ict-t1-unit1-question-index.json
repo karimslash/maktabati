@@ -1,0 +1,1172 @@
+{
+  "schema": 1,
+  "grade": "prep1",
+  "term": 1,
+  "year": "2026/27",
+  "subject": "ICT English",
+  "unit": {
+    "number": 1,
+    "title": "Digital Programs and Applications",
+    "lessons": [
+      {
+        "number": 1,
+        "title": "Green Technology",
+        "title_ar": "التكنولوجيا الخضراء",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 1 T2 TF1",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W1.pdf",
+            "kind": "tf",
+            "text": "The idea behind sensors in water taps is simply to stop the water flow automaticly.",
+            "data": null,
+            "id": "U1-L01-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 1 T1 TF1",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W1.pdf",
+            "kind": "tf",
+            "text": "Green technology tools contribute to an increase in the rate of environmental pollution as a result of their use.",
+            "data": null,
+            "id": "U1-L01-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 14 T2 A1",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الرابع-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "write",
+            "text": "Why the electric car is consider one of the form of green technology?",
+            "data": null,
+            "id": "U1-L01-03"
+          },
+          {
+            "source": "PS-MID",
+            "locator": "PDF p. 2 MC2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/نماذج-استرشادية-لامتحان-نصف-العام-ict-لغات-الصف-الأول-الإعدادي-توجيه-الكمبيوتر",
+            "kind": "mc",
+            "text": "Examples of renewable energy include: A) Solar energy. B) Coal. C) Petroleum. D) Natural gas.",
+            "data": null,
+            "id": "U1-L01-04"
+          },
+          {
+            "source": "PONY",
+            "locator": "PDF p. 9 MC6",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/external/sharh/prep1-pony-ict-2027-t1.pdf#page=9",
+            "kind": "mc",
+            "text": "Solar energy uses .......... to generate electricity. A) solar panels B) wind turbines C) dams D) batteries",
+            "data": null,
+            "id": "U1-L01-05"
+          },
+          {
+            "source": "PONY",
+            "locator": "PDF p. 9 MC3",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/external/sharh/prep1-pony-ict-2027-t1.pdf#page=9",
+            "kind": "mc",
+            "text": "Electric vehicles use .......... to operate. A) gas B) batteries C) the sun D) wind",
+            "data": null,
+            "id": "U1-L01-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E2",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "mc",
+            "text": "Which one is a renewable energy source? A) Solar energy B) Coal C) Diesel D) Gasoline",
+            "data": null,
+            "id": "U1-L01-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E5",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "mc",
+            "text": "Which field of green technology includes compost? A) Waste recycling B) Smart transport C) Water treatment D) Renewable energy",
+            "data": null,
+            "id": "U1-L01-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E8",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "tf",
+            "text": "Electric cars reduce harmful exhaust emissions.",
+            "data": null,
+            "id": "U1-L01-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E10",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "fill",
+            "text": "The use of the Earth's internal heat to produce electricity is called ________ energy.",
+            "data": null,
+            "id": "U1-L01-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 21 · M6",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=21",
+            "kind": "write",
+            "text": "Mention the 4 fields in which green technology is used.",
+            "data": null,
+            "id": "U1-L01-11"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 21 · M7",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=21",
+            "kind": "write",
+            "text": "Egypt is turning to electric vehicles. State one goal of this shift.",
+            "data": null,
+            "id": "U1-L01-12"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 26 · H1",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=26",
+            "kind": "write",
+            "text": "Your school wants to cut electricity bills and water use. Suggest three green technology solutions and name the field of each.",
+            "data": null,
+            "id": "U1-L01-13"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 26 · H5",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=26",
+            "kind": "write",
+            "text": "Design (in 3 lines) a sensor idea that saves electricity in your classroom.",
+            "data": null,
+            "id": "U1-L01-14"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Digital Transformation",
+        "title_ar": "التحول الرقمي",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 2 T2 TF2",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W2.pdf",
+            "kind": "tf",
+            "text": "from examples of green technology and digital transformation applications together are smart cities.",
+            "data": null,
+            "id": "U1-L02-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 2 T1 TF1",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W2.pdf",
+            "kind": "tf",
+            "text": "Green technology does not help accelerate the digital transformation process.",
+            "data": null,
+            "id": "U1-L02-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 14 T3 A1",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الرابع-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "write",
+            "text": "Why using Egypt digital platform is consider one of the responsible use of internet site?",
+            "data": null,
+            "id": "U1-L02-03"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E15",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "mc",
+            "text": "Digital transformation means ... A) Playing games B) Combining digital technology into all aspects of work C) Buying more paper D) Stopping the internet",
+            "data": null,
+            "id": "U1-L02-04"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E16",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "mc",
+            "text": "The \"Digital Egypt\" platform is used to ... A) Write code B) Play music C) Edit photos D) Pay bills and get government services online",
+            "data": null,
+            "id": "U1-L02-05"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E20",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "mc",
+            "text": "Zoom and Google Meet are examples of ... A) Recycling tools B) Operating systems C) Payment tools D) Collaboration and communication tools",
+            "data": null,
+            "id": "U1-L02-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E23",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "tf",
+            "text": "Green technology and digital transformation have nothing in common.",
+            "data": null,
+            "id": "U1-L02-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 21 · M9",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=21",
+            "kind": "write",
+            "text": "Mention three benefits of digital transformation for companies.",
+            "data": null,
+            "id": "U1-L02-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 21 · M14",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=21",
+            "kind": "mc",
+            "text": "Smart farming that uses sensors and data to save water is an example of ... A) Only manual farming B) Waste recycling only C) Integration of green technology with digital transformation D) A social media app",
+            "data": null,
+            "id": "U1-L02-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 26 · H11",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=26",
+            "kind": "write",
+            "text": "Why do smart cities combine green technology and digital transformation? Give two benefits of the combination.",
+            "data": null,
+            "id": "U1-L02-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 26 · H12",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=26",
+            "kind": "write",
+            "text": "A restaurant wants to become \"digital\". Suggest four actions using the lesson tools.",
+            "data": null,
+            "id": "U1-L02-11"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Operating Systems",
+        "title_ar": "نظم التشغيل",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 3 T3 A2",
+            "source_url": "https://www.nezakr.net/edu/p/3345/",
+            "kind": "write",
+            "text": "What operating systems do servers use?",
+            "data": null,
+            "id": "U1-L03-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 3 T1 TF2",
+            "source_url": "https://www.nezakr.net/edu/p/3345/",
+            "kind": "tf",
+            "text": "Smart TVs run on operating systems such as Android TV and Tizen.",
+            "data": null,
+            "id": "U1-L03-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 3 T1 TF1",
+            "source_url": "https://www.nezakr.net/edu/p/3345/",
+            "kind": "tf",
+            "text": "The computer's hardware components are managed through word processing software.",
+            "data": null,
+            "id": "U1-L03-03"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E28",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "mc",
+            "text": "The operating system is ... A) A search engine B) An interface between hardware and software C) A printer D) A game",
+            "data": null,
+            "id": "U1-L03-04"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 17 · E30",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=17",
+            "kind": "mc",
+            "text": "Smartphones and tablets use operating systems like ... A) Zoom and Meet B) Android and iOS C) Gmail and Drive D) Excel and Word",
+            "data": null,
+            "id": "U1-L03-05"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E33",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "mc",
+            "text": "POS stands for ... A) Power of System B) Point of Sale C) Paper on Screen D) Print on Server",
+            "data": null,
+            "id": "U1-L03-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E35",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "tf",
+            "text": "Desktop computers can use Windows, macOS and Linux.",
+            "data": null,
+            "id": "U1-L03-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 22 · M17",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=22",
+            "kind": "write",
+            "text": "Mention three functions of an operating system.",
+            "data": null,
+            "id": "U1-L03-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 22 · M22",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=22",
+            "kind": "write",
+            "text": "Name the operating system type for: a smartwatch, a Wi-Fi router, a game console.",
+            "data": null,
+            "id": "U1-L03-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 26 · H13",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=26",
+            "kind": "write",
+            "text": "Why is the start screen of the OS different from one device to another? Give two reasons.",
+            "data": null,
+            "id": "U1-L03-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 27 · H16",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=27",
+            "kind": "write",
+            "text": "A student says \"My smartwatch is just hardware, no OS needed.\" Refute with two points.",
+            "data": null,
+            "id": "U1-L03-11"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Installing & Removing Software and Peripherals",
+        "title_ar": "تثبيت وإزالة البرامج والأجهزة الملحقة",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 4 T1 A2",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W4.pdf",
+            "kind": "write",
+            "text": "How can you delete certain programs from the computer without needing to access the control Panel?",
+            "data": null,
+            "id": "U1-L04-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 4 T1 TF2",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W4.pdf",
+            "kind": "tf",
+            "text": "Operating systems support many computer peripherals such as printers and webcams.",
+            "data": null,
+            "id": "U1-L04-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 5 T1 A1",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W5.pdf",
+            "kind": "write",
+            "text": "What is meant by the feature \"Plug and Play\" in operating systems?",
+            "data": null,
+            "id": "U1-L04-03"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 15 T2 TF2",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W15.pdf",
+            "kind": "tf",
+            "text": "The operating system helps you uninstall a program.",
+            "data": null,
+            "id": "U1-L04-04"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E41",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "mc",
+            "text": "Software downloaded from the internet comes as a ... A) Printer B) File used to install it C) Paper D) CD",
+            "data": null,
+            "id": "U1-L04-05"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E43",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "mc",
+            "text": "Where can you uninstall a program in Windows? A) Notepad B) Control Panel C) Paint D) Calculator",
+            "data": null,
+            "id": "U1-L04-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E45",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "mc",
+            "text": "A \"driver\" is ... A) A person B) A USB cable C) A game D) Files that let the OS use a device",
+            "data": null,
+            "id": "U1-L04-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E47",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "tf",
+            "text": "The steps to install different programs are always exactly the same.",
+            "data": null,
+            "id": "U1-L04-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 22 · M25",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=22",
+            "kind": "write",
+            "text": "Write the steps to uninstall a program using the Control Panel.",
+            "data": null,
+            "id": "U1-L04-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 22 · M27",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=22",
+            "kind": "write",
+            "text": "What does the OS do if it cannot find a matching driver for a new device?",
+            "data": null,
+            "id": "U1-L04-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 27 · H22",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=27",
+            "kind": "write",
+            "text": "A student clicked Uninstall in Control Panel but the program is still in the Start screen, and he deleted the icon only. Explain what is wrong and the correct steps.",
+            "data": null,
+            "id": "U1-L04-11"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Email",
+        "title_ar": "البريد الإلكتروني",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 6 T1 A1",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W6.pdf",
+            "kind": "write",
+            "text": "What is one of the key features that makes using email preferable for many people?",
+            "data": null,
+            "id": "U1-L05-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 6 T1 TF1",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W6.pdf",
+            "kind": "tf",
+            "text": "From email service providers YouTube.",
+            "data": null,
+            "id": "U1-L05-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 7 T1 A2",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W7.pdf",
+            "kind": "write",
+            "text": "What is the essential requirement to create username for Gmail account?",
+            "data": null,
+            "id": "U1-L05-03"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 7 T1 TF2",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W7.pdf",
+            "kind": "tf",
+            "text": "Email is considered as direct communication tools.",
+            "data": null,
+            "id": "U1-L05-04"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 15 T3 A1",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W15.pdf",
+            "kind": "write",
+            "text": "How can you sign out of your Gmail account?",
+            "data": null,
+            "id": "U1-L05-05"
+          },
+          {
+            "source": "PS-NOV",
+            "locator": "PDF p. 6 Q3.10",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/نماذج-استرشادية-لاختبار-شهر-نوفمبر-ict-لغات-الصف-الأول-الإعدادي-توجيه-الكمبيوتر",
+            "kind": "write",
+            "text": "What is the correct classification of email in terms of the type of communication (is it direct or indirect)?",
+            "data": null,
+            "id": "U1-L05-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E55",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "mc",
+            "text": "Email is a ... communication system. A) Direct B) Digital C) Printed D) Manual",
+            "data": null,
+            "id": "U1-L05-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E57",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "mc",
+            "text": "The symbol that separates the user name from the domain name is ... A) % B) @ C) & D) #",
+            "data": null,
+            "id": "U1-L05-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E59",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "mc",
+            "text": "To use Gmail you must create a ... A) Text file B) Presentation C) Google Account D) Bank account",
+            "data": null,
+            "id": "U1-L05-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 18 · E64",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=18",
+            "kind": "tf",
+            "text": "Email is not one of the cloud computing tools.",
+            "data": null,
+            "id": "U1-L05-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 22 · M30",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=22",
+            "kind": "write",
+            "text": "Mention the three parts of an email address, with an example.",
+            "data": null,
+            "id": "U1-L05-11"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 22 · M31",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=22",
+            "kind": "write",
+            "text": "Write three advantages and two disadvantages of email.",
+            "data": null,
+            "id": "U1-L05-12"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 27 · H25",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=27",
+            "kind": "write",
+            "text": "A teacher wants to send a project file to 30 students. Why is email a good choice and what is one risk?",
+            "data": null,
+            "id": "U1-L05-13"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Cloud Computing",
+        "title_ar": "الحوسبة السحابية",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 8 T1 A2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الثامن-الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية",
+            "kind": "write",
+            "text": "How electronic resource sharing service through clouds is defined?",
+            "data": null,
+            "id": "U1-L06-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 8 T1 TF2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الثامن-الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية",
+            "kind": "tf",
+            "text": "The service of storing, sharing and accessing files any time from any place is called cloud storage.",
+            "data": null,
+            "id": "U1-L06-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 14 T1 A2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الرابع-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "write",
+            "text": "What is the error in consider cloud computing a local storage in computer only?",
+            "data": null,
+            "id": "U1-L06-03"
+          },
+          {
+            "source": "PS-NOV",
+            "locator": "PDF p. 4 Q2.8",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/نماذج-استرشادية-لاختبار-شهر-نوفمبر-ict-لغات-الصف-الأول-الإعدادي-توجيه-الكمبيوتر",
+            "kind": "mc",
+            "text": "One of the famous cloud computing service providers is A) Google Docs. B) Google Sheets. C) Google Classroom. D) Google Cloud Platform.",
+            "data": null,
+            "id": "U1-L06-04"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E68",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "mc",
+            "text": "Cloud computing is a model for providing ... over the Internet. A) Printers B) CDs C) Digital services D) Papers",
+            "data": null,
+            "id": "U1-L06-05"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E70",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "mc",
+            "text": "Google Docs is a cloud ... A) Presentation B) Word processing program C) Spreadsheet D) Browser",
+            "data": null,
+            "id": "U1-L06-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E72",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "mc",
+            "text": "Google Classroom is a cloud ... A) Printer B) Collaboration tool C) Payment card D) Router",
+            "data": null,
+            "id": "U1-L06-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E74",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "tf",
+            "text": "You can access cloud data from anywhere with internet.",
+            "data": null,
+            "id": "U1-L06-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 23 · M37",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=23",
+            "kind": "write",
+            "text": "Write three benefits of cloud computing.",
+            "data": null,
+            "id": "U1-L06-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 23 · M40",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=23",
+            "kind": "mc",
+            "text": "A student uses Google Sheets to organise data and create charts. Which area is this? A) Healthcare B) Entertainment C) Gaming D) Producing projects",
+            "data": null,
+            "id": "U1-L06-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 27 · H30",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=27",
+            "kind": "tf",
+            "text": "\"Cloud storage means files are stored locally on your computer.\" True or false?",
+            "data": null,
+            "id": "U1-L06-11"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 28 · H31",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=28",
+            "kind": "write",
+            "text": "Classify each as storage, software service or sharing: (1) saving a photo on Google Drive (2) editing a document in Docs (3) sending a Drive link to a friend.",
+            "data": null,
+            "id": "U1-L06-12"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Google Meet & Project Management",
+        "title_ar": "جوجل ميت وإدارة المشروع",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 9 T1 A1",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-التاسع-الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية",
+            "kind": "write",
+            "text": "What is the method follow to invite others to join \"Google meet\" session?",
+            "data": null,
+            "id": "U1-L07-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 9 T1 TF1",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-التاسع-الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية",
+            "kind": "tf",
+            "text": "To access \"Google meet\" service, you must have a bank account.",
+            "data": null,
+            "id": "U1-L07-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 15 T1 TF2",
+            "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/ClassrHomeAssessmentsTest/ICT_English_Prep1_TR1_W15.pdf",
+            "kind": "tf",
+            "text": "The Google Meet application is one of the ways of direct communication.",
+            "data": null,
+            "id": "U1-L07-03"
+          },
+          {
+            "source": "PS-NOV",
+            "locator": "PDF p. 5 Q2.15",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/نماذج-استرشادية-لاختبار-شهر-نوفمبر-ict-لغات-الصف-الأول-الإعدادي-توجيه-الكمبيوتر",
+            "kind": "mc",
+            "text": "To express your opinion in an organized way during a “Google Meet” meeting, you can click on A) The meeting link. B) The hand icon. C) Speaking at any time. D) Leaving before the meeting ends.",
+            "data": null,
+            "id": "U1-L07-04"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E80",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "mc",
+            "text": "Google Meet is a ... service. A) Audio only B) Storage C) Video conferencing D) Printing",
+            "data": null,
+            "id": "U1-L07-05"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E87",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "tf",
+            "text": "You can send the meeting link to anyone without asking the owner.",
+            "data": null,
+            "id": "U1-L07-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E89",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "tf",
+            "text": "Google Meet can be opened from meet.google.com.",
+            "data": null,
+            "id": "U1-L07-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 23 · M44",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=23",
+            "kind": "write",
+            "text": "Write the steps to start an instant meeting.",
+            "data": null,
+            "id": "U1-L07-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 23 · M45",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=23",
+            "kind": "write",
+            "text": "Mention three general rules during a Google Meet meeting.",
+            "data": null,
+            "id": "U1-L07-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 28 · H34",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=28",
+            "kind": "write",
+            "text": "Order: (a) send the link (b) click New meeting (c) approve joiners (d) Start an instant meeting (e) copy the link.",
+            "data": null,
+            "id": "U1-L07-10"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Database Design",
+        "title_ar": "تصميم قواعد البيانات",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 10 T3 A2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-العاشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "write",
+            "text": "Mention a practice example of using database in education?",
+            "data": null,
+            "id": "U1-L08-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 10 T1 TF2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-العاشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "tf",
+            "text": "A data table is unnecessary items in building database.",
+            "data": null,
+            "id": "U1-L08-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 11 T1 A1",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الحادي-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-و-وزارة-التربية-والتعليم",
+            "kind": "write",
+            "text": "What is the function of (Design view) of the table in database?",
+            "data": null,
+            "id": "U1-L08-03"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 11 T1 TF2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الحادي-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-و-وزارة-التربية-والتعليم",
+            "kind": "tf",
+            "text": "The value of the primary key can repeated inside the same table.",
+            "data": null,
+            "id": "U1-L08-04"
+          },
+          {
+            "source": "PS-MID",
+            "locator": "PDF p. 14 Essay 5",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/نماذج-استرشادية-لامتحان-نصف-العام-ict-لغات-الصف-الأول-الإعدادي-توجيه-الكمبيوتر",
+            "kind": "write",
+            "text": "What is the purpose of specifying the “Text” data type for the student name field?",
+            "data": null,
+            "id": "U1-L08-05"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E92",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "mc",
+            "text": "A database is ... A) A game B) A printer C) A virus D) An organized collection of related data",
+            "data": null,
+            "id": "U1-L08-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E94",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "mc",
+            "text": "In a data table each row represents ... A) One record B) One program C) One field D) One database",
+            "data": null,
+            "id": "U1-L08-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E97",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "mc",
+            "text": "Which data type is best for the \"Student name\" field? A) Number B) AutoNumber C) Text D) Date only",
+            "data": null,
+            "id": "U1-L08-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 19 · E101",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=19",
+            "kind": "tf",
+            "text": "Databases are used to track inventory in stores.",
+            "data": null,
+            "id": "U1-L08-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 24 · M51",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=24",
+            "kind": "write",
+            "text": "Write three advantages of using databases.",
+            "data": null,
+            "id": "U1-L08-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 28 · H38",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=28",
+            "kind": "write",
+            "text": "A school table has fields: id, Name, Arabic, English, Computer. Which field is the best primary key and why? Which type should it be?",
+            "data": null,
+            "id": "U1-L08-11"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 28 · H39",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=28",
+            "kind": "write",
+            "text": "Explain why a name field must be Text but a grade field must be Number.",
+            "data": null,
+            "id": "U1-L08-12"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "title": "Forms and Queries",
+        "title_ar": "النماذج والاستعلامات",
+        "questions": [
+          {
+            "source": "MIN",
+            "locator": "Week 12 T2 A2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الثاني-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "write",
+            "text": "Define the \"Form\" and explain its function?",
+            "data": null,
+            "id": "U1-L09-01"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 12 T2 TF2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الثاني-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "tf",
+            "text": "All data entered through the form doesn’t appear in the table.",
+            "data": null,
+            "id": "U1-L09-02"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 13 T3 A2",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الثالث-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "write",
+            "text": "How you can hide field or more from appear in the query result?",
+            "data": null,
+            "id": "U1-L09-03"
+          },
+          {
+            "source": "MIN",
+            "locator": "Week 13 T1 TF1",
+            "source_url": "https://aloostaz.com/eg/manahej/eedadi/saf-1/term-1/الكمبيوتر-وتكنولوجيا-المعلومات-والاتصالات-باللغة-الإنجليزية/تقييم-الأسبوع-الثالث-عشر-الكمبيوتر-وتكنولوجيا-المعلومات-وزارة-التربية-والتعليم",
+            "kind": "tf",
+            "text": "\"Query Design\" window is divided into three parts.",
+            "data": null,
+            "id": "U1-L09-04"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 20 · E106",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=20",
+            "kind": "mc",
+            "text": "A form is used to ... A) Enter, modify or delete data B) Print only C) Install software D) Send email",
+            "data": null,
+            "id": "U1-L09-05"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 20 · E107",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=20",
+            "kind": "mc",
+            "text": "A query is used to ... A) Get data that meets certain criteria B) Change the OS C) Delete the program D) Draw pictures",
+            "data": null,
+            "id": "U1-L09-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 20 · E109",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=20",
+            "kind": "mc",
+            "text": "To run a query click the ... icon. A) Run B) Form C) Close D) Hide",
+            "data": null,
+            "id": "U1-L09-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 20 · E113",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=20",
+            "kind": "tf",
+            "text": "Data entered through a form appears in the table.",
+            "data": null,
+            "id": "U1-L09-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 24 · M59",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=24",
+            "kind": "write",
+            "text": "Write the steps to create a form from the table \"Student Grades\".",
+            "data": null,
+            "id": "U1-L09-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 24 · M61",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=24",
+            "kind": "write",
+            "text": "Write the steps to create a new query using Query Design.",
+            "data": null,
+            "id": "U1-L09-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 28 · H44",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=28",
+            "kind": "write",
+            "text": "Use the table below. A query has fields Name and English, Show ticked for both, and Criteria for English: 19. What does Run display?",
+            "data": [
+              [
+                "id",
+                "Name",
+                "Arabic",
+                "English",
+                "Computer"
+              ],
+              [
+                "1",
+                "Yasmin",
+                "18",
+                "16",
+                "20"
+              ],
+              [
+                "2",
+                "Omar",
+                "15",
+                "19",
+                "17"
+              ],
+              [
+                "3",
+                "Nour",
+                "20",
+                "18",
+                "19"
+              ],
+              [
+                "4",
+                "Yousef",
+                "12",
+                "14",
+                "16"
+              ]
+            ],
+            "id": "U1-L09-11"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 29 · H47",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=29",
+            "kind": "write",
+            "text": "A student wants a list of students who scored more than 18 in Computer. Describe how to build the query (field, criteria).",
+            "data": null,
+            "id": "U1-L09-12"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "title": "Your Digital Project",
+        "title_ar": "مشروعك الرقمي",
+        "questions": [
+          {
+            "source": "TALKHA",
+            "locator": "PDF p. 51 opening prompt",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/ministry/karasa/prep1-ministry-karasa-t1.pdf#page=51",
+            "kind": "write",
+            "text": "How can you design your digital project? Which digital applications are used to express your idea?",
+            "data": null,
+            "id": "U1-L10-01"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 20 · E119",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=20",
+            "kind": "mc",
+            "text": "How many stages does project implementation have in the lesson? A) 4 B) 2 C) 6 D) 8",
+            "data": null,
+            "id": "U1-L10-02"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 20 · E121",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=20",
+            "kind": "mc",
+            "text": "Forming a work team happens in the ... stage. A) Start B) Assess C) Implement D) Plan",
+            "data": null,
+            "id": "U1-L10-03"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 20 · E124",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=20",
+            "kind": "mc",
+            "text": "Google Sheets is used to create ... A) Presentations B) Spreadsheets and charts C) Emails D) Videos",
+            "data": null,
+            "id": "U1-L10-04"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 20 · E128",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=20",
+            "kind": "tf",
+            "text": "Thanking everyone who helped belongs to the assess stage.",
+            "data": null,
+            "id": "U1-L10-05"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 24 · M66",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=24",
+            "kind": "write",
+            "text": "Mention the four stages of a digital project in order.",
+            "data": null,
+            "id": "U1-L10-06"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 25 · M70",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=25",
+            "kind": "mc",
+            "text": "Which application should be used to present the project to the class? A) Gmail B) Google Drive C) Google Slides D) Google Sheets",
+            "data": null,
+            "id": "U1-L10-07"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 29 · H50",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=29",
+            "kind": "write",
+            "text": "Design the data table of the \"Rivers\" project: name the columns you will include.",
+            "data": null,
+            "id": "U1-L10-08"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 29 · H52",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=29",
+            "kind": "write",
+            "text": "Your team found that two members did the same task and one task is not done. In which stage was the mistake and how do you avoid it?",
+            "data": null,
+            "id": "U1-L10-09"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 29 · H53",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=29",
+            "kind": "tf",
+            "text": "\"A team may use data from any website without checking.\" True or false?",
+            "data": null,
+            "id": "U1-L10-10"
+          },
+          {
+            "source": "GZ",
+            "locator": "PDF p. 29 · H54",
+            "source_url": "https://karimslash.github.io/maktabati/files/prep1/mine/morag3a/prep1-gazette-t1.pdf#page=29",
+            "kind": "write",
+            "text": "A team started working directly in Google Slides without a plan and missed the deadline. Which stage did they skip and what would you have written in it?",
+            "data": null,
+            "id": "U1-L10-11"
+          }
+        ]
+      }
+    ]
+  }
+}
