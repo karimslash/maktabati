@@ -316,7 +316,7 @@ var PDFJS_CDNS = [
   'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.6.82/',
   'https://unpkg.com/pdfjs-dist@4.6.82/'
 ];
-var state = { data:null, q:'', grade:'all', source:'all', kind:'all', subject:'all', books:[], error:null };
+var state = { data:null, q:'', grade:'all', source:'all', kind:'all', subject:'all', view:'books', books:[], error:null };
 var $ = function(s,r){ return (r||document).querySelector(s); };
 var el = function(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.className=cls; if(txt!=null) n.textContent=txt; return n; };
 var AR_NUM = new Intl.NumberFormat('ar-EG');
@@ -327,6 +327,52 @@ function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){ re
 function fmtSize(b){ if(!b) return ''; var mb=b/1048576; if(mb>=1) return (mb<10? mb.toFixed(1): Math.round(mb))+' م.ب'; return Math.max(1,Math.round(b/1024))+' ك.ب'; }
 function fmtDate(d){ if(!d) return ''; var p=String(d).split('-'); if(p.length<2) return ''; return MONTHS[(+p[1]||1)-1]+' '+(p[0]||''); }
 function fileUrl(f){ return String(f).split('/').map(encodeURIComponent).join('/'); }
+
+function filterSnapshot(){
+  return {view:state.view||'books', q:state.q||'', grade:state.grade||'all', source:state.source||'all', kind:state.kind||'all', subject:state.subject||'all', scrollY:window.scrollY||0};
+}
+function saveFilterHistory(snapshot){
+  var entry = Object.assign({}, history.state||{});
+  entry.maktabatiFilter = snapshot;
+  history.replaceState(entry, '', location.href);
+}
+function restoreFilterState(snapshot){
+  if(!snapshot) return;
+  state.view = snapshot.view==='skills' ? 'skills' : 'books';
+  state.q = snapshot.q||'';
+  state.grade = snapshot.grade||'all';
+  state.source = snapshot.source||'all';
+  state.kind = snapshot.kind||'all';
+  state.subject = snapshot.subject||'all';
+  var input = $('#q'); if(input) input.value=state.q;
+  syncChips();
+  renderList();
+  renderView();
+  if(Number.isFinite(snapshot.scrollY)) requestAnimationFrame(function(){ window.scrollTo(0,snapshot.scrollY); });
+}
+function renderView(){
+  var skillsView = state.view==='skills';
+  var list = $('#list'), filters = $('.filters'), skills = $('#skills'), stats = $('#stats'), count = $('#count');
+  if(list) list.hidden=skillsView;
+  if(filters) filters.hidden=skillsView;
+  if(skills) skills.hidden=!skillsView;
+  if(stats) stats.hidden=skillsView || !state.books.length;
+  if(count) count.hidden=skillsView;
+}
+function selectFilter(key, value){
+  var next = {view:key==='view' && value==='skills' ? 'skills' : 'books', q:'', grade:'all', source:'all', kind:'all', subject:'all', scrollY:0};
+  if(key==='grade' || key==='source' || key==='kind' || key==='subject') next[key]=value;
+  var current = filterSnapshot();
+  if(current.view===next.view && current.q===next.q && current.grade===next.grade && current.source===next.source && current.kind===next.kind && current.subject===next.subject) return;
+  saveFilterHistory(current);
+  history.pushState({maktabatiFilter:next}, '', location.href);
+  restoreFilterState(next);
+  if(next.view==='skills') requestAnimationFrame(function(){ var root=$('#skills'); if(root) root.scrollIntoView({behavior:'smooth',block:'start'}); });
+}
+function seedFilterHistory(){
+  var entry = history.state && history.state.maktabatiFilter;
+  if(!entry){ saveFilterHistory(filterSnapshot()); }
+}
 
 /* ---------------- library rendering ---------------- */
 function filtered(){
@@ -538,11 +584,7 @@ function renderList(){
   }
 }
 
-function resetFilters(){
-  state.q=''; state.grade='all'; state.source='all'; state.kind='all'; state.subject='all';
-  var q = $('#q'); if(q) q.value='';
-  syncChips(); renderList();
-}
+function resetFilters(){ selectFilter('reset','all'); }
 
 function emptyState(){
   var box = el('div','empty empty--loud');
@@ -597,8 +639,7 @@ function buildChips(){
     });
     box.onclick = function(e){
       var b = e.target.closest('.chip'); if(!b) return;
-      state[r.key] = b.dataset.v;
-      syncChips(); renderList();
+      selectFilter(r.key, b.dataset.v);
     };
   });
   syncChips();
@@ -856,6 +897,7 @@ function route(){
 
 function boot(){
   R.dpr = Math.min(window.devicePixelRatio||1, 2);
+  seedFilterHistory();
   $('#q').addEventListener('input', function(e){
     state.q = e.target.value; renderList();
   });
@@ -878,6 +920,12 @@ function boot(){
   });
   window.addEventListener('resize', function(){ if(!readerRoot().hidden){ /* keep current renders */ } });
   window.addEventListener('hashchange', route);
+  window.addEventListener('popstate', function(e){
+    if(e.state && e.state.maktabatiFilter) restoreFilterState(e.state.maktabatiFilter);
+    route();
+  });
+  var skillJump = document.querySelector('.skill-jump');
+  if(skillJump) skillJump.addEventListener('click', function(e){ e.preventDefault(); selectFilter('view','skills'); });
 
   fetch('library.json', {cache:'no-store'}).then(function(r){
     if(!r.ok) throw new Error('HTTP '+r.status);
@@ -894,9 +942,12 @@ function boot(){
     buildChips();
     renderList();
     renderSkills();
+    var savedFilter = history.state && history.state.maktabatiFilter;
+    if(savedFilter) restoreFilterState(savedFilter); else renderView();
     var isEmpty = !state.books.length;
     $('#stats').hidden = isEmpty;
     $('.filters').style.display = isEmpty ? 'none' : '';
+    renderView();
     var n = state.books.length;
     $('#stat-books').textContent = AR_NUM.format(n);
     var gcount = state.data.grades.filter(function(g){ return state.books.some(function(b){ return b.grade===g.id; }); }).length;
