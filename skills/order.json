@@ -1,0 +1,338 @@
+{
+  "name": "ترتيب المهارات على مسار المشروع",
+  "updated": "2026-12-23",
+  "how_to_use": "اقرأ المراحل بالترتيب من 01 لـ10. في كل مرحلة استخدم مهاراتها بالترتيب. مفيش انتقال للمرحلة اللي بعدها غير لما بوابة المرحلة (gate) تتحقق. المراحل اللي مهاراتها فاضية معناها إن مفيش سكيل مكتوب لها لسه، والبوابة هي اللي تحكم. المهارات الجانبية (side_skills) مش على المسار: تستخدمها وقت الحاجة، مش بالترتيب.",
+  "stages": [
+    {
+      "stage": "01",
+      "name": "المرحلة ٠١ · استلام الطلب وفهم العميل",
+      "gate": "ورقة واحدة بكلام العميل فيها المطلوب واللي مش داخل، وهو وافق عليها.",
+      "skills": [
+        {
+          "id": "client-discovery",
+          "name": "١ · اقعد مع العميل وافهم هو عايز إيه",
+          "file": "skills/client-discovery.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/client-discovery.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/client-discovery"
+        },
+        {
+          "id": "marketing-linkedin-lead-qualification",
+          "name": "٢ · فرز استفسار عميل على لينكدإن",
+          "file": "skills/marketing-linkedin-lead-qualification.txt",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-linkedin-lead-qualification.txt",
+          "web": "https://karimslash.github.io/maktabati/#/skill/marketing-linkedin-lead-qualification"
+        }
+      ]
+    },
+    {
+      "stage": "02",
+      "name": "المرحلة ٠٢ · البحث قبل أي قرار",
+      "gate": "كل رقم أو ادعاء في الخطة له مصدر مفتوح.",
+      "skills": [
+        {
+          "id": "research-sources",
+          "name": "٣ · إزاي تلاقي المصدر الصح بنفسك",
+          "file": "skills/research-sources.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/research-sources.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/research-sources"
+        }
+      ]
+    },
+    {
+      "stage": "03",
+      "name": "المرحلة ٠٣ · التخطيط والمواصفة",
+      "gate": "خطة ونطاق مكتوبين، والملفات اللي الإيجنت هيشتغل عليها جاهزة.",
+      "skills": [
+        {
+          "id": "product-building-rules",
+          "name": "٤ · قواعد بناء منتج",
+          "file": "skills/product-building-rules.txt",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/product-building-rules.txt",
+          "web": "https://karimslash.github.io/maktabati/#/skill/product-building-rules"
+        },
+        {
+          "id": "agent-files",
+          "name": "٥ · ملفات الوكيل: إيه اللي تديه لأي AI قبل أول سطر",
+          "file": "skills/agent-files.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/agent-files.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/agent-files"
+        }
+      ]
+    },
+    {
+      "stage": "04",
+      "name": "المرحلة ٠٤ · اشرح للعميل بلغة بسيطة",
+      "gate": "العميل فهم الشغل من غير مصطلح تقني واحد.",
+      "skills": [
+        {
+          "id": "marketing-service-offer",
+          "name": "٦ · صياغة عرض خدمة",
+          "file": "skills/marketing-service-offer.txt",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-service-offer.txt",
+          "web": "https://karimslash.github.io/maktabati/#/skill/marketing-service-offer"
+        },
+        {
+          "id": "marketing-scope-and-quote",
+          "name": "٧ · عرض سعر بحدود واضحة",
+          "file": "skills/marketing-scope-and-quote.txt",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-scope-and-quote.txt",
+          "web": "https://karimslash.github.io/maktabati/#/skill/marketing-scope-and-quote"
+        },
+        {
+          "id": "marketing-client-case-study",
+          "name": "٨ · دراسة حالة من مشروع",
+          "file": "skills/marketing-client-case-study.txt",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-client-case-study.txt",
+          "web": "https://karimslash.github.io/maktabati/#/skill/marketing-client-case-study"
+        }
+      ]
+    },
+    {
+      "stage": "05",
+      "name": "المرحلة ٠٥ · موافقة العميل قبل أي كود",
+      "gate": "موافقة مكتوبة، وكل تعديل متسجل، والكود لسه ما بدأش.",
+      "skills": [
+        {
+          "id": "marketing-price-objection",
+          "name": "٩ · رد على اعتراض السعر",
+          "file": "skills/marketing-price-objection.txt",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-price-objection.txt",
+          "web": "https://karimslash.github.io/maktabati/#/skill/marketing-price-objection"
+        },
+        {
+          "id": "marketing-client-follow-up",
+          "name": "١٠ · متابعة من غير زنّ",
+          "file": "skills/marketing-client-follow-up.txt",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-client-follow-up.txt",
+          "web": "https://karimslash.github.io/maktabati/#/skill/marketing-client-follow-up"
+        }
+      ]
+    },
+    {
+      "stage": "06",
+      "name": "المرحلة ٠٦ · التنفيذ",
+      "gate": "كل شاشة بتمشي على قواعد البناء، ومفيش نشر من غير اختبار.",
+      "skills": [
+        {
+          "id": "ai-code-to-production",
+          "name": "١١ · قواعد كود الـ AI لحد الإنتاج",
+          "file": "skills/ai-code-to-production.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/ai-code-to-production.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/ai-code-to-production"
+        },
+        {
+          "id": "building-ai-agents",
+          "name": "١١أ · هندسة إيجنتات الذكاء الاصطناعي",
+          "file": "skills/building-ai-agents.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/building-ai-agents.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/building-ai-agents"
+        },
+        {
+          "id": "ui-arabic-rules",
+          "name": "١٢ · عربي الواجهة: يتكتب بالعربي مش يتترجم",
+          "file": "skills/ui-arabic-rules.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/ui-arabic-rules.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/ui-arabic-rules"
+        },
+        {
+          "id": "ui-strings",
+          "name": "١٣ · نصوص الواجهة: مفتاح لكل نص",
+          "file": "skills/ui-strings.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/ui-strings.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/ui-strings"
+        },
+        {
+          "id": "error-prevention",
+          "name": "١٤ · منع الغلط قبل ما يحصل",
+          "file": "skills/error-prevention.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/error-prevention.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/error-prevention"
+        },
+        {
+          "id": "accessibility",
+          "name": "١٥ · واجهة كل الناس تقدر تستخدمها",
+          "file": "skills/accessibility.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/accessibility.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/accessibility"
+        },
+        {
+          "id": "performance-budget",
+          "name": "١٦ · ميزانية الصفحة: تفتح في ثانية",
+          "file": "skills/performance-budget.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/performance-budget.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/performance-budget"
+        }
+      ]
+    },
+    {
+      "stage": "07",
+      "name": "المرحلة ٠٧ · التسليم",
+      "gate": "العميل استلم اللي اتفق عليه، وعنده طريقة يرجعلها أو يسأل بيها.",
+      "skills": []
+    },
+    {
+      "stage": "08",
+      "name": "المرحلة ٠٨ · الدمج واختبار النظام كله",
+      "gate": "النظام كله اتجرب مع بعضه، مش كل شاشة لوحدها.",
+      "skills": []
+    },
+    {
+      "stage": "09",
+      "name": "المرحلة ٠٩ · مراجعة التيم ليد",
+      "gate": "مراجعة من عين تانية قبل النشر النهائي.",
+      "skills": []
+    },
+    {
+      "stage": "10",
+      "name": "المرحلة ١٠ · بعد التسليم: صيانة وإصلاحات وملاحظات",
+      "gate": "كل ملاحظة من العميل ليها رد ووقت، والإصلاحات متسجلة.",
+      "skills": []
+    }
+  ],
+  "side_skills": [
+    {
+      "id": "marketing-linkedin-service-post",
+      "name": "ج١ · بوست لينكدإن يجيب استفسارات",
+      "group": "side-marketing",
+      "file": "skills/marketing-linkedin-service-post.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-linkedin-service-post.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/marketing-linkedin-service-post"
+    },
+    {
+      "id": "marketing-linkedin-lead-test",
+      "name": "ج٢ · اختبار محتوى لينكدإن",
+      "group": "side-marketing",
+      "file": "skills/marketing-linkedin-lead-test.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-linkedin-lead-test.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/marketing-linkedin-lead-test"
+    },
+    {
+      "id": "marketing-competitor-page-review",
+      "name": "ج٣ · تحليل صفحة منافس",
+      "group": "side-marketing",
+      "file": "skills/marketing-competitor-page-review.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-competitor-page-review.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/marketing-competitor-page-review"
+    },
+    {
+      "id": "marketing-paid-ad-brief",
+      "name": "ج٤ · بريف إعلان للمصمم",
+      "group": "side-marketing",
+      "file": "skills/marketing-paid-ad-brief.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/marketing-paid-ad-brief.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/marketing-paid-ad-brief"
+    },
+    {
+      "id": "linkedin-01",
+      "name": "ج٥ · LinkedIn: بناء ملف الصوت من منشوراتك",
+      "group": "side-marketing",
+      "file": "skills/linkedin-01.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-01.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-01"
+    },
+    {
+      "id": "linkedin-02",
+      "name": "ج٦ · LinkedIn: كتابة منشور LinkedIn",
+      "group": "side-marketing",
+      "file": "skills/linkedin-02.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-02.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-02"
+    },
+    {
+      "id": "linkedin-03",
+      "name": "ج٧ · LinkedIn: تنقيح النص وإزالة النبرة الآلية",
+      "group": "side-marketing",
+      "file": "skills/linkedin-03.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-03.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-03"
+    },
+    {
+      "id": "linkedin-09",
+      "name": "ج٨ · LinkedIn: تحويل موقف حقيقي إلى منشور",
+      "group": "side-marketing",
+      "file": "skills/linkedin-09.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-09.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-09"
+    },
+    {
+      "id": "linkedin-10",
+      "name": "ج٩ · LinkedIn: تحويل درس أو مشروع إلى كاروسيل",
+      "group": "side-marketing",
+      "file": "skills/linkedin-10.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-10.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-10"
+    },
+    {
+      "id": "linkedin-11",
+      "name": "ج١٠ · LinkedIn: ترجمة منشور عربي إلى إنجليزي",
+      "group": "side-marketing",
+      "file": "skills/linkedin-11.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-11.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-11"
+    },
+    {
+      "id": "linkedin-08",
+      "name": "ج١١ · LinkedIn: خطة محتوى أسبوعية",
+      "group": "side-marketing",
+      "file": "skills/linkedin-08.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-08.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-08"
+    },
+    {
+      "id": "linkedin-04",
+      "name": "ج١٢ · LinkedIn: كتابة تعليق على منشور",
+      "group": "side-marketing",
+      "file": "skills/linkedin-04.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-04.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-04"
+    },
+    {
+      "id": "linkedin-05",
+      "name": "ج١٣ · LinkedIn: الرد على تعليقات LinkedIn",
+      "group": "side-marketing",
+      "file": "skills/linkedin-05.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-05.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-05"
+    },
+    {
+      "id": "linkedin-06",
+      "name": "ج١٤ · LinkedIn: افتتاح رسالة LinkedIn خاصة",
+      "group": "side-marketing",
+      "file": "skills/linkedin-06.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-06.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-06"
+    },
+    {
+      "id": "linkedin-07",
+      "name": "ج١٥ · LinkedIn: تقييم ملف LinkedIn",
+      "group": "side-marketing",
+      "file": "skills/linkedin-07.txt",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/linkedin-07.txt",
+      "web": "https://karimslash.github.io/maktabati/#/skill/linkedin-07"
+    },
+    {
+      "id": "explaining-well",
+      "name": "ج١٦ · شرح يخلي الطالب يستوعب",
+      "group": "side-teaching",
+      "file": "skills/explaining-well.md",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/explaining-well.md",
+      "web": "https://karimslash.github.io/maktabati/#/skill/explaining-well"
+    },
+    {
+      "id": "educational-video",
+      "name": "ج١٧ · إعداد فيديو شرح تعليمي",
+      "group": "side-teaching",
+      "file": "skills/educational-video.md",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/educational-video.md",
+      "web": "https://karimslash.github.io/maktabati/#/skill/educational-video"
+    },
+    {
+      "id": "children-video",
+      "name": "ج١٨ · إعداد فيديو للأطفال",
+      "group": "side-teaching",
+      "file": "skills/children-video.md",
+      "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/children-video.md",
+      "web": "https://karimslash.github.io/maktabati/#/skill/children-video"
+    }
+  ]
+}
