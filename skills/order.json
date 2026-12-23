@@ -1,7 +1,7 @@
 {
   "name": "ترتيب المهارات على مسار المشروع",
   "updated": "2026-12-23",
-  "how_to_use": "اقرأ المراحل بالترتيب من 01 لـ10. في كل مرحلة استخدم مهاراتها بالترتيب. مفيش انتقال للمرحلة اللي بعدها غير لما بوابة المرحلة (gate) تتحقق. المراحل اللي مهاراتها فاضية معناها إن مفيش سكيل مكتوب لها لسه، والبوابة هي اللي تحكم. المهارات الجانبية (side_skills) مش على المسار: تستخدمها وقت الحاجة، مش بالترتيب.",
+  "how_to_use": "اقرأ المراحل بالترتيب من 01 لـ10. في كل مرحلة استخدم مهاراتها بالترتيب. مفيش انتقال للمرحلة اللي بعدها غير لما بوابة المرحلة (gate) تتحقق. المهارات الجانبية (side_skills) مش على المسار: تستخدمها وقت الحاجة، مش بالترتيب.",
   "stages": [
     {
       "stage": "01",
@@ -168,25 +168,57 @@
       "stage": "07",
       "name": "المرحلة ٠٧ · التسليم",
       "gate": "العميل استلم اللي اتفق عليه، وعنده طريقة يرجعلها أو يسأل بيها.",
-      "skills": []
+      "skills": [
+        {
+          "id": "delivery-handover",
+          "name": "١٧ · سلّم الشغل للعميل",
+          "file": "skills/delivery-handover.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/delivery-handover.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/delivery-handover"
+        }
+      ]
     },
     {
       "stage": "08",
       "name": "المرحلة ٠٨ · الدمج واختبار النظام كله",
       "gate": "النظام كله اتجرب مع بعضه، مش كل شاشة لوحدها.",
-      "skills": []
+      "skills": [
+        {
+          "id": "system-testing",
+          "name": "١٨ · اختبر النظام كله قبل التسليم",
+          "file": "skills/system-testing.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/system-testing.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/system-testing"
+        }
+      ]
     },
     {
       "stage": "09",
       "name": "المرحلة ٠٩ · مراجعة التيم ليد",
       "gate": "مراجعة من عين تانية قبل النشر النهائي.",
-      "skills": []
+      "skills": [
+        {
+          "id": "lead-review",
+          "name": "١٩ · مراجعة قبل النشر",
+          "file": "skills/lead-review.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/lead-review.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/lead-review"
+        }
+      ]
     },
     {
       "stage": "10",
       "name": "المرحلة ١٠ · بعد التسليم: صيانة وإصلاحات وملاحظات",
       "gate": "كل ملاحظة من العميل ليها رد ووقت، والإصلاحات متسجلة.",
-      "skills": []
+      "skills": [
+        {
+          "id": "post-delivery-care",
+          "name": "٢٠ · بعد التسليم: صيانة وملاحظات العميل",
+          "file": "skills/post-delivery-care.md",
+          "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/post-delivery-care.md",
+          "web": "https://karimslash.github.io/maktabati/#/skill/post-delivery-care"
+        }
+      ]
     }
   ],
   "side_skills": [
