@@ -5,6 +5,10 @@
       "name": "للذكاء الاصطناعي والكتابة"
     },
     {
+      "id": "product",
+      "name": "بناء المنتج والواجهة"
+    },
+    {
       "id": "learning",
       "name": "التعليم وصناعة المحتوى"
     },
@@ -37,6 +41,22 @@
       "slug": "building-ai-agents",
       "desc": "دليل عملي لبناء إيجنتات واختبارها وضبط الأدوات والذاكرة والتكلفة والأمان.",
       "file": "skills/building-ai-agents.md"
+    },
+    {
+      "id": "agent-files",
+      "group": "ai",
+      "name": "ملفات الوكيل: إيه اللي تديه لأي AI قبل أول سطر",
+      "slug": "agent-files",
+      "desc": "أول يوم في أي مشروع هيكتب فيه إيجنت أو مطور جديد، وقبل أي مهمة كبيرة بتتسلم لإيجنت.",
+      "file": "skills/agent-files.md"
+    },
+    {
+      "id": "research-sources",
+      "group": "ai",
+      "name": "إزاي تلاقي المصدر الصح بنفسك",
+      "slug": "research-sources",
+      "desc": "قبل أي قرار تقني أو رقم بتعتمد عليه، وقبل ما تصدق مقال بيقول «10x».",
+      "file": "skills/research-sources.md"
     },
     {
       "id": "linkedin-01",
@@ -229,6 +249,46 @@
       "slug": "marketing-linkedin-lead-test",
       "desc": "قارن زاويتين لخدمة واحدة بعدد الاستفسارات المناسبة، مش اللايكات.",
       "file": "skills/marketing-linkedin-lead-test.txt"
+    },
+    {
+      "id": "ui-arabic-rules",
+      "group": "product",
+      "name": "عربي الواجهة: يتكتب بالعربي مش يتترجم",
+      "slug": "ui-arabic-rules",
+      "desc": "قبل أي نص بيشوفه المستخدم في منتج عربي: زرار، رسالة خطأ، إشعار، فاتورة.",
+      "file": "skills/ui-arabic-rules.md"
+    },
+    {
+      "id": "ui-strings",
+      "group": "product",
+      "name": "نصوص الواجهة: مفتاح لكل نص",
+      "slug": "ui-strings",
+      "desc": "قبل أول نص في أي منتج، وقبل أي لغة تانية، ووقت مراجعة شاشة فيها نصوص مترجمة أو مولّدة.",
+      "file": "skills/ui-strings.md"
+    },
+    {
+      "id": "error-prevention",
+      "group": "product",
+      "name": "منع الغلط قبل ما يحصل",
+      "slug": "error-prevention",
+      "desc": "قبل أي شاشة فيها حذف أو تعديل جماعي أو استيراد أو إعدادات خطرة.",
+      "file": "skills/error-prevention.md"
+    },
+    {
+      "id": "accessibility",
+      "group": "product",
+      "name": "واجهة كل الناس تقدر تستخدمها",
+      "slug": "accessibility",
+      "desc": "قبل تسليم أي شاشة، وقبل أي بيع لجهة بتسأل عن الوصولية، وقبل أي منتج بيتستخدم في الميدان.",
+      "file": "skills/accessibility.md"
+    },
+    {
+      "id": "performance-budget",
+      "group": "product",
+      "name": "ميزانية الصفحة: تفتح في ثانية",
+      "slug": "performance-budget",
+      "desc": "قبل كل نشر، وقبل ما تضيف مكتبة أو خط أو صورة، ووقت أي شكوى إن الشاشة بطيئة.",
+      "file": "skills/performance-budget.md"
     }
   ]
 }
