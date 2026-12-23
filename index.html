@@ -216,6 +216,7 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
 .skillgroup__head h3{margin:0;font-size:15.5px;color:var(--ink);font-weight:700;white-space:nowrap}
 .skillgroup__head .bar{flex:1;height:1px;background:var(--line)}
 .skillgroup__head .n{font-size:12px;color:var(--muted);white-space:nowrap}
+.skillgroup__note{margin:-6px 0 12px;font-size:12.5px;color:var(--muted);line-height:1.75;max-width:78ch}
 .skillgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:12px}
 .skill{background:linear-gradient(180deg,#fff,#fbfcfe);border:1px solid var(--line);border-right:3px solid var(--accent);border-radius:12px;padding:14px 15px 13px;display:flex;flex-direction:column;gap:9px;box-shadow:var(--shadow)}
 .skill__top{display:flex;align-items:flex-start;gap:10px;justify-content:space-between}
@@ -294,8 +295,8 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
       <h2>مهارات الذكاء الاصطناعي</h2>
       <span class="skills__badge">منفصلة عن كتب التدريس</span>
     </div>
-    <p class="skills__order">الأرقام اللي جنب كل مهارة هي ترتيب استخدامها: ابدأ من ٠ وانزل لحد آخر رقم، من أول فكرة لحد ما تطلع برودكشن. والرقم اللي جنبه حرف (زي ٤أ) بديل للرقم اللي قبله، بتختار واحد منهم.</p>
-    <p class="skills__sub">افتح المهارة واقرأها هنا، أو انسخ نصها كاملًا والصقه في نموذج الذكاء الاصطناعي الذي تستخدمه. يمكن تنزيل الملفات النصية أيضًا.</p>
+    <p class="skills__order">الأرقام دي ترتيب الشغل في مشروع حقيقي: ابدأ من ١ (تقعد مع العميل وتفهم هو عايز إيه) وانزل بالترتيب لحد ١٠ (بعد التسليم: صيانة وإصلاحات وملاحظات). كل مرحلة تحتها بوابتها، ومفيش انتقال للمرحلة اللي بعدها قبلها. والرقم اللي جنبه حرف (زي ١١أ) بديل بتختار واحد منهم. والأرقام اللي بتبدأ بحرف ج مهارات جانبية، مش على مسار المشروع.</p>
+    <p class="skills__sub">افتح المهارة واقرأها هنا، أو انسخ نصها كاملًا والصقه في نموذج الذكاء الاصطناعي الذي تستخدمه. يمكن تنزيل الملفات النصية أيضًا. ولو بتشغّل نموذج أو Hub بيشتغل لوحده، خليه يقرأ ملف الترتيب <a href="skills/order.json">skills/order.json</a> الأول: فيه المراحل والبوابات وملف كل مهارة.</p>
     <div id="skills-body"></div>
   </section>
 
@@ -534,8 +535,9 @@ function renderSkills(){
     head.appendChild(el('span','bar'));
     head.appendChild(el('span','n', items.length ? AR_NUM.format(items.length)+' مهارة' : 'لسه'));
     wrap.appendChild(head);
+    if(g.note){ wrap.appendChild(el('p','skillgroup__note', g.note)); }
     if(!items.length){
-      wrap.appendChild(el('p','skill__empty','لسه مفيش مهارات في القسم ده.'));
+      wrap.appendChild(el('p','skill__empty','لسه مفيش مهارة مكتوبة للمرحلة دي. البوابة اللي فوق هي الشرط.'));
     } else {
       var grid = el('div','skillgrid');
       items.forEach(function(s){ grid.appendChild(skillCard(s)); });
