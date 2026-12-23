@@ -166,12 +166,12 @@
     },
     {
       "stage": "07",
-      "name": "المرحلة ٠٧ · التسليم",
-      "gate": "العميل استلم اللي اتفق عليه، وعنده طريقة يرجعلها أو يسأل بيها.",
+      "name": "المرحلة ٠٧ · تجهيز التسليم",
+      "gate": "حزمة تسليم جاهزة ومتجرّبة (ورقة، وصول، خطة رجوع) — والتسليم نفسه لسه ما حصلش.",
       "skills": [
         {
           "id": "delivery-handover",
-          "name": "١٧ · سلّم الشغل للعميل",
+          "name": "١٧ · جهّز حزمة التسليم",
           "file": "skills/delivery-handover.md",
           "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/delivery-handover.md",
           "web": "https://karimslash.github.io/maktabati/#/skill/delivery-handover"
@@ -194,12 +194,12 @@
     },
     {
       "stage": "09",
-      "name": "المرحلة ٠٩ · مراجعة التيم ليد",
-      "gate": "مراجعة من عين تانية قبل النشر النهائي.",
+      "name": "المرحلة ٠٩ · مراجعة التيم ليد والتسليم النهائي",
+      "gate": "مراجعة من عين تانية، وبعدها التسليم الفعلي للعميل وإيصاله — مفيش تسليم قبل كده.",
       "skills": [
         {
           "id": "lead-review",
-          "name": "١٩ · مراجعة قبل النشر",
+          "name": "١٩ · مراجعة قبل النشر والتسليم الفعلي",
           "file": "skills/lead-review.md",
           "raw": "https://raw.githubusercontent.com/karimslash/maktabati/main/skills/lead-review.md",
           "web": "https://karimslash.github.io/maktabati/#/skill/lead-review"
