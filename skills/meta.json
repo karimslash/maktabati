@@ -23,6 +23,14 @@
       "file": "skills/product-building-rules.txt"
     },
     {
+      "id": "ai-code-to-production",
+      "group": "ai",
+      "name": "قواعد كود الـ AI لحد الإنتاج",
+      "slug": "ai-code-to-production",
+      "desc": "سكيل تعليمات تستخدمه مع أي إيجنت بيكتب كود (Claude Code، Cursor، Copilot) من أول سطر لحد النشر: مواصفة قبل الكود، دفعات صغيرة، اختبار بوابة، أمان من أول سطر، كود قليل، كود يتعدل بعدين، وتوسّع بالقياس.",
+      "file": "skills/ai-code-to-production.md"
+    },
+    {
       "id": "building-ai-agents",
       "group": "ai",
       "name": "هندسة إيجنتات الذكاء الاصطناعي",
