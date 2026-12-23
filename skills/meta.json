@@ -33,7 +33,7 @@
     {
       "id": "research-sources",
       "group": "idea",
-      "name": "0 · إزاي تلاقي المصدر الصح بنفسك",
+      "name": "٠ · إزاي تلاقي المصدر الصح بنفسك",
       "slug": "research-sources",
       "desc": "قبل أي قرار تقني أو رقم بتعتمد عليه، وقبل ما تصدق مقال بيقول «10x».",
       "file": "skills/research-sources.md"
@@ -41,7 +41,7 @@
     {
       "id": "marketing-linkedin-lead-qualification",
       "group": "idea",
-      "name": "1 · فرز استفسار عميل على لينكدإن",
+      "name": "١ · فرز استفسار عميل على لينكدإن",
       "slug": "marketing-linkedin-lead-qualification",
       "desc": "حوّل أول استفسار لأسئلة قصيرة وقرار واضح قبل ما تسعّر.",
       "file": "skills/marketing-linkedin-lead-qualification.txt"
@@ -49,7 +49,7 @@
     {
       "id": "product-building-rules",
       "group": "idea",
-      "name": "2 · قواعد بناء منتج",
+      "name": "٢ · قواعد بناء منتج",
       "slug": "product-building-rules",
       "desc": "قواعد لاتخاذ قرار بناء منتج، واختبار الطلب والتكلفة قبل البرمجة.",
       "file": "skills/product-building-rules.txt"
@@ -57,7 +57,7 @@
     {
       "id": "agent-files",
       "group": "build",
-      "name": "3 · ملفات الوكيل: إيه اللي تديه لأي AI قبل أول سطر",
+      "name": "٣ · ملفات الوكيل: إيه اللي تديه لأي AI قبل أول سطر",
       "slug": "agent-files",
       "desc": "أول يوم في أي مشروع هيكتب فيه إيجنت أو مطور جديد، وقبل أي مهمة كبيرة بتتسلم لإيجنت.",
       "file": "skills/agent-files.md"
@@ -65,7 +65,7 @@
     {
       "id": "ai-code-to-production",
       "group": "build",
-      "name": "4 · قواعد كود الـ AI لحد الإنتاج",
+      "name": "٤ · قواعد كود الـ AI لحد الإنتاج",
       "slug": "ai-code-to-production",
       "desc": "سكيل تعليمات تستخدمه مع أي إيجنت بيكتب كود (Claude Code، Cursor، Copilot) من أول سطر لحد النشر: مواصفة قبل الكود، دفعات صغيرة، اختبار بوابة، أمان من أول سطر، كود قليل، كود يتعدل بعدين، وتوسّع بالقياس.",
       "file": "skills/ai-code-to-production.md"
@@ -73,7 +73,7 @@
     {
       "id": "building-ai-agents",
       "group": "build",
-      "name": "4أ · هندسة إيجنتات الذكاء الاصطناعي",
+      "name": "٤أ · هندسة إيجنتات الذكاء الاصطناعي",
       "slug": "building-ai-agents",
       "desc": "دليل عملي لبناء إيجنتات واختبارها وضبط الأدوات والذاكرة والتكلفة والأمان.",
       "file": "skills/building-ai-agents.md"
@@ -81,7 +81,7 @@
     {
       "id": "ui-arabic-rules",
       "group": "interface",
-      "name": "5 · عربي الواجهة: يتكتب بالعربي مش يتترجم",
+      "name": "٥ · عربي الواجهة: يتكتب بالعربي مش يتترجم",
       "slug": "ui-arabic-rules",
       "desc": "قبل أي نص بيشوفه المستخدم في منتج عربي: زرار، رسالة خطأ، إشعار، فاتورة.",
       "file": "skills/ui-arabic-rules.md"
@@ -89,7 +89,7 @@
     {
       "id": "ui-strings",
       "group": "interface",
-      "name": "6 · نصوص الواجهة: مفتاح لكل نص",
+      "name": "٦ · نصوص الواجهة: مفتاح لكل نص",
       "slug": "ui-strings",
       "desc": "قبل أول نص في أي منتج، وقبل أي لغة تانية، ووقت مراجعة شاشة فيها نصوص مترجمة أو مولّدة.",
       "file": "skills/ui-strings.md"
@@ -97,7 +97,7 @@
     {
       "id": "error-prevention",
       "group": "interface",
-      "name": "7 · منع الغلط قبل ما يحصل",
+      "name": "٧ · منع الغلط قبل ما يحصل",
       "slug": "error-prevention",
       "desc": "قبل أي شاشة فيها حذف أو تعديل جماعي أو استيراد أو إعدادات خطرة.",
       "file": "skills/error-prevention.md"
@@ -105,7 +105,7 @@
     {
       "id": "accessibility",
       "group": "interface",
-      "name": "8 · واجهة كل الناس تقدر تستخدمها",
+      "name": "٨ · واجهة كل الناس تقدر تستخدمها",
       "slug": "accessibility",
       "desc": "قبل تسليم أي شاشة، وقبل أي بيع لجهة بتسأل عن الوصولية، وقبل أي منتج بيتستخدم في الميدان.",
       "file": "skills/accessibility.md"
@@ -113,7 +113,7 @@
     {
       "id": "performance-budget",
       "group": "interface",
-      "name": "9 · ميزانية الصفحة: تفتح في ثانية",
+      "name": "٩ · ميزانية الصفحة: تفتح في ثانية",
       "slug": "performance-budget",
       "desc": "قبل كل نشر، وقبل ما تضيف مكتبة أو خط أو صورة، ووقت أي شكوى إن الشاشة بطيئة.",
       "file": "skills/performance-budget.md"
@@ -121,7 +121,7 @@
     {
       "id": "marketing-service-offer",
       "group": "offer",
-      "name": "10 · صياغة عرض خدمة",
+      "name": "١٠ · صياغة عرض خدمة",
       "slug": "marketing-service-offer",
       "desc": "حدّد العميل والمشكلة والنتيجة قبل ما تكتب عرضك.",
       "file": "skills/marketing-service-offer.txt"
@@ -129,7 +129,7 @@
     {
       "id": "marketing-scope-and-quote",
       "group": "offer",
-      "name": "11 · عرض سعر بحدود واضحة",
+      "name": "١١ · عرض سعر بحدود واضحة",
       "slug": "marketing-scope-and-quote",
       "desc": "اكتب عرض سعر يربط المبلغ بالتسليم وما يشمله وما يستثنيه.",
       "file": "skills/marketing-scope-and-quote.txt"
@@ -137,7 +137,7 @@
     {
       "id": "marketing-price-objection",
       "group": "offer",
-      "name": "12 · رد على اعتراض السعر",
+      "name": "١٢ · رد على اعتراض السعر",
       "slug": "marketing-price-objection",
       "desc": "فرّق بين مشكلة الميزانية ومشكلة فهم العرض، ورد من غير خصم تلقائي.",
       "file": "skills/marketing-price-objection.txt"
@@ -145,7 +145,7 @@
     {
       "id": "marketing-client-follow-up",
       "group": "offer",
-      "name": "13 · متابعة من غير زنّ",
+      "name": "١٣ · متابعة من غير زنّ",
       "slug": "marketing-client-follow-up",
       "desc": "جهّز متابعة واحدة فيها سبب للرسالة وطريقة سهلة للرد.",
       "file": "skills/marketing-client-follow-up.txt"
@@ -153,7 +153,7 @@
     {
       "id": "marketing-client-case-study",
       "group": "offer",
-      "name": "14 · دراسة حالة من مشروع",
+      "name": "١٤ · دراسة حالة من مشروع",
       "slug": "marketing-client-case-study",
       "desc": "حوّل مشروع حقيقي لدراسة حالة يفهمها عميل مش تقني.",
       "file": "skills/marketing-client-case-study.txt"
@@ -161,7 +161,7 @@
     {
       "id": "marketing-linkedin-service-post",
       "group": "promo",
-      "name": "15 · بوست لينكدإن يجيب استفسارات",
+      "name": "١٥ · بوست لينكدإن يجيب استفسارات",
       "slug": "marketing-linkedin-service-post",
       "desc": "اكتب بوست يوري العميل جزء من شغلك ويدعوه لخطوة واحدة.",
       "file": "skills/marketing-linkedin-service-post.txt"
@@ -169,7 +169,7 @@
     {
       "id": "marketing-linkedin-lead-test",
       "group": "promo",
-      "name": "16 · اختبار محتوى لينكدإن",
+      "name": "١٦ · اختبار محتوى لينكدإن",
       "slug": "marketing-linkedin-lead-test",
       "desc": "قارن زاويتين لخدمة واحدة بعدد الاستفسارات المناسبة، مش اللايكات.",
       "file": "skills/marketing-linkedin-lead-test.txt"
@@ -177,7 +177,7 @@
     {
       "id": "marketing-competitor-page-review",
       "group": "promo",
-      "name": "17 · تحليل صفحة منافس",
+      "name": "١٧ · تحليل صفحة منافس",
       "slug": "marketing-competitor-page-review",
       "desc": "حوّل ملاحظات على محتوى علني لفكرة اختبار من غير ما تقلّد.",
       "file": "skills/marketing-competitor-page-review.txt"
@@ -185,7 +185,7 @@
     {
       "id": "marketing-paid-ad-brief",
       "group": "promo",
-      "name": "18 · بريف إعلان للمصمم",
+      "name": "١٨ · بريف إعلان للمصمم",
       "slug": "marketing-paid-ad-brief",
       "desc": "سلّم للمصمم وصف ينفع يبدأ منه، من الرسالة لحد عناصر التصميم.",
       "file": "skills/marketing-paid-ad-brief.txt"
@@ -193,7 +193,7 @@
     {
       "id": "linkedin-01",
       "group": "linkedin",
-      "name": "19 · LinkedIn: بناء ملف الصوت من منشوراتك",
+      "name": "١٩ · LinkedIn: بناء ملف الصوت من منشوراتك",
       "slug": "linkedin-01",
       "desc": "يستخرج نبرة الكتابة من منشورات حقيقية ويرجع ملف صوت مضبوط.",
       "file": "skills/linkedin-01.txt"
@@ -201,7 +201,7 @@
     {
       "id": "linkedin-02",
       "group": "linkedin",
-      "name": "20 · LinkedIn: كتابة منشور LinkedIn",
+      "name": "٢٠ · LinkedIn: كتابة منشور LinkedIn",
       "slug": "linkedin-02",
       "desc": "يجهز افتتاحيات ثم منشورًا كاملًا بصوت كريم.",
       "file": "skills/linkedin-02.txt"
@@ -209,7 +209,7 @@
     {
       "id": "linkedin-03",
       "group": "linkedin",
-      "name": "21 · LinkedIn: تنقيح النص وإزالة النبرة الآلية",
+      "name": "٢١ · LinkedIn: تنقيح النص وإزالة النبرة الآلية",
       "slug": "linkedin-03",
       "desc": "يراجع النص ويعيد صياغة ما يبدو عامًا أو آليًا.",
       "file": "skills/linkedin-03.txt"
@@ -217,7 +217,7 @@
     {
       "id": "linkedin-09",
       "group": "linkedin",
-      "name": "22 · LinkedIn: تحويل موقف حقيقي إلى منشور",
+      "name": "٢٢ · LinkedIn: تحويل موقف حقيقي إلى منشور",
       "slug": "linkedin-09",
       "desc": "يطلع زوايا مختلفة من درس أو باج أو سؤال حقيقي.",
       "file": "skills/linkedin-09.txt"
@@ -225,7 +225,7 @@
     {
       "id": "linkedin-10",
       "group": "linkedin",
-      "name": "23 · LinkedIn: تحويل درس أو مشروع إلى كاروسيل",
+      "name": "٢٣ · LinkedIn: تحويل درس أو مشروع إلى كاروسيل",
       "slug": "linkedin-10",
       "desc": "يبني مخطط شرائح واضحًا بالعربي والكود.",
       "file": "skills/linkedin-10.txt"
@@ -233,7 +233,7 @@
     {
       "id": "linkedin-11",
       "group": "linkedin",
-      "name": "24 · LinkedIn: ترجمة منشور عربي إلى إنجليزي",
+      "name": "٢٤ · LinkedIn: ترجمة منشور عربي إلى إنجليزي",
       "slug": "linkedin-11",
       "desc": "يترجم مع الحفاظ على الافتتاحية والترتيب والنبرة.",
       "file": "skills/linkedin-11.txt"
@@ -241,7 +241,7 @@
     {
       "id": "linkedin-08",
       "group": "linkedin",
-      "name": "25 · LinkedIn: خطة محتوى أسبوعية",
+      "name": "٢٥ · LinkedIn: خطة محتوى أسبوعية",
       "slug": "linkedin-08",
       "desc": "يرتب أربعة منشورات أسبوعيًا مع الجمهور والافتتاحية.",
       "file": "skills/linkedin-08.txt"
@@ -249,7 +249,7 @@
     {
       "id": "linkedin-04",
       "group": "linkedin",
-      "name": "26 · LinkedIn: كتابة تعليق على منشور",
+      "name": "٢٦ · LinkedIn: كتابة تعليق على منشور",
       "slug": "linkedin-04",
       "desc": "يكتب تعليقًا قصيرًا يضيف ملاحظة فعلية.",
       "file": "skills/linkedin-04.txt"
@@ -257,7 +257,7 @@
     {
       "id": "linkedin-05",
       "group": "linkedin",
-      "name": "27 · LinkedIn: الرد على تعليقات LinkedIn",
+      "name": "٢٧ · LinkedIn: الرد على تعليقات LinkedIn",
       "slug": "linkedin-05",
       "desc": "يرد على التعليقات بلغتها وبحسب نوع السؤال.",
       "file": "skills/linkedin-05.txt"
@@ -265,7 +265,7 @@
     {
       "id": "linkedin-06",
       "group": "linkedin",
-      "name": "28 · LinkedIn: افتتاح رسالة LinkedIn خاصة",
+      "name": "٢٨ · LinkedIn: افتتاح رسالة LinkedIn خاصة",
       "slug": "linkedin-06",
       "desc": "يكتب افتتاحيات مناسبة لمسؤول توظيف أو ولي أمر.",
       "file": "skills/linkedin-06.txt"
@@ -273,7 +273,7 @@
     {
       "id": "linkedin-07",
       "group": "linkedin",
-      "name": "29 · LinkedIn: تقييم ملف LinkedIn",
+      "name": "٢٩ · LinkedIn: تقييم ملف LinkedIn",
       "slug": "linkedin-07",
       "desc": "يقيم الملف ويقترح تغييرات ونصوصًا جاهزة.",
       "file": "skills/linkedin-07.txt"
@@ -281,7 +281,7 @@
     {
       "id": "explaining-well",
       "group": "teaching",
-      "name": "30 · شرح يخلي الطالب يستوعب",
+      "name": "٣٠ · شرح يخلي الطالب يستوعب",
       "slug": "explaining-well",
       "desc": "ترتيب الشرح والأمثلة والتأكد من الفهم بطريقة عملية.",
       "file": "skills/explaining-well.md"
@@ -289,7 +289,7 @@
     {
       "id": "educational-video",
       "group": "teaching",
-      "name": "31 · إعداد فيديو شرح تعليمي",
+      "name": "٣١ · إعداد فيديو شرح تعليمي",
       "slug": "educational-video",
       "desc": "إرشادات للسكريبت والصورة والصوت والإيقاع وبنية الحلقة التعليمية.",
       "file": "skills/educational-video.md"
@@ -297,7 +297,7 @@
     {
       "id": "children-video",
       "group": "teaching",
-      "name": "32 · إعداد فيديو للأطفال",
+      "name": "٣٢ · إعداد فيديو للأطفال",
       "slug": "children-video",
       "desc": "إرشادات لعمر المشاهد واللغة والمشاركة وبنية محتوى الأطفال.",
       "file": "skills/children-video.md"
