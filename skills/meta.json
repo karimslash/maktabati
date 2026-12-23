@@ -1,306 +1,429 @@
 {
+  "note": "الترتيب هنا هو ترتيب الشغل في مشروع حقيقي: المرحلة ٠١ (فهم العميل) لحد المرحلة ١٠ (بعد التسليم). رقم كل مهارة هو موقعها على المسار، والرقم اللي جنبه حرف (زي ١١أ) بديل بتختار واحد منهم. الأرقام اللي بتبدأ بحرف ج مهارات جانبية، مش على المسار.",
   "groups": [
     {
-      "id": "idea",
-      "name": "من الفكرة للعميل"
+      "id": "stage-01",
+      "name": "المرحلة ٠١ · استلام الطلب وفهم العميل",
+      "note": "البوابة: ورقة واحدة بكلام العميل فيها المطلوب واللي مش داخل، وهو وافق عليها.",
+      "kind": "project"
     },
     {
-      "id": "build",
-      "name": "المواصفة والبناء"
+      "id": "stage-02",
+      "name": "المرحلة ٠٢ · البحث قبل أي قرار",
+      "note": "البوابة: كل رقم أو ادعاء في الخطة له مصدر مفتوح.",
+      "kind": "project"
     },
     {
-      "id": "interface",
-      "name": "الواجهة والجودة"
+      "id": "stage-03",
+      "name": "المرحلة ٠٣ · التخطيط والمواصفة",
+      "note": "البوابة: خطة ونطاق مكتوبين، والملفات اللي الإيجنت هيشتغل عليها جاهزة.",
+      "kind": "project"
     },
     {
-      "id": "offer",
-      "name": "العرض والسعر"
+      "id": "stage-04",
+      "name": "المرحلة ٠٤ · اشرح للعميل بلغة بسيطة",
+      "note": "البوابة: العميل فهم الشغل من غير مصطلح تقني واحد.",
+      "kind": "project"
     },
     {
-      "id": "promo",
-      "name": "التسويق والإعلان"
+      "id": "stage-05",
+      "name": "المرحلة ٠٥ · موافقة العميل قبل أي كود",
+      "note": "البوابة: موافقة مكتوبة، وكل تعديل متسجل، والكود لسه ما بدأش.",
+      "kind": "project"
     },
     {
-      "id": "linkedin",
-      "name": "لينكدإن"
+      "id": "stage-06",
+      "name": "المرحلة ٠٦ · التنفيذ",
+      "note": "البوابة: كل شاشة بتمشي على قواعد البناء، ومفيش نشر من غير اختبار.",
+      "kind": "project"
     },
     {
-      "id": "teaching",
-      "name": "التعليم وصناعة المحتوى"
+      "id": "stage-07",
+      "name": "المرحلة ٠٧ · التسليم",
+      "note": "البوابة: العميل استلم اللي اتفق عليه، وعنده طريقة يرجعلها أو يسأل بيها.",
+      "kind": "project"
+    },
+    {
+      "id": "stage-08",
+      "name": "المرحلة ٠٨ · الدمج واختبار النظام كله",
+      "note": "البوابة: النظام كله اتجرب مع بعضه، مش كل شاشة لوحدها.",
+      "kind": "project"
+    },
+    {
+      "id": "stage-09",
+      "name": "المرحلة ٠٩ · مراجعة التيم ليد",
+      "note": "البوابة: مراجعة من عين تانية قبل النشر النهائي.",
+      "kind": "project"
+    },
+    {
+      "id": "stage-10",
+      "name": "المرحلة ١٠ · بعد التسليم: صيانة وإصلاحات وملاحظات",
+      "note": "البوابة: كل ملاحظة من العميل ليها رد ووقت، والإصلاحات متسجلة.",
+      "kind": "project"
+    },
+    {
+      "id": "side-marketing",
+      "name": "مهارات جانبية · التسويق ولينكدإن",
+      "note": "مش على مسار المشروع: تستخدمها لما تجيب شغل أو تنشر، قبل أو بعد أي مشروع.",
+      "kind": "side"
+    },
+    {
+      "id": "side-teaching",
+      "name": "مهارات جانبية · التعليم وصناعة المحتوى",
+      "note": "شغلك كمدرس، مش جزء من تسليم أي مشروع.",
+      "kind": "side"
     }
   ],
   "skills": [
     {
-      "id": "research-sources",
-      "group": "idea",
-      "name": "٠ · إزاي تلاقي المصدر الصح بنفسك",
-      "slug": "research-sources",
-      "desc": "قبل أي قرار تقني أو رقم بتعتمد عليه، وقبل ما تصدق مقال بيقول «10x».",
-      "file": "skills/research-sources.md"
+      "id": "client-discovery",
+      "group": "stage-01",
+      "name": "١ · اقعد مع العميل وافهم هو عايز إيه",
+      "slug": "client-discovery",
+      "desc": "أول لقاء مع عميل جديد: تفهم شغله ومتطلباته، وتكتب اللي فهمته بلغته في ورقة واحدة قبل أي حل.",
+      "file": "skills/client-discovery.md",
+      "stage": "01",
+      "kind": "project"
     },
     {
       "id": "marketing-linkedin-lead-qualification",
-      "group": "idea",
-      "name": "١ · فرز استفسار عميل على لينكدإن",
+      "group": "stage-01",
+      "name": "٢ · فرز استفسار عميل على لينكدإن",
       "slug": "marketing-linkedin-lead-qualification",
-      "desc": "حوّل أول استفسار لأسئلة قصيرة وقرار واضح قبل ما تسعّر.",
-      "file": "skills/marketing-linkedin-lead-qualification.txt"
+      "desc": "لو الطلب جه من لينكدإن: تحوّل أول استفسار لسؤالين وقرار واضح قبل ما تسعّر.",
+      "file": "skills/marketing-linkedin-lead-qualification.txt",
+      "stage": "01",
+      "kind": "project"
+    },
+    {
+      "id": "research-sources",
+      "group": "stage-02",
+      "name": "٣ · إزاي تلاقي المصدر الصح بنفسك",
+      "slug": "research-sources",
+      "desc": "قبل أي قرار تقني أو رقم بتعتمد عليه، وقبل ما تصدق مقال بيقول «10x».",
+      "file": "skills/research-sources.md",
+      "stage": "02",
+      "kind": "project"
     },
     {
       "id": "product-building-rules",
-      "group": "idea",
-      "name": "٢ · قواعد بناء منتج",
+      "group": "stage-03",
+      "name": "٤ · قواعد بناء منتج",
       "slug": "product-building-rules",
       "desc": "قواعد لاتخاذ قرار بناء منتج، واختبار الطلب والتكلفة قبل البرمجة.",
-      "file": "skills/product-building-rules.txt"
+      "file": "skills/product-building-rules.txt",
+      "stage": "03",
+      "kind": "project"
     },
     {
       "id": "agent-files",
-      "group": "build",
-      "name": "٣ · ملفات الوكيل: إيه اللي تديه لأي AI قبل أول سطر",
+      "group": "stage-03",
+      "name": "٥ · ملفات الوكيل: إيه اللي تديه لأي AI قبل أول سطر",
       "slug": "agent-files",
       "desc": "أول يوم في أي مشروع هيكتب فيه إيجنت أو مطور جديد، وقبل أي مهمة كبيرة بتتسلم لإيجنت.",
-      "file": "skills/agent-files.md"
-    },
-    {
-      "id": "ai-code-to-production",
-      "group": "build",
-      "name": "٤ · قواعد كود الـ AI لحد الإنتاج",
-      "slug": "ai-code-to-production",
-      "desc": "سكيل تعليمات تستخدمه مع أي إيجنت بيكتب كود (Claude Code، Cursor، Copilot) من أول سطر لحد النشر: مواصفة قبل الكود، دفعات صغيرة، اختبار بوابة، أمان من أول سطر، كود قليل، كود يتعدل بعدين، وتوسّع بالقياس.",
-      "file": "skills/ai-code-to-production.md"
-    },
-    {
-      "id": "building-ai-agents",
-      "group": "build",
-      "name": "٤أ · هندسة إيجنتات الذكاء الاصطناعي",
-      "slug": "building-ai-agents",
-      "desc": "دليل عملي لبناء إيجنتات واختبارها وضبط الأدوات والذاكرة والتكلفة والأمان.",
-      "file": "skills/building-ai-agents.md"
-    },
-    {
-      "id": "ui-arabic-rules",
-      "group": "interface",
-      "name": "٥ · عربي الواجهة: يتكتب بالعربي مش يتترجم",
-      "slug": "ui-arabic-rules",
-      "desc": "قبل أي نص بيشوفه المستخدم في منتج عربي: زرار، رسالة خطأ، إشعار، فاتورة.",
-      "file": "skills/ui-arabic-rules.md"
-    },
-    {
-      "id": "ui-strings",
-      "group": "interface",
-      "name": "٦ · نصوص الواجهة: مفتاح لكل نص",
-      "slug": "ui-strings",
-      "desc": "قبل أول نص في أي منتج، وقبل أي لغة تانية، ووقت مراجعة شاشة فيها نصوص مترجمة أو مولّدة.",
-      "file": "skills/ui-strings.md"
-    },
-    {
-      "id": "error-prevention",
-      "group": "interface",
-      "name": "٧ · منع الغلط قبل ما يحصل",
-      "slug": "error-prevention",
-      "desc": "قبل أي شاشة فيها حذف أو تعديل جماعي أو استيراد أو إعدادات خطرة.",
-      "file": "skills/error-prevention.md"
-    },
-    {
-      "id": "accessibility",
-      "group": "interface",
-      "name": "٨ · واجهة كل الناس تقدر تستخدمها",
-      "slug": "accessibility",
-      "desc": "قبل تسليم أي شاشة، وقبل أي بيع لجهة بتسأل عن الوصولية، وقبل أي منتج بيتستخدم في الميدان.",
-      "file": "skills/accessibility.md"
-    },
-    {
-      "id": "performance-budget",
-      "group": "interface",
-      "name": "٩ · ميزانية الصفحة: تفتح في ثانية",
-      "slug": "performance-budget",
-      "desc": "قبل كل نشر، وقبل ما تضيف مكتبة أو خط أو صورة، ووقت أي شكوى إن الشاشة بطيئة.",
-      "file": "skills/performance-budget.md"
+      "file": "skills/agent-files.md",
+      "stage": "03",
+      "kind": "project"
     },
     {
       "id": "marketing-service-offer",
-      "group": "offer",
-      "name": "١٠ · صياغة عرض خدمة",
+      "group": "stage-04",
+      "name": "٦ · صياغة عرض خدمة",
       "slug": "marketing-service-offer",
-      "desc": "حدّد العميل والمشكلة والنتيجة قبل ما تكتب عرضك.",
-      "file": "skills/marketing-service-offer.txt"
+      "desc": "تحدد العميل والمشكلة والنتيجة قبل ما تكتب عرضك، بلغة يفهمها هو.",
+      "file": "skills/marketing-service-offer.txt",
+      "stage": "04",
+      "kind": "project"
     },
     {
       "id": "marketing-scope-and-quote",
-      "group": "offer",
-      "name": "١١ · عرض سعر بحدود واضحة",
+      "group": "stage-04",
+      "name": "٧ · عرض سعر بحدود واضحة",
       "slug": "marketing-scope-and-quote",
-      "desc": "اكتب عرض سعر يربط المبلغ بالتسليم وما يشمله وما يستثنيه.",
-      "file": "skills/marketing-scope-and-quote.txt"
-    },
-    {
-      "id": "marketing-price-objection",
-      "group": "offer",
-      "name": "١٢ · رد على اعتراض السعر",
-      "slug": "marketing-price-objection",
-      "desc": "فرّق بين مشكلة الميزانية ومشكلة فهم العرض، ورد من غير خصم تلقائي.",
-      "file": "skills/marketing-price-objection.txt"
-    },
-    {
-      "id": "marketing-client-follow-up",
-      "group": "offer",
-      "name": "١٣ · متابعة من غير زنّ",
-      "slug": "marketing-client-follow-up",
-      "desc": "جهّز متابعة واحدة فيها سبب للرسالة وطريقة سهلة للرد.",
-      "file": "skills/marketing-client-follow-up.txt"
+      "desc": "عرض سعر يربط المبلغ بالتسليم، ويقول بيشمل إيه ومش بيشمل إيه.",
+      "file": "skills/marketing-scope-and-quote.txt",
+      "stage": "04",
+      "kind": "project"
     },
     {
       "id": "marketing-client-case-study",
-      "group": "offer",
-      "name": "١٤ · دراسة حالة من مشروع",
+      "group": "stage-04",
+      "name": "٨ · دراسة حالة من مشروع",
       "slug": "marketing-client-case-study",
-      "desc": "حوّل مشروع حقيقي لدراسة حالة يفهمها عميل مش تقني.",
-      "file": "skills/marketing-client-case-study.txt"
+      "desc": "تحوّل مشروع حقيقي لدراسة حالة يفهمها عميل مش تقني.",
+      "file": "skills/marketing-client-case-study.txt",
+      "stage": "04",
+      "kind": "project"
+    },
+    {
+      "id": "marketing-price-objection",
+      "group": "stage-05",
+      "name": "٩ · رد على اعتراض السعر",
+      "slug": "marketing-price-objection",
+      "desc": "تفرّق بين مشكلة الميزانية ومشكلة فهم العرض، وترد من غير خصم تلقائي.",
+      "file": "skills/marketing-price-objection.txt",
+      "stage": "05",
+      "kind": "project"
+    },
+    {
+      "id": "marketing-client-follow-up",
+      "group": "stage-05",
+      "name": "١٠ · متابعة من غير زنّ",
+      "slug": "marketing-client-follow-up",
+      "desc": "متابعة واحدة فيها سبب للرسالة وطريقة سهلة للرد، لحد ما توصل موافقة أو تعديلات.",
+      "file": "skills/marketing-client-follow-up.txt",
+      "stage": "05",
+      "kind": "project"
+    },
+    {
+      "id": "ai-code-to-production",
+      "group": "stage-06",
+      "name": "١١ · قواعد كود الـ AI لحد الإنتاج",
+      "slug": "ai-code-to-production",
+      "desc": "سكيل تعليمات تستخدمه مع أي إيجنت بيكتب كود (Claude Code، Cursor، Copilot) من أول سطر لحد النشر: مواصفة قبل الكود، دفعات صغيرة، اختبار بوابة، أمان من أول سطر، كود قليل، كود يتعدل بعدين، وتوسّع بالقياس.",
+      "file": "skills/ai-code-to-production.md",
+      "stage": "06",
+      "kind": "project"
+    },
+    {
+      "id": "building-ai-agents",
+      "group": "stage-06",
+      "name": "١١أ · هندسة إيجنتات الذكاء الاصطناعي",
+      "slug": "building-ai-agents",
+      "desc": "بديل لـ١١ لو اللي بتبنيه هو إيجنت نفسه: دليل عملي لبنائه واختباره وضبط الأدوات والذاكرة والتكلفة والأمان.",
+      "file": "skills/building-ai-agents.md",
+      "stage": "06",
+      "kind": "project"
+    },
+    {
+      "id": "ui-arabic-rules",
+      "group": "stage-06",
+      "name": "١٢ · عربي الواجهة: يتكتب بالعربي مش يتترجم",
+      "slug": "ui-arabic-rules",
+      "desc": "قبل أي نص بيشوفه المستخدم في منتج عربي: زرار، رسالة خطأ، إشعار، فاتورة.",
+      "file": "skills/ui-arabic-rules.md",
+      "stage": "06",
+      "kind": "project"
+    },
+    {
+      "id": "ui-strings",
+      "group": "stage-06",
+      "name": "١٣ · نصوص الواجهة: مفتاح لكل نص",
+      "slug": "ui-strings",
+      "desc": "قبل أول نص في أي منتج، وقبل أي لغة تانية، ووقت مراجعة شاشة فيها نصوص مترجمة أو مولّدة.",
+      "file": "skills/ui-strings.md",
+      "stage": "06",
+      "kind": "project"
+    },
+    {
+      "id": "error-prevention",
+      "group": "stage-06",
+      "name": "١٤ · منع الغلط قبل ما يحصل",
+      "slug": "error-prevention",
+      "desc": "قبل أي شاشة فيها حذف أو تعديل جماعي أو استيراد أو إعدادات خطرة.",
+      "file": "skills/error-prevention.md",
+      "stage": "06",
+      "kind": "project"
+    },
+    {
+      "id": "accessibility",
+      "group": "stage-06",
+      "name": "١٥ · واجهة كل الناس تقدر تستخدمها",
+      "slug": "accessibility",
+      "desc": "قبل تسليم أي شاشة، وقبل أي بيع لجهة بتسأل عن الوصولية، وقبل أي منتج بيتستخدم في الميدان.",
+      "file": "skills/accessibility.md",
+      "stage": "06",
+      "kind": "project"
+    },
+    {
+      "id": "performance-budget",
+      "group": "stage-06",
+      "name": "١٦ · ميزانية الصفحة: تفتح في ثانية",
+      "slug": "performance-budget",
+      "desc": "قبل كل نشر، وقبل ما تضيف مكتبة أو خط أو صورة، ووقت أي شكوى إن الشاشة بطيئة.",
+      "file": "skills/performance-budget.md",
+      "stage": "06",
+      "kind": "project"
     },
     {
       "id": "marketing-linkedin-service-post",
-      "group": "promo",
-      "name": "١٥ · بوست لينكدإن يجيب استفسارات",
+      "group": "side-marketing",
+      "name": "ج١ · بوست لينكدإن يجيب استفسارات",
       "slug": "marketing-linkedin-service-post",
       "desc": "اكتب بوست يوري العميل جزء من شغلك ويدعوه لخطوة واحدة.",
-      "file": "skills/marketing-linkedin-service-post.txt"
+      "file": "skills/marketing-linkedin-service-post.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "marketing-linkedin-lead-test",
-      "group": "promo",
-      "name": "١٦ · اختبار محتوى لينكدإن",
+      "group": "side-marketing",
+      "name": "ج٢ · اختبار محتوى لينكدإن",
       "slug": "marketing-linkedin-lead-test",
       "desc": "قارن زاويتين لخدمة واحدة بعدد الاستفسارات المناسبة، مش اللايكات.",
-      "file": "skills/marketing-linkedin-lead-test.txt"
+      "file": "skills/marketing-linkedin-lead-test.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "marketing-competitor-page-review",
-      "group": "promo",
-      "name": "١٧ · تحليل صفحة منافس",
+      "group": "side-marketing",
+      "name": "ج٣ · تحليل صفحة منافس",
       "slug": "marketing-competitor-page-review",
       "desc": "حوّل ملاحظات على محتوى علني لفكرة اختبار من غير ما تقلّد.",
-      "file": "skills/marketing-competitor-page-review.txt"
+      "file": "skills/marketing-competitor-page-review.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "marketing-paid-ad-brief",
-      "group": "promo",
-      "name": "١٨ · بريف إعلان للمصمم",
+      "group": "side-marketing",
+      "name": "ج٤ · بريف إعلان للمصمم",
       "slug": "marketing-paid-ad-brief",
       "desc": "سلّم للمصمم وصف ينفع يبدأ منه، من الرسالة لحد عناصر التصميم.",
-      "file": "skills/marketing-paid-ad-brief.txt"
+      "file": "skills/marketing-paid-ad-brief.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-01",
-      "group": "linkedin",
-      "name": "١٩ · LinkedIn: بناء ملف الصوت من منشوراتك",
+      "group": "side-marketing",
+      "name": "ج٥ · LinkedIn: بناء ملف الصوت من منشوراتك",
       "slug": "linkedin-01",
       "desc": "يستخرج نبرة الكتابة من منشورات حقيقية ويرجع ملف صوت مضبوط.",
-      "file": "skills/linkedin-01.txt"
+      "file": "skills/linkedin-01.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-02",
-      "group": "linkedin",
-      "name": "٢٠ · LinkedIn: كتابة منشور LinkedIn",
+      "group": "side-marketing",
+      "name": "ج٦ · LinkedIn: كتابة منشور LinkedIn",
       "slug": "linkedin-02",
       "desc": "يجهز افتتاحيات ثم منشورًا كاملًا بصوت كريم.",
-      "file": "skills/linkedin-02.txt"
+      "file": "skills/linkedin-02.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-03",
-      "group": "linkedin",
-      "name": "٢١ · LinkedIn: تنقيح النص وإزالة النبرة الآلية",
+      "group": "side-marketing",
+      "name": "ج٧ · LinkedIn: تنقيح النص وإزالة النبرة الآلية",
       "slug": "linkedin-03",
       "desc": "يراجع النص ويعيد صياغة ما يبدو عامًا أو آليًا.",
-      "file": "skills/linkedin-03.txt"
+      "file": "skills/linkedin-03.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-09",
-      "group": "linkedin",
-      "name": "٢٢ · LinkedIn: تحويل موقف حقيقي إلى منشور",
+      "group": "side-marketing",
+      "name": "ج٨ · LinkedIn: تحويل موقف حقيقي إلى منشور",
       "slug": "linkedin-09",
       "desc": "يطلع زوايا مختلفة من درس أو باج أو سؤال حقيقي.",
-      "file": "skills/linkedin-09.txt"
+      "file": "skills/linkedin-09.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-10",
-      "group": "linkedin",
-      "name": "٢٣ · LinkedIn: تحويل درس أو مشروع إلى كاروسيل",
+      "group": "side-marketing",
+      "name": "ج٩ · LinkedIn: تحويل درس أو مشروع إلى كاروسيل",
       "slug": "linkedin-10",
       "desc": "يبني مخطط شرائح واضحًا بالعربي والكود.",
-      "file": "skills/linkedin-10.txt"
+      "file": "skills/linkedin-10.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-11",
-      "group": "linkedin",
-      "name": "٢٤ · LinkedIn: ترجمة منشور عربي إلى إنجليزي",
+      "group": "side-marketing",
+      "name": "ج١٠ · LinkedIn: ترجمة منشور عربي إلى إنجليزي",
       "slug": "linkedin-11",
       "desc": "يترجم مع الحفاظ على الافتتاحية والترتيب والنبرة.",
-      "file": "skills/linkedin-11.txt"
+      "file": "skills/linkedin-11.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-08",
-      "group": "linkedin",
-      "name": "٢٥ · LinkedIn: خطة محتوى أسبوعية",
+      "group": "side-marketing",
+      "name": "ج١١ · LinkedIn: خطة محتوى أسبوعية",
       "slug": "linkedin-08",
       "desc": "يرتب أربعة منشورات أسبوعيًا مع الجمهور والافتتاحية.",
-      "file": "skills/linkedin-08.txt"
+      "file": "skills/linkedin-08.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-04",
-      "group": "linkedin",
-      "name": "٢٦ · LinkedIn: كتابة تعليق على منشور",
+      "group": "side-marketing",
+      "name": "ج١٢ · LinkedIn: كتابة تعليق على منشور",
       "slug": "linkedin-04",
       "desc": "يكتب تعليقًا قصيرًا يضيف ملاحظة فعلية.",
-      "file": "skills/linkedin-04.txt"
+      "file": "skills/linkedin-04.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-05",
-      "group": "linkedin",
-      "name": "٢٧ · LinkedIn: الرد على تعليقات LinkedIn",
+      "group": "side-marketing",
+      "name": "ج١٣ · LinkedIn: الرد على تعليقات LinkedIn",
       "slug": "linkedin-05",
       "desc": "يرد على التعليقات بلغتها وبحسب نوع السؤال.",
-      "file": "skills/linkedin-05.txt"
+      "file": "skills/linkedin-05.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-06",
-      "group": "linkedin",
-      "name": "٢٨ · LinkedIn: افتتاح رسالة LinkedIn خاصة",
+      "group": "side-marketing",
+      "name": "ج١٤ · LinkedIn: افتتاح رسالة LinkedIn خاصة",
       "slug": "linkedin-06",
       "desc": "يكتب افتتاحيات مناسبة لمسؤول توظيف أو ولي أمر.",
-      "file": "skills/linkedin-06.txt"
+      "file": "skills/linkedin-06.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "linkedin-07",
-      "group": "linkedin",
-      "name": "٢٩ · LinkedIn: تقييم ملف LinkedIn",
+      "group": "side-marketing",
+      "name": "ج١٥ · LinkedIn: تقييم ملف LinkedIn",
       "slug": "linkedin-07",
       "desc": "يقيم الملف ويقترح تغييرات ونصوصًا جاهزة.",
-      "file": "skills/linkedin-07.txt"
+      "file": "skills/linkedin-07.txt",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "explaining-well",
-      "group": "teaching",
-      "name": "٣٠ · شرح يخلي الطالب يستوعب",
+      "group": "side-teaching",
+      "name": "ج١٦ · شرح يخلي الطالب يستوعب",
       "slug": "explaining-well",
       "desc": "ترتيب الشرح والأمثلة والتأكد من الفهم بطريقة عملية.",
-      "file": "skills/explaining-well.md"
+      "file": "skills/explaining-well.md",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "educational-video",
-      "group": "teaching",
-      "name": "٣١ · إعداد فيديو شرح تعليمي",
+      "group": "side-teaching",
+      "name": "ج١٧ · إعداد فيديو شرح تعليمي",
       "slug": "educational-video",
       "desc": "إرشادات للسكريبت والصورة والصوت والإيقاع وبنية الحلقة التعليمية.",
-      "file": "skills/educational-video.md"
+      "file": "skills/educational-video.md",
+      "stage": "ج",
+      "kind": "side"
     },
     {
       "id": "children-video",
-      "group": "teaching",
-      "name": "٣٢ · إعداد فيديو للأطفال",
+      "group": "side-teaching",
+      "name": "ج١٨ · إعداد فيديو للأطفال",
       "slug": "children-video",
       "desc": "إرشادات لعمر المشاهد واللغة والمشاركة وبنية محتوى الأطفال.",
-      "file": "skills/children-video.md"
+      "file": "skills/children-video.md",
+      "stage": "ج",
+      "kind": "side"
     }
   ]
 }
