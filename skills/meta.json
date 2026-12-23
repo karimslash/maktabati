@@ -246,6 +246,46 @@
       "kind": "project"
     },
     {
+      "id": "delivery-handover",
+      "group": "stage-07",
+      "name": "١٧ · سلّم الشغل للعميل",
+      "slug": "delivery-handover",
+      "desc": "تسليم اللي اتفق عليه بالظبط: ورقة استخدام بلغة العميل، الوصول، خطة الرجوع، وإيصال مكتوب منه.",
+      "file": "skills/delivery-handover.md",
+      "stage": "07",
+      "kind": "project"
+    },
+    {
+      "id": "system-testing",
+      "group": "stage-08",
+      "name": "١٨ · اختبر النظام كله قبل التسليم",
+      "slug": "system-testing",
+      "desc": "مسار كامل لكل نوع مستخدم، الدمج بين الشاشات، والريجريشن — مش كل شاشة لوحدها.",
+      "file": "skills/system-testing.md",
+      "stage": "08",
+      "kind": "project"
+    },
+    {
+      "id": "lead-review",
+      "group": "stage-09",
+      "name": "١٩ · مراجعة قبل النشر",
+      "slug": "lead-review",
+      "desc": "إيه اللي تراجعه، إزاي تطلب مراجعة تخلص في دقايق، وإزاي تستقبل الملاحظات — حتى لو شغال لوحدك.",
+      "file": "skills/lead-review.md",
+      "stage": "09",
+      "kind": "project"
+    },
+    {
+      "id": "post-delivery-care",
+      "group": "stage-10",
+      "name": "٢٠ · بعد التسليم: صيانة وملاحظات العميل",
+      "slug": "post-delivery-care",
+      "desc": "ملاحظات في مكان واحد، باج ولا تغيير ولا طلب جديد، وقت رد، سجل إصلاحات، ومراجعة شهرية.",
+      "file": "skills/post-delivery-care.md",
+      "stage": "10",
+      "kind": "project"
+    },
+    {
       "id": "marketing-linkedin-service-post",
       "group": "side-marketing",
       "name": "ج١ · بوست لينكدإن يجيب استفسارات",
