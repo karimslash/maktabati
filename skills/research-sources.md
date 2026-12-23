@@ -14,24 +14,20 @@ user-types: [individual]
 
 ## 1. المصادر اللي تستاهل وقتك
 تقارير وأرقام (دي اللي بتحسم النقاش):
-| المصدر | تلاقي فيه إيه |
-|---|---|
-| DORA / Google Cloud (dora.dev/research) | تقرير سنوي بأرقام عن الإنتاجية والاستقرار وتأثير الـ AI |
-| Stack Overflow Survey | الثقة، الاستخدام، والأسباب |
-| METR (metr.org/research) | تجارب عشوائية حقيقية على إنتاجية المطورين |
-| GitClear | بيانات code churn والتكرار |
-| Veracode | تقرير أمان كود الـ GenAI |
-| Wiz Research | تحقيقات أمنية في تطبيقات مبنية بسرعة |
+- DORA / Google Cloud (dora.dev/research): تقرير سنوي بأرقام عن الإنتاجية والاستقرار وتأثير الـ AI
+- Stack Overflow Survey: الثقة، الاستخدام، والأسباب
+- METR (metr.org/research): تجارب عشوائية حقيقية على إنتاجية المطورين
+- GitClear: بيانات code churn والتكرار
+- Veracode: تقرير أمان كود الـ GenAI
+- Wiz Research: تحقيقات أمنية في تطبيقات مبنية بسرعة
 
 ناس بتكتب من الشغل نفسه:
-| المصدر | ليه |
-|---|---|
-| Martin Fowler (سلسلة Exploring Gen AI) | أعمق تحليل للـ spec-driven development والإيجنتات |
-| Pragmatic Engineer | تجارب فرق حقيقية بأرقام |
-| Simon Willison | يوميات عملية لمطور بيستخدم الأدوات دي كل يوم |
-| Addy Osmani | patterns للشغل مع الـ AI |
-| Thoughtworks Technology Radar | إيه اللي الفرق بتستخدمه فعلًا وإيه اللي hype، بيتحدث كل 6 شهور |
-| مدونات هندسة الشركات (WHOOP، Shopify، GitHub) | إزاي فرق بتشتغل تحت ضغط |
+- Martin Fowler (سلسلة Exploring Gen AI): أعمق تحليل للـ spec-driven development والإيجنتات
+- Pragmatic Engineer: تجارب فرق حقيقية بأرقام
+- Simon Willison: يوميات عملية لمطور بيستخدم الأدوات دي كل يوم
+- Addy Osmani: patterns للشغل مع الـ AI
+- Thoughtworks Technology Radar: إيه اللي الفرق بتستخدمه فعلًا وإيه اللي hype، بيتحدث كل 6 شهور
+- مدونات هندسة الشركات (WHOOP، Shopify، GitHub): إزاي فرق بتشتغل تحت ضغط
 
 الوثائق الرسمية مرجع مش قراية: AGENTS.md، GitHub Spec Kit، Kiro Specs، Google eng-practices، Twelve-Factor، ADR.
 
