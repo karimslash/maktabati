@@ -237,6 +237,16 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
   .skillgrid{grid-template-columns:1fr}
   .skill__foot{flex-wrap:wrap}
 }
+
+/* ---------------- مشاريعي ---------------- */
+.hero__jumps{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hero__jumps .skill-jump{margin-top:0}
+.projgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.proj__meta{display:flex;flex-wrap:wrap;gap:10px;font-size:11.5px;color:var(--muted)}
+.proj__files{display:flex;flex-wrap:wrap;gap:8px}
+.proj__copy{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid var(--line-2);background:#fff;color:var(--ink-2);font-size:13px;font-weight:700;cursor:pointer;font-family:inherit}
+.proj__copy:hover{background:var(--paper-2)}
+@media (max-width:560px){.projgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -273,7 +283,10 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
       <span><b id="stat-books">0</b> ملف</span>
       <span><b id="stat-grades">0</b> سنة دراسية</span>
     </div>
-    <a class="skill-jump" href="#skills">مهارات الذكاء الاصطناعي والملفات النصية</a>
+    <div class="hero__jumps">
+      <a class="skill-jump" href="#projects">مشاريعي</a>
+      <a class="skill-jump" href="#skills">مهارات الذكاء الاصطناعي والملفات النصية</a>
+    </div>
   </section>
 
   <div class="filters">
@@ -289,6 +302,15 @@ bdi{unicode-bidi:isolate;white-space:nowrap}
   </div>
 
   <div id="list"></div>
+
+  <section class="skills" id="projects" hidden>
+    <div class="skills__head">
+      <h2>مشاريعي</h2>
+      <span class="skills__badge">مشاريع برمجة — مش كتب تدريس</span>
+    </div>
+    <p class="skills__sub">كل مشروع في فولدر باسمه، جواه الأرشيف الكامل: الكود والتوثيق والاختبارات. نزّل الزيب وفك الضغط عندك.</p>
+    <div id="projects-body"></div>
+  </section>
 
   <section class="skills" id="skills" hidden>
     <div class="skills__head">
@@ -388,9 +410,11 @@ function restoreFilterState(snapshot, skipScroll){
 function renderView(){
   var skillsView = state.view==='skills';
   var list = $('#list'), filters = $('.filters'), skills = $('#skills'), stats = $('#stats'), count = $('#count');
+  var projects = $('#projects');
   if(list) list.hidden=skillsView;
   if(filters) filters.hidden=skillsView;
   if(skills) skills.hidden=!skillsView;
+  if(projects) projects.hidden=skillsView || !((state.data && state.data.projects)||[]).length;
   if(stats) stats.hidden=skillsView || !state.books.length;
   if(count) count.hidden=skillsView;
   setBack();
@@ -545,6 +569,56 @@ function renderSkills(){
     }
     body.appendChild(wrap);
   });
+}
+
+/* ---------------- مشاريعي ---------------- */
+function projectCard(p){
+  var a = el('article','skill');
+  var top = el('div','skill__top');
+  top.appendChild(el('h4',null, p.title || p.name));
+  a.appendChild(top);
+  if(p.desc) a.appendChild(el('p',null,p.desc));
+
+  var meta = el('div','proj__meta');
+  if(p.count) meta.appendChild(el('span',null, AR_NUM.format(p.count) + (p.count===1 ? ' ملف' : ' ملفات')));
+  if(p.bytes) meta.appendChild(el('span',null, fmtSize(p.bytes)));
+  if(p.date) meta.appendChild(el('span',null, fmtDate(p.date)));
+  a.appendChild(meta);
+
+  var foot = el('div','skill__foot');
+  foot.appendChild(el('span','skill__slug', p.name));
+  var acts = el('div','proj__files');
+  var base = location.origin + location.pathname.replace(/index\.html$/, '');
+  (p.files||[]).forEach(function(f){
+    var dl = el('a','skill__dl');
+    dl.href = fileUrl(f.path); dl.setAttribute('download','');
+    dl.setAttribute('aria-label','نزّل '+f.name);
+    dl.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>';
+    dl.appendChild(document.createTextNode(' نزّل المشروع'));
+    acts.appendChild(dl);
+
+    var cp = el('button','proj__copy','انسخ اللينك');
+    cp.type = 'button';
+    cp.addEventListener('click', function(){
+      copyText(base + fileUrl(f.path)).then(function(){ toast('اتنسخ لينك المشروع — ابعته لأي حد'); });
+    });
+    acts.appendChild(cp);
+  });
+  foot.appendChild(acts);
+  a.appendChild(foot);
+  return a;
+}
+
+function renderProjects(){
+  var root = $('#projects'); if(!root) return;
+  var projects = (state.data && state.data.projects) || [];
+  var body = $('#projects-body');
+  if(!projects.length || !body){ root.hidden = true; return; }
+  body.innerHTML = '';
+  var grid = el('div','projgrid');
+  projects.forEach(function(p){ grid.appendChild(projectCard(p)); });
+  body.appendChild(grid);
+  root.hidden = false;
 }
 
 function renderList(){
@@ -1039,8 +1113,10 @@ function boot(){
     route();
     setBack();
   });
-  var skillJump = document.querySelector('.skill-jump');
-  if(skillJump) skillJump.addEventListener('click', function(e){ e.preventDefault(); selectFilter('view','skills'); });
+  Array.prototype.forEach.call(document.querySelectorAll('.skill-jump'), function(j){
+    if((j.getAttribute('href')||'') !== '#skills') return;
+    j.addEventListener('click', function(e){ e.preventDefault(); selectFilter('view','skills'); });
+  });
 
   fetch('library.json', {cache:'no-store'}).then(function(r){
     if(!r.ok) throw new Error('HTTP '+r.status);
@@ -1057,6 +1133,7 @@ function boot(){
     buildChips();
     renderList();
     renderSkills();
+    renderProjects();
     var savedFilter = history.state && history.state.maktabatiFilter;
     if(savedFilter) restoreFilterState(savedFilter); else renderView();
     var isEmpty = !state.books.length;

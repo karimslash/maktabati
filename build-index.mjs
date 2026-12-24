@@ -8,6 +8,8 @@ import { execFileSync } from 'node:child_process';
 
 const ROOT = process.cwd();
 const SKIP_DIRS = new Set(['.git', 'node_modules', '.github', 'scripts', '.vscode']);
+// محتوى المشاريع بيتقرأ لوحده تحت (projectList) ومش بيتحسب كتب
+const SKIP_PATHS = new Set([join(ROOT, 'files', 'projects')]);
 
 const SITE = {
   title: 'ملفاتي',
@@ -75,6 +77,7 @@ function walk(dir, out = []) {
     if (entry.name.startsWith('.')) continue;
     if (SKIP_DIRS.has(entry.name)) continue;
     const full = join(dir, entry.name);
+    if (SKIP_PATHS.has(full)) continue;
     if (entry.isDirectory()) walk(full, out);
     else if (extname(entry.name).toLowerCase() === '.pdf') out.push(full);
   }
@@ -199,6 +202,54 @@ books.sort((a, b) =>
     ? (abjadRank(a.title) - abjadRank(b.title)) || collator.compare(a.title, b.title)
     : collator.compare(a.title, b.title)));
 
+// المشاريع: فولدر لكل مشروع جوه files/projects/<اسم المشروع>/
+// كل ملفات الفولدر بتتحسب مع المشروع، والاسم والوصف من project.json جوه الفولدر لو موجود.
+function projectList() {
+  const root = join(ROOT, 'files', 'projects');
+  if (!existsSync(root)) return [];
+  const out = [];
+  for (const entry of readdirSync(root, { withFileTypes: true })) {
+    if (!entry.isDirectory() || entry.name.startsWith('.')) continue;
+    const dir = join(root, entry.name);
+    const found = [];
+    (function walkProject(d) {
+      for (const f of readdirSync(d, { withFileTypes: true })) {
+        if (f.name.startsWith('.')) continue;
+        const full = join(d, f.name);
+        if (f.isDirectory()) walkProject(full);
+        else found.push(full);
+      }
+    })(dir);
+    const rels = found.map(f => relative(ROOT, f).split(sep).join('/')).sort()
+      .filter(r => !/(^|\/)project\.json$/.test(r));
+    if (!rels.length) continue;
+    const metaFile = join(dir, 'project.json');
+    let m = {};
+    if (existsSync(metaFile)) {
+      try { m = JSON.parse(readFileSync(metaFile, 'utf8')); } catch { m = {}; }
+    }
+    const archives = rels.filter(r => /\.(zip|7z|tar|gz|tgz)$/i.test(r));
+    const size = found.reduce((n, f) => n + statSync(f).size, 0);
+    const commitDates = rels.map(r => dates.get(r)).filter(Boolean).sort();
+    out.push({
+      id: entry.name,
+      name: entry.name,
+      title: m.title || tidy(entry.name),
+      desc: m.desc || '',
+      tags: Array.isArray(m.tags) ? m.tags : [],
+      files: (archives.length ? archives : rels).map(r => ({
+        name: r.split('/').pop(),
+        path: r,
+        bytes: statSync(join(ROOT, r)).size
+      })),
+      count: rels.length,
+      bytes: size,
+      date: m.date || commitDates[commitDates.length - 1] || statSync(dir).mtime.toISOString().slice(0, 10)
+    });
+  }
+  return out.sort((a, b) => collator.compare(a.name, b.name));
+}
+
 const used = (key) => new Set(books.map(b => b[key]));
 const usedGrades = used('grade'), usedSources = used('source'), usedKinds = used('kind'), usedTerms = used('term');
 
@@ -210,7 +261,8 @@ const payload = {
   kinds: KINDS.filter(k => usedKinds.has(k.id)).map(k => ({ id: k.id, name: k.name, order: kindOrder.get(k.id) })),
   terms: TERMS.filter(t => usedTerms.has(t.id)).map((t, i) => ({ id: t.id, name: t.name, order: i })),
   allGrades: GRADES.map(g => ({ id: g.id, name: g.name })),
-  books
+  books,
+  projects: projectList()
 };
 
 // المهارات: skills/meta.json + zip لكل مهارة
